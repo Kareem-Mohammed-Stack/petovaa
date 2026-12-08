@@ -1,0 +1,98 @@
+{
+  "handle": "squeaker-plush-toy-for-pets",
+  "suffix": "lp-squeaker-plush-toy-for-pets",
+  "badge": "Plush · one toy per pack",
+  "benefits": [
+    ["volume", "Listing: built-in squeaker"],
+    ["feather", "Listing material: plush"],
+    ["paw", "Ducks, fish, and an elephant"],
+    ["ruler", "Duck photos print cm sizes"],
+    ["box", "Packing list: one plush"],
+    ["weight", "Listing: about 50 g, varies"]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "accent-2",
+        "eyebrow": "Squeaker plush",
+        "heading": "One plush toy, with a squeaker the listing says is built in.",
+        "text": "Options cover yellow ducks, mint fish, saury fish, and a talking blue elephant. Photos of the ducks say to squeeze them for a sound. A photo labels the small duck 25 cm and 22 cm, the medium 32 cm and 28 cm, and the large 45 cm and 38 cm. The written weight is about 50 g and varies by size. The pack is one plush toy, not the group in the photos.",
+        "cta_label": "Choose a shape",
+        "note": "Centimeter labels are printed on product photos. The written specifications do not repeat them. The overview mentions dental health through chewing. That line is not treated as a result here.",
+        "product_image_index": 4,
+        "image_alt": "Yellow waffle-texture plush duck seen from the back, with an orange beak and orange feet on a white background",
+        "padding_top": 48,
+        "padding_bottom": 48
+      },
+      "blocks": [
+        {"type": "stat", "settings": {"value": "10", "label": "named options"}},
+        {"type": "stat", "settings": {"value": "1 toy", "label": "in the packing list"}},
+        {"type": "stat", "settings": {"value": "~50 g", "label": "listed weight, varies"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "background-1",
+        "image_position": "left",
+        "eyebrow": "Other shapes",
+        "heading": "Fish options sit beside the ducks.",
+        "text": "Mint fish options are light yellow, navy blue, and plum red. Saury options are plum red, green, and yellowback. Photos show short chevron fish and longer fish with a colored tail. Duck options are named Accompany duck trumpet, Accompanying duck medium, and Accompany duck large. The elephant option is named Talking blue elephant.",
+        "cta_label": "See the duck photo sizes",
+        "product_image_index": 12,
+        "image_alt": "Long green plush fish with a herringbone pattern, a dark back, and a yellow-and-black striped tail",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "bullet", "settings": {"text": "Photos say squeeze the duck for a sound"}},
+        {"type": "bullet", "settings": {"text": "Listing calls the build bite-resistant"}},
+        {"type": "bullet", "settings": {"text": "No size menu besides the named toys"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "scheme-c8c05c75-1914-4148-9446-95aa92ade006",
+        "specs_heading": "Photo sizes for the ducks",
+        "footnote": "These centimeters are printed on photos. The listing’s only weight is about 50 g, and it says that varies by size.",
+        "notes_heading": "What the listing states",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "spec", "settings": {"label": "Small duck photo", "value": "25 cm and 22 cm"}},
+        {"type": "spec", "settings": {"label": "Medium duck photo", "value": "32 cm and 28 cm"}},
+        {"type": "spec", "settings": {"label": "Large duck photo", "value": "45 cm and 38 cm"}},
+        {"type": "spec", "settings": {"label": "Material", "value": "Plush"}},
+        {"type": "spec", "settings": {"label": "Sound", "value": "Built-in squeaker"}},
+        {"type": "spec", "settings": {"label": "Packing list", "value": "Plush toy × 1"}},
+        {"type": "note", "settings": {"text": "Tags name cats and dogs. The listing does not give a weight limit for the pet. A dental-health line in the overview is not repeated as a benefit."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "inverse",
+        "faq_heading": "Toy questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "Ten named toys. The pack is one.",
+        "cta_text": "Ducks, mint fish, saury, or the talking blue elephant. Photo sizes apply to the ducks.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Pick a toy",
+        "padding_top": 56,
+        "padding_bottom": 64
+      },
+      "blocks": [
+        {"type": "faq", "settings": {"question": "What does the pack include?", "answer": "<p>One plush toy. Photos that stack several ducks are showing sizes, not a set.</p>"}},
+        {"type": "faq", "settings": {"question": "How do the ducks differ in the photos?", "answer": "<p>A small-size photo prints 25 cm and 22 cm, a medium photo prints 32 cm and 28 cm, and a large photo prints 45 cm and 38 cm. Option names are Accompany duck trumpet, Accompanying duck medium, and Accompany duck large.</p>"}},
+        {"type": "faq", "settings": {"question": "What are the other options?", "answer": "<p>Mint fish in light yellow, navy blue, and plum red. Saury in plum red, green, and yellowback. One option is named Talking blue elephant.</p>"}},
+        {"type": "faq", "settings": {"question": "Where does the sound come from?", "answer": "<p>The listing says a built-in squeaker. Duck photos say to squeeze the toy to make a sound. No volume figure is given.</p>"}},
+        {"type": "policies", "settings": {"question": "How do shipping and returns work?", "answer": "For the full details, see our {shipping_policy} and {refund_policy}.", "shipping_label": "shipping policy", "refund_label": "refund policy"}}
+      ]
+    },
+    {"from_default": "related-products"}
+  ]
+}

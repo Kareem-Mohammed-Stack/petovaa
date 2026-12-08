@@ -1,0 +1,117 @@
+{
+  "handle": "interactive-bell-feather-collar-cat-teaser-stick-toy-self-play-boredom-relief-for-pets",
+  "suffix": "lp-interactive-bell-feather-collar-cat-teaser-stick-toy-self",
+  "badge": "Steel wire · 30 g · Bell and feathers",
+  "benefits": [
+    ["bell", "Bell and feathers on a wire"],
+    ["feather", "Pink or blue collar"],
+    ["weight", "Listed at 30 g"],
+    ["layers", "Steel wire teaser stick"],
+    ["paw", "Worn so the cat can play"],
+    ["box", "Ships in a clear OPP bag"]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "inverse",
+        "eyebrow": "Cat teaser collar",
+        "heading": "A collar with feathers on a wire.",
+        "text": "The listing is a cat teasing stick that attaches to a collar. Material is steel wire, weight 30 g. Photos show a pink or blue buckle collar, a thin wire, a small bell, and pink and brown feathers. Colors are pink and blue. It ships in a transparent OPP bag. The box is one collar teaser stick.",
+        "cta_label": "See both colors",
+        "note": "Specifications are provided by the manufacturer. No neck size is listed.",
+        "product_image_index": 1,
+        "image_alt": "Blue and pink buckle collars, each with a thin wire ending in brown and pink feathers and a small bell",
+        "padding_top": 64,
+        "padding_bottom": 56
+      },
+      "blocks": [
+        {"type": "stat", "settings": {"value": "30 g", "label": "listed weight"}},
+        {"type": "stat", "settings": {"value": "2", "label": "colors"}},
+        {"type": "stat", "settings": {"value": "Steel wire", "label": "listed material"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "background-1",
+        "image_position": "right",
+        "eyebrow": "On a cat",
+        "heading": "The wire sits up off the collar.",
+        "text": "A photo shows a gray kitten in a pink collar, reaching for pink and brown feathers at the end of a curved wire. The listing calls this a wearable teaser so the cat can play without someone holding a stick. A close-up shows a small silver bell among the feathers.",
+        "cta_label": "What it is made of",
+        "product_image_index": 0,
+        "image_alt": "Gray kitten wearing a pink collar and reaching toward pink and brown feathers on a thin wire",
+        "padding_top": 56,
+        "padding_bottom": 56
+      },
+      "blocks": [
+        {"type": "bullet", "settings": {"text": "Category listed as a cat teasing stick"}},
+        {"type": "bullet", "settings": {"text": "Bell and feathers are both described"}},
+        {"type": "bullet", "settings": {"text": "Listed for solo play"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-steps",
+      "settings": {
+        "color_scheme": "scheme-15ab6c1a-5144-4b7d-a402-482fa31b8c04",
+        "eyebrow": "Using it",
+        "heading": "Buckle it on, then stay nearby.",
+        "padding_top": 56,
+        "padding_bottom": 56
+      },
+      "blocks": [
+        {"type": "step", "settings": {"title": "Pick pink or blue", "text": "Both options are the same teaser in a transparent OPP bag."}},
+        {"type": "step", "settings": {"title": "Fasten the collar", "text": "Photos show a plastic buckle collar. No neck measurement is listed, so check the fit on your cat."}},
+        {"type": "step", "settings": {"title": "Let them bat the feathers", "text": "The wire holds feathers and a bell off the collar. The listing describes this as play without you holding a stick."}},
+        {"type": "step", "settings": {"title": "Watch the small parts", "text": "It is a steel wire with feathers and a bell, listed at 30 g. Supervise play."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "accent-2",
+        "specs_heading": "Specifications",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Good to know",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "spec", "settings": {"label": "Material", "value": "Steel wire"}},
+        {"type": "spec", "settings": {"label": "Category", "value": "Cat teasing stick"}},
+        {"type": "spec", "settings": {"label": "Weight", "value": "30 g"}},
+        {"type": "spec", "settings": {"label": "Colors", "value": "Pink, blue"}},
+        {"type": "spec", "settings": {"label": "On the toy", "value": "Bell and feathers"}},
+        {"type": "spec", "settings": {"label": "Package", "value": "Transparent OPP bag"}},
+        {"type": "spec", "settings": {"label": "In the box", "value": "Collar cat teaser stick × 1"}},
+        {"type": "note", "settings": {"text": "No neck circumference is listed. The collar in the photos has a buckle and several holes."}},
+        {"type": "note", "settings": {"text": "The listing describes solo play. It does not give a recommended wear time."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "background-1",
+        "faq_heading": "Teaser questions",
+        "cta_scheme": "background-2",
+        "cta_heading": "Pink or blue. One collar and a wire.",
+        "cta_text": "Steel wire, 30 g, with a bell and feathers. Packed in a clear OPP bag.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Choose a color",
+        "padding_top": 64,
+        "padding_bottom": 68
+      },
+      "blocks": [
+        {"type": "faq", "settings": {"question": "What colors are there?", "answer": "<p>Pink and blue. Each one is the collar teaser in a transparent OPP bag.</p>"}},
+        {"type": "faq", "settings": {"question": "How much does it weigh, and what is it made of?", "answer": "<p>30 g. The material is listed as steel wire. Photos show a buckle collar, a thin wire, feathers, and a small bell.</p>"}},
+        {"type": "faq", "settings": {"question": "Does someone have to hold the stick?", "answer": "<p>The listing calls it a wearable teaser: the wire is on the collar so the cat can play without a person holding it.</p>"}},
+        {"type": "faq", "settings": {"question": "What is the neck size?", "answer": "<p>None is listed. The photos show an adjustable buckle collar.</p>"}},
+        {"type": "faq", "settings": {"question": "What is in the package?", "answer": "<p>One collar cat teaser stick, in a transparent OPP bag.</p>"}},
+        {"type": "policies", "settings": {"question": "How do shipping and returns work?", "answer": "For the full details, see our {shipping_policy} and {refund_policy}.", "shipping_label": "shipping policy", "refund_label": "refund policy"}}
+      ]
+    },
+    {"from_default": "related-products"}
+  ]
+}

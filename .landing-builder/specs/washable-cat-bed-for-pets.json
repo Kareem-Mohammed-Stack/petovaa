@@ -1,0 +1,98 @@
+{
+  "handle": "washable-cat-bed-for-pets",
+  "suffix": "lp-washable-cat-bed-for-pets",
+  "badge": "PP cotton nest · M or L",
+  "benefits": [
+    ["bed", "Enclosed nest, PP cotton"],
+    ["wash", "Listing: removable, washable"],
+    ["layers", "Photo: zipper and snaps"],
+    ["ruler", "Sizes named M and L"],
+    ["paw", "Listing names several breeds"],
+    ["box", "Packing list: one nest"]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "accent-2",
+        "eyebrow": "Enclosed nest",
+        "heading": "A cave-shaped cat nest with a front opening.",
+        "text": "The listing says the fill is PP cotton and the nest is removable and washable. Sizes are named M and L. No centimeter chart is in the written specifications. Colors are White Marble 3xThick, Bishan green, and blue, green, pink, or orange checks with white. Photos show a ribbed cave, a cream lining, and snap buttons along the opening.",
+        "cta_label": "Choose size and color",
+        "note": "A description image says the opening can be closed, names a zipper, and calls the lining arctic velvet. The written material line is PP cotton. The function line says thermal insulation.",
+        "product_image_index": 4,
+        "image_alt": "Green and white check cave-shaped pet nest with a cream lining and snap buttons along the opening, on a white background",
+        "padding_top": 48,
+        "padding_bottom": 48
+      },
+      "blocks": [
+        {"type": "stat", "settings": {"value": "M or L", "label": "named sizes"}},
+        {"type": "stat", "settings": {"value": "6", "label": "color names"}},
+        {"type": "stat", "settings": {"value": "1 nest", "label": "in the packing list"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "background-1",
+        "image_position": "right",
+        "eyebrow": "What the photos show",
+        "heading": "Ribbed outside, cream pad inside, snaps at the mouth.",
+        "text": "Product photos show a rounded cave in green corduroy-like fabric and in green or blue checks. A description image lays the cover flat in two pieces and says the zipper comes off for washing. Another image says the mouth can be sealed or left open. The listing calls the shape a closed type and says it is for year-round use.",
+        "cta_label": "See the color names",
+        "product_image_index": 1,
+        "image_alt": "Green ribbed cave pet bed with a cream interior and white snap buttons, sitting on a wood floor",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "bullet", "settings": {"text": "Front opening with snap buttons"}},
+        {"type": "bullet", "settings": {"text": "Photo says the cover unzips"}},
+        {"type": "bullet", "settings": {"text": "No centimeter size is listed"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "inverse",
+        "specs_heading": "Listed details",
+        "footnote": "M and L are the size names. The listing does not print centimeters or a weight limit.",
+        "notes_heading": "Cats named in the listing",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "spec", "settings": {"label": "Material", "value": "PP cotton"}},
+        {"type": "spec", "settings": {"label": "Sizes", "value": "M and L"}},
+        {"type": "spec", "settings": {"label": "Colors", "value": "Marble, green, four checks"}},
+        {"type": "spec", "settings": {"label": "Shape", "value": "Closed nest"}},
+        {"type": "spec", "settings": {"label": "Care line", "value": "Removable and washable"}},
+        {"type": "spec", "settings": {"label": "Packing list", "value": "Pet nest × 1"}},
+        {"type": "note", "settings": {"text": "The listing names fold-eared cats, British shorthairs, Ragdolls, and Burmese cats. A photo uses the word windproof. That word is not in the specification list."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "scheme-15ab6c1a-5144-4b7d-a402-482fa31b8c04",
+        "faq_heading": "Nest questions",
+        "cta_scheme": "background-2",
+        "cta_heading": "M or L, in six color names.",
+        "cta_text": "The pack is one nest. The listing says the cover is removable and washable.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Pick a nest",
+        "padding_top": 56,
+        "padding_bottom": 64
+      },
+      "blocks": [
+        {"type": "faq", "settings": {"question": "What sizes are for sale?", "answer": "<p>M and L. The written specifications do not give centimeters for either size.</p>"}},
+        {"type": "faq", "settings": {"question": "What are the color names?", "answer": "<p>White Marble 3xThick, Bishan green, and blue, green, pink, or orange checks with white. Each color is offered in M and L.</p>"}},
+        {"type": "faq", "settings": {"question": "How does the listing say to wash it?", "answer": "<p>It says the nest is removable and washable. A description image says a zipper lets the cover come off. No machine-wash cycle is printed.</p>"}},
+        {"type": "faq", "settings": {"question": "Who is it listed for?", "answer": "<p>Cats. The listing names fold-eared cats, British shorthairs, Ragdolls, and Burmese cats. No weight limit is given.</p>"}},
+        {"type": "policies", "settings": {"question": "How do shipping and returns work?", "answer": "For the full details, see our {shipping_policy} and {refund_policy}.", "shipping_label": "shipping policy", "refund_label": "refund policy"}}
+      ]
+    },
+    {"from_default": "related-products"}
+  ]
+}

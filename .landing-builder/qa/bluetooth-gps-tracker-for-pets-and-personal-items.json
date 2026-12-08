@@ -1,0 +1,61 @@
+{
+  "handle": "bluetooth-gps-tracker-for-pets-and-personal-items",
+  "suffix": "lp-bluetooth-gps-tracker-for-pets-and-personal-items",
+  "url": "http://127.0.0.1:9292/products/bluetooth-gps-tracker-for-pets-and-personal-items?view=lp-bluetooth-gps-tracker-for-pets-and-personal-items",
+  "at": "2026-11-29T00:28:33.166Z",
+  "pass": true,
+  "issues": [],
+  "viewports": {
+    "desktop": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "Bluetooth GPS Tracker for Pets and Personal Items",
+      "h1": 1,
+      "plSections": 7,
+      "benefits": 6,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 2,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    },
+    "mobile": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "Bluetooth GPS Tracker for Pets and Personal Items",
+      "h1": 1,
+      "plSections": 7,
+      "benefits": 6,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 2,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    }
+  },
+  "ctaScroll": true,
+  "variantSwitch": {
+    "before": "57022671651188",
+    "after": "57022671683956",
+    "changed": true
+  },
+  "atc": "sold out - button disabled (expected for unavailable variant)"
+}

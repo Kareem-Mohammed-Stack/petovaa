@@ -1,0 +1,98 @@
+{
+  "handle": "sleeping-mat-for-pets-bed",
+  "suffix": "lp-sleeping-mat-for-pets-bed",
+  "badge": "Faux fur mat · S, M, or L",
+  "benefits": [
+    ["bed", "Bubble velvet, imitation fur"],
+    ["ruler", "S 50×35, M 60×40, L 70×50"],
+    ["layers", "Raised rim in the photos"],
+    ["weight", "S listed for pets under 6 kg"],
+    ["box", "Packing list: one mat"],
+    ["feather", "Lomi brown or Tian green"]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "background-1",
+        "eyebrow": "Sleeping mat",
+        "heading": "A rectangular faux-fur mat in three listed sizes.",
+        "text": "The listing says the mat is thickened bubble velvet with imitation rabbit fur. Sizes are S 50 × 35 cm, M 60 × 40 cm, and L 70 × 50 cm. Colors are Lomi brown and Tian green. Photos show a quilted center and a taller fluffy border. The pack is one pet mat.",
+        "cta_label": "Choose size and color",
+        "note": "Specifications are provided by the manufacturer. Size advice below is the listing’s recommendation, not a measured fit.",
+        "product_image_index": 0,
+        "image_alt": "Two rectangular fluffy pet mats on a wood floor, one pale green and one beige, each with a quilted center and a raised fur border",
+        "padding_top": 48,
+        "padding_bottom": 48
+      },
+      "blocks": [
+        {"type": "stat", "settings": {"value": "3 sizes", "label": "S, M, and L"}},
+        {"type": "stat", "settings": {"value": "2 colors", "label": "brown and green"}},
+        {"type": "stat", "settings": {"value": "1 mat", "label": "in the packing list"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "scheme-15ab6c1a-5144-4b7d-a402-482fa31b8c04",
+        "image_position": "right",
+        "eyebrow": "What the photos show",
+        "heading": "A quilted center with a thicker fur edge.",
+        "text": "Product photos show a flat rectangle, not a round nest. A cat is lying on the beige mat in one photo. Another photo mentions a 3D sponge and prints a softness score. That score is not in the written specifications, so it is not listed as a spec here. A description image includes the words “sleep well with vinegar,” which the specification list does not explain.",
+        "cta_label": "Check the size notes",
+        "product_image_index": 4,
+        "image_alt": "Beige rectangular pet mat with a wavy quilted center and a fluffy raised border on a white background",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "bullet", "settings": {"text": "Raised border around the mat"}},
+        {"type": "bullet", "settings": {"text": "Center looks quilted in the photos"}},
+        {"type": "bullet", "settings": {"text": "No cover or extra pillow is listed"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "accent-2",
+        "specs_heading": "Listed sizes",
+        "footnote": "The listing recommends S for pets under 6 kg, M for fat cats or more than one cat, and L for multiple pets.",
+        "notes_heading": "Color names",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "spec", "settings": {"label": "Material", "value": "Bubble velvet, imitation rabbit fur"}},
+        {"type": "spec", "settings": {"label": "S", "value": "50 × 35 cm"}},
+        {"type": "spec", "settings": {"label": "M", "value": "60 × 40 cm"}},
+        {"type": "spec", "settings": {"label": "L", "value": "70 × 50 cm"}},
+        {"type": "spec", "settings": {"label": "Colors", "value": "Lomi brown, Tian green"}},
+        {"type": "spec", "settings": {"label": "Packing list", "value": "Pet mat × 1"}},
+        {"type": "note", "settings": {"text": "Photos show a pale green mat and a beige mat. Those match the two color names. The listing does not give a fill weight or a wash instruction."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "inverse",
+        "faq_heading": "Mat questions",
+        "cta_scheme": "background-2",
+        "cta_heading": "Three sizes, two color names.",
+        "cta_text": "Each option is one pet mat. The listing ties S to pets under 6 kg.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Pick a size",
+        "padding_top": 56,
+        "padding_bottom": 64
+      },
+      "blocks": [
+        {"type": "faq", "settings": {"question": "What sizes are for sale?", "answer": "<p>S is 50 × 35 cm, M is 60 × 40 cm, and L is 70 × 50 cm. Each comes in Lomi brown or Tian green.</p>"}},
+        {"type": "faq", "settings": {"question": "Who does the listing recommend each size for?", "answer": "<p>S for pets under 6 kg, M for fat cats or multi-cat households, and L for multiple pets. No other weight limits are printed.</p>"}},
+        {"type": "faq", "settings": {"question": "What is it made of?", "answer": "<p>The listing says thickened bubble velvet and imitation rabbit fur. Photos show a quilted center and a raised fur border.</p>"}},
+        {"type": "faq", "settings": {"question": "What is in the pack?", "answer": "<p>One pet mat. A softness score printed on a photo is not part of the written specifications.</p>"}},
+        {"type": "policies", "settings": {"question": "How do shipping and returns work?", "answer": "For the full details, see our {shipping_policy} and {refund_policy}.", "shipping_label": "shipping policy", "refund_label": "refund policy"}}
+      ]
+    },
+    {"from_default": "related-products"}
+  ]
+}

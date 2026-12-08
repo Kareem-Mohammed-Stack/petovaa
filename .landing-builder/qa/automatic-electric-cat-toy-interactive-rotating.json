@@ -1,0 +1,67 @@
+{
+  "handle": "automatic-electric-cat-toy-interactive-rotating",
+  "suffix": "lp-automatic-electric-cat-toy-interactive-rotating",
+  "url": "http://127.0.0.1:9292/products/automatic-electric-cat-toy-interactive-rotating?view=lp-automatic-electric-cat-toy-interactive-rotating",
+  "at": "2026-11-29T00:25:24.365Z",
+  "pass": true,
+  "issues": [
+    "note (pre-existing theme issue, not a landing error): related-products: Liquid error (snippets/card-image-swatches line 169): invalid url input)"
+  ],
+  "viewports": {
+    "desktop": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [
+        "related-products: Liquid error (snippets/card-image-swatches line 169): invalid url input)"
+      ],
+      "title": "Automatic Electric Cat Toy Interactive Rotating",
+      "h1": 1,
+      "plSections": 8,
+      "benefits": 6,
+      "genericLabels": false,
+      "imgs": 3,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 6,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 2,
+      "canonicalOk": true,
+      "jsErrors": []
+    },
+    "mobile": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [
+        "related-products: Liquid error (snippets/card-image-swatches line 169): invalid url input)"
+      ],
+      "title": "Automatic Electric Cat Toy Interactive Rotating",
+      "h1": 1,
+      "plSections": 8,
+      "benefits": 6,
+      "genericLabels": false,
+      "imgs": 3,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 6,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 2,
+      "canonicalOk": true,
+      "jsErrors": []
+    }
+  },
+  "ctaScroll": true,
+  "variantSwitch": {
+    "before": "57025311048052",
+    "after": "57025311211892",
+    "changed": true
+  },
+  "atc": "sold out - button disabled (expected for unavailable variant)"
+}

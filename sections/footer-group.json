@@ -1,0 +1,66 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "name": "t:sections.footer.name",
+  "type": "footer",
+  "sections": {
+    "back_to_top_Ca7nbV": {
+      "type": "back-to-top",
+      "settings": {
+        "hide_on_mobile": false,
+        "show_when_precent_of_page": 60,
+        "button_position": "right",
+        "button_bg_color": "#ffffff",
+        "button_border_color": "#dddddd",
+        "icon_color": "#000000",
+        "button_diameter": 44,
+        "icon_size": 20,
+        "horizontal_padding": 20,
+        "vertical_padding": 24
+      }
+    },
+    "footer": {
+      "type": "footer",
+      "settings": {
+        "color_scheme": "background-2",
+        "show_brand_column": true,
+        "brand_tagline": "Home, wellness, and everyday products.",
+        "contact_email": "petova.global@gmail.com",
+        "show_shop_column": true,
+        "show_legal_column": true,
+        "show_collapse": false,
+        "show_border": false,
+        "show_body_font": "head",
+        "newsletter_enable": false,
+        "newsletter_heading": "Subscribe to our emails",
+        "enable_follow_on_shop": false,
+        "show_social": true,
+        "enable_country_selector": false,
+        "enable_language_selector": false,
+        "payment_enable": true,
+        "original": "custom",
+        "payment_icon": "visa,master,paypal,apple_pay,shopify_pay,google_pay",
+        "hide_shopify": true,
+        "copyright": "- Designed and Developed by <a href=\"https://orcaad.com\" title=\"https://orcaad.com\"><strong>OrcaAd</strong></a>",
+        "show_bottom_text": false,
+        "bottom_text": "Note that all content and resources provided on our website are not medical advice nor should they be used as a substitute for professional medical treatment. For medical concerns and/or emergencies, consult your health care provider and emergency services immediately.",
+        "color_bottom_text": "#868686",
+        "show_policy": false,
+        "margin_top": 0,
+        "padding_top": 72,
+        "padding_bottom": 28
+      }
+    }
+  },
+  "order": [
+    "back_to_top_Ca7nbV",
+    "footer"
+  ]
+}

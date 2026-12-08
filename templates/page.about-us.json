@@ -1,0 +1,453 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+/*
+ * ------------------------------------------------------------
+ * Petovaa About Us Page Template
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "hero_about": {
+      "type": "rich-text",
+      "blocks": {
+        "caption_kicker": {
+          "type": "caption",
+          "settings": {
+            "caption": "ABOUT PETOVAA",
+            "text_style": "subtitle",
+            "text_size": "medium"
+          }
+        },
+        "heading_hero": {
+          "type": "heading",
+          "settings": {
+            "heading": "Great finds. Everyday possibilities.",
+            "heading_size": "h0"
+          }
+        },
+        "text_sub": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We curate smart, reliable, and uplifting everyday essentials designed to bring ease, comfort, and joy into your home and routine.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "caption_kicker",
+        "heading_hero",
+        "text_sub"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "background-2",
+        "full_width": true,
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "story_about": {
+      "type": "rich-text",
+      "blocks": {
+        "caption_story": {
+          "type": "caption",
+          "settings": {
+            "caption": "OUR MISSION",
+            "text_style": "subtitle",
+            "text_size": "small"
+          }
+        },
+        "heading_story": {
+          "type": "heading",
+          "settings": {
+            "heading": "Thoughtfully Curated for Real Life",
+            "heading_size": "h1"
+          }
+        },
+        "text_story": {
+          "type": "text",
+          "settings": {
+            "text": "<p>At Petovaa, we believe the items you reach for every day should do more than just get the job done—they should simplify your routine, spark a little joy, and stand the test of time.</p><p>We founded Petovaa to cut through the noise of generic, low-quality products. Instead, we focus on an intentional collection of high-utility finds: from ergonomic pet essentials that keep your companions healthy, to personal wellness tools and smart lifestyle upgrades that help you recharge. Every product in our catalog is rigorously evaluated for durability, safety, and genuine everyday value.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "caption_story",
+        "heading_story",
+        "text_story"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "background-1",
+        "full_width": false,
+        "padding_top": 56,
+        "padding_bottom": 40
+      }
+    },
+    "pillars_about": {
+      "type": "lumin-cards",
+      "blocks": {
+        "card_quality": {
+          "type": "card",
+          "settings": {
+            "large_up_hide": false,
+            "grid_width_desktop": "33.3333333",
+            "medium_hide": false,
+            "grid_width_tablet": "33.3333333",
+            "small_hide": false,
+            "grid_width_mobile": "100",
+            "desktop_card_height": "auto",
+            "padding_size": 32,
+            "padding_size_mobile": 24,
+            "padding_left_mobile": 24,
+            "text_border": 0,
+            "use_video": false,
+            "media_ratio": "100%",
+            "icon_size": 100,
+            "icon_corner": 0,
+            "head": "<strong>Curated Quality</strong>",
+            "use_body_font": false,
+            "head_size_d": 24,
+            "head_size_m": 20,
+            "margin_bottom": 12,
+            "subtitle": "<p>We don’t believe in bloated catalogs. Every item must earn its place through verified utility, safe materials, and lasting craftsmanship.</p>",
+            "text_size_d": 15,
+            "text_size_m": 14,
+            "button-text": "",
+            "button_link": "",
+            "show_secondary": false,
+            "desktop_content_alignment": "center",
+            "show_border": true,
+            "border_color": "rgba(3, 38, 92, 0.12)",
+            "bg_color": "#FAF7F2",
+            "head_color": "#03265c",
+            "text_color": "#03265c"
+          }
+        },
+        "card_family": {
+          "type": "card",
+          "settings": {
+            "large_up_hide": false,
+            "grid_width_desktop": "33.3333333",
+            "medium_hide": false,
+            "grid_width_tablet": "33.3333333",
+            "small_hide": false,
+            "grid_width_mobile": "100",
+            "desktop_card_height": "auto",
+            "padding_size": 32,
+            "padding_size_mobile": 24,
+            "padding_left_mobile": 24,
+            "text_border": 0,
+            "use_video": false,
+            "media_ratio": "100%",
+            "icon_size": 100,
+            "icon_corner": 0,
+            "head": "<strong>Families & Pets First</strong>",
+            "use_body_font": false,
+            "head_size_d": 24,
+            "head_size_m": 20,
+            "margin_bottom": 12,
+            "subtitle": "<p>From playful enrichment for your pets to comforting essentials for you, our finds are chosen to bring ease and happiness to every family member.</p>",
+            "text_size_d": 15,
+            "text_size_m": 14,
+            "button-text": "",
+            "button_link": "",
+            "show_secondary": false,
+            "desktop_content_alignment": "center",
+            "show_border": true,
+            "border_color": "rgba(251, 127, 32, 0.3)",
+            "bg_color": "#FFF5EB",
+            "head_color": "#03265c",
+            "text_color": "#03265c"
+          }
+        },
+        "card_trust": {
+          "type": "card",
+          "settings": {
+            "large_up_hide": false,
+            "grid_width_desktop": "33.3333333",
+            "medium_hide": false,
+            "grid_width_tablet": "33.3333333",
+            "small_hide": false,
+            "grid_width_mobile": "100",
+            "desktop_card_height": "auto",
+            "padding_size": 32,
+            "padding_size_mobile": 24,
+            "padding_left_mobile": 24,
+            "text_border": 0,
+            "use_video": false,
+            "media_ratio": "100%",
+            "icon_size": 100,
+            "icon_corner": 0,
+            "head": "<strong>Our Promise to You</strong>",
+            "use_body_font": false,
+            "head_size_d": 24,
+            "head_size_m": 20,
+            "margin_bottom": 12,
+            "subtitle": "<p>Shipping takes around 14 business days. All orders include tracked shipping. Friendly dedicated support and an ironclad 30-day money-back guarantee — your total satisfaction is our promise.</p>",
+            "text_size_d": 15,
+            "text_size_m": 14,
+            "button-text": "",
+            "button_link": "",
+            "show_secondary": false,
+            "desktop_content_alignment": "center",
+            "show_border": true,
+            "border_color": "rgba(3, 38, 92, 0.12)",
+            "bg_color": "#FAF7F2",
+            "head_color": "#03265c",
+            "text_color": "#03265c"
+          }
+        }
+      },
+      "block_order": [
+        "card_quality",
+        "card_family",
+        "card_trust"
+      ],
+      "settings": {
+        "video_border": 16,
+        "zoom_hover": true,
+        "loading_color": "#FAF7F2",
+        "grid_gap": 20,
+        "color_scheme": "background-1",
+        "padding_top": 24,
+        "padding_bottom": 48,
+        "margin_top": 0,
+        "margin_bottom": 0
+      }
+    },
+    "stats_about": {
+      "type": "lumin-cards",
+      "blocks": {
+        "stat_finds": {
+          "type": "card",
+          "settings": {
+            "large_up_hide": false,
+            "grid_width_desktop": "25",
+            "medium_hide": false,
+            "grid_width_tablet": "50",
+            "small_hide": false,
+            "grid_width_mobile": "50",
+            "desktop_card_height": "auto",
+            "padding_size": 24,
+            "padding_size_mobile": 18,
+            "padding_left_mobile": 18,
+            "text_border": 0,
+            "use_video": false,
+            "media_ratio": "100%",
+            "icon_size": 100,
+            "icon_corner": 0,
+            "head": "<strong>80+</strong>",
+            "use_body_font": false,
+            "head_size_d": 32,
+            "head_size_m": 26,
+            "margin_bottom": 8,
+            "subtitle": "<p>Curated Finds</p>",
+            "text_size_d": 14,
+            "text_size_m": 13,
+            "button-text": "",
+            "button_link": "",
+            "show_secondary": false,
+            "desktop_content_alignment": "center",
+            "show_border": true,
+            "border_color": "rgba(3, 38, 92, 0.08)",
+            "bg_color": "#FAF7F2",
+            "head_color": "#fb7f20",
+            "text_color": "#03265c"
+          }
+        },
+        "stat_quality": {
+          "type": "card",
+          "settings": {
+            "large_up_hide": false,
+            "grid_width_desktop": "25",
+            "medium_hide": false,
+            "grid_width_tablet": "50",
+            "small_hide": false,
+            "grid_width_mobile": "50",
+            "desktop_card_height": "auto",
+            "padding_size": 24,
+            "padding_size_mobile": 18,
+            "padding_left_mobile": 18,
+            "text_border": 0,
+            "use_video": false,
+            "media_ratio": "100%",
+            "icon_size": 100,
+            "icon_corner": 0,
+            "head": "<strong>100%</strong>",
+            "use_body_font": false,
+            "head_size_d": 32,
+            "head_size_m": 26,
+            "margin_bottom": 8,
+            "subtitle": "<p>Quality Checked</p>",
+            "text_size_d": 14,
+            "text_size_m": 13,
+            "button-text": "",
+            "button_link": "",
+            "show_secondary": false,
+            "desktop_content_alignment": "center",
+            "show_border": true,
+            "border_color": "rgba(3, 38, 92, 0.08)",
+            "bg_color": "#FAF7F2",
+            "head_color": "#fb7f20",
+            "text_color": "#03265c"
+          }
+        },
+        "stat_returns": {
+          "type": "card",
+          "settings": {
+            "large_up_hide": false,
+            "grid_width_desktop": "25",
+            "medium_hide": false,
+            "grid_width_tablet": "50",
+            "small_hide": false,
+            "grid_width_mobile": "50",
+            "desktop_card_height": "auto",
+            "padding_size": 24,
+            "padding_size_mobile": 18,
+            "padding_left_mobile": 18,
+            "text_border": 0,
+            "use_video": false,
+            "media_ratio": "100%",
+            "icon_size": 100,
+            "icon_corner": 0,
+            "head": "<strong>30-Day</strong>",
+            "use_body_font": false,
+            "head_size_d": 32,
+            "head_size_m": 26,
+            "margin_bottom": 8,
+            "subtitle": "<p>Easy Returns</p>",
+            "text_size_d": 14,
+            "text_size_m": 13,
+            "button-text": "",
+            "button_link": "",
+            "show_secondary": false,
+            "desktop_content_alignment": "center",
+            "show_border": true,
+            "border_color": "rgba(3, 38, 92, 0.08)",
+            "bg_color": "#FAF7F2",
+            "head_color": "#fb7f20",
+            "text_color": "#03265c"
+          }
+        },
+        "stat_support": {
+          "type": "card",
+          "settings": {
+            "large_up_hide": false,
+            "grid_width_desktop": "25",
+            "medium_hide": false,
+            "grid_width_tablet": "50",
+            "small_hide": false,
+            "grid_width_mobile": "50",
+            "desktop_card_height": "auto",
+            "padding_size": 24,
+            "padding_size_mobile": 18,
+            "padding_left_mobile": 18,
+            "text_border": 0,
+            "use_video": false,
+            "media_ratio": "100%",
+            "icon_size": 100,
+            "icon_corner": 0,
+            "head": "<strong>24/7</strong>",
+            "use_body_font": false,
+            "head_size_d": 32,
+            "head_size_m": 26,
+            "margin_bottom": 8,
+            "subtitle": "<p>Support Team</p>",
+            "text_size_d": 14,
+            "text_size_m": 13,
+            "button-text": "",
+            "button_link": "",
+            "show_secondary": false,
+            "desktop_content_alignment": "center",
+            "show_border": true,
+            "border_color": "rgba(3, 38, 92, 0.08)",
+            "bg_color": "#FAF7F2",
+            "head_color": "#fb7f20",
+            "text_color": "#03265c"
+          }
+        }
+      },
+      "block_order": [
+        "stat_finds",
+        "stat_quality",
+        "stat_returns",
+        "stat_support"
+      ],
+      "settings": {
+        "video_border": 14,
+        "zoom_hover": false,
+        "loading_color": "#FAF7F2",
+        "grid_gap": 16,
+        "color_scheme": "background-1",
+        "padding_top": 20,
+        "padding_bottom": 48,
+        "margin_top": 0,
+        "margin_bottom": 0
+      }
+    },
+    "cta_about": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_cta": {
+          "type": "heading",
+          "settings": {
+            "heading": "Ready to Discover Your Next Everyday Essential?",
+            "heading_size": "h1"
+          }
+        },
+        "text_cta": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Explore our full catalog of customer favorites and experience everyday convenience made simple.</p>"
+          }
+        },
+        "button_cta": {
+          "type": "button",
+          "settings": {
+            "button_label": "Shop All Collections",
+            "button_link": "/collections/all",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_cta",
+        "text_cta",
+        "button_cta"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "background-1",
+        "full_width": false,
+        "padding_top": 48,
+        "padding_bottom": 72
+      }
+    }
+  },
+  "order": [
+    "main",
+    "hero_about",
+    "story_about",
+    "pillars_about",
+    "stats_about",
+    "cta_about"
+  ]
+}

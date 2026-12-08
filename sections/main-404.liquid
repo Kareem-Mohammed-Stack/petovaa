@@ -1,0 +1,169 @@
+{{ 'section-main-page.css' | asset_url | stylesheet_tag }}
+
+<style type="text/css">
+  .petova-normal-policy-page {
+    margin-top: 3rem;
+    margin-bottom: 6rem;
+  }
+  .petova-normal-policy-page .rte h2 {
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: #03265c;
+    margin-top: 2.5rem;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid #edf2f7;
+    padding-bottom: 0.5rem;
+  }
+  .petova-normal-policy-page .rte p,
+  .petova-normal-policy-page .rte li {
+    font-size: 1.5rem;
+    line-height: 1.8;
+    color: #2d3748;
+    margin-bottom: 1.25rem;
+  }
+  .petova-normal-policy-page .petova-policy-highlight {
+    background: #fff8f0;
+    border-left: 4px solid #fb7f20;
+    padding: 1.25rem 1.5rem;
+    border-radius: 0 8px 8px 0;
+    margin: 2rem 0;
+  }
+  .petova-normal-policy-page .petova-policy-highlight p {
+    color: #03265c !important;
+    font-size: 1.6rem;
+    font-weight: 600;
+    margin-bottom: 0;
+  }
+  .petova-normal-policy-page .rte a {
+    color: #fb7f20;
+    text-decoration: underline;
+    font-weight: 600;
+  }
+  .petova-normal-policy-page .rte a:hover {
+    color: #03265c;
+  }
+  .template-404-default {
+    text-align: center;
+    padding: 6rem 1.5rem;
+  }
+  .template-404-default .title {
+    font-size: 2.5rem;
+    color: #03265c;
+    margin-bottom: 1rem;
+  }
+</style>
+
+{%- liquid
+  assign current_path = request.path | downcase
+  assign detected_policy = ''
+
+  if current_path contains 'shipping'
+    assign detected_policy = 'shipping'
+  elsif current_path contains 'refund' or current_path contains 'return'
+    assign detected_policy = 'refund'
+  elsif current_path contains 'privacy'
+    assign detected_policy = 'privacy'
+  elsif current_path contains 'terms'
+    assign detected_policy = 'terms'
+  elsif current_path contains 'about'
+    assign detected_policy = 'about'
+  endif
+-%}
+
+<div class="petova-smart-page-container">
+  {%- comment -%} Normal Policy Page View {%- endcomment -%}
+  <div class="page-width page-width--narrow section-main-page petova-normal-policy-page" id="petova-normal-policy" {% if detected_policy == '' %}style="display: none;"{% endif %}>
+    <div class="rte">
+      <div class="petova-policy-single-view" id="normal-view-shipping" {% unless detected_policy == 'shipping' %}style="display: none;"{% endunless %}>
+        {% render 'petova-policy-content', policy_type: 'shipping' %}
+      </div>
+
+      <div class="petova-policy-single-view" id="normal-view-refund" {% unless detected_policy == 'refund' %}style="display: none;"{% endunless %}>
+        {% render 'petova-policy-content', policy_type: 'refund' %}
+      </div>
+
+      <div class="petova-policy-single-view" id="normal-view-privacy" {% unless detected_policy == 'privacy' %}style="display: none;"{% endunless %}>
+        {% render 'petova-policy-content', policy_type: 'privacy' %}
+      </div>
+
+      <div class="petova-policy-single-view" id="normal-view-terms" {% unless detected_policy == 'terms' %}style="display: none;"{% endunless %}>
+        {% render 'petova-policy-content', policy_type: 'terms' %}
+      </div>
+
+      <div class="petova-policy-single-view" id="normal-view-about" {% unless detected_policy == 'about' %}style="display: none;"{% endunless %}>
+        {% render 'petova-policy-content', policy_type: 'about' %}
+      </div>
+    </div>
+  </div>
+
+  {%- comment -%} Default 404 View for real missing pages {%- endcomment -%}
+  <div class="template-404-default page-width" id="petova-default-404" {% if detected_policy != '' %}style="display: none;"{% endif %}>
+    <p style="color: #fb7f20; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 0.5rem;">
+      {{ 'templates.404.subtext' | t }}
+    </p>
+    <h1 class="title">
+      {{ 'templates.404.title' | t }}
+    </h1>
+    <p style="color: #4a5568; max-width: 500px; margin: 0 auto 2rem; font-size: 1.1rem;">
+      The page you are looking for may have moved or is temporarily unavailable.
+    </p>
+    <a href="{{ routes.all_products_collection_url }}" class="button button--primary" style="background: #03265c; border-color: #03265c;">
+      {{ 'general.continue_shopping' | t }}
+    </a>
+  </div>
+</div>
+
+<script>
+  (function() {
+    function resolvePolicyPage() {
+      var pathname = (window.location.pathname || '').toLowerCase();
+      var hash = (window.location.hash || '').toLowerCase();
+      var pathOrHash = pathname + ' ' + hash;
+
+      var type = null;
+      if (pathOrHash.indexOf('shipping') !== -1) {
+        type = 'shipping';
+      } else if (pathOrHash.indexOf('refund') !== -1 || pathOrHash.indexOf('return') !== -1) {
+        type = 'refund';
+      } else if (pathOrHash.indexOf('privacy') !== -1) {
+        type = 'privacy';
+      } else if (pathOrHash.indexOf('term') !== -1) {
+        type = 'terms';
+      } else if (pathOrHash.indexOf('about') !== -1) {
+        type = 'about';
+      }
+
+      if (type) {
+        var defaultBox = document.getElementById('petova-default-404');
+        var pageBox = document.getElementById('petova-normal-policy');
+        if (defaultBox) defaultBox.style.display = 'none';
+        if (pageBox) pageBox.style.display = 'block';
+
+        var views = document.querySelectorAll('.petova-policy-single-view');
+        for (var i = 0; i < views.length; i++) {
+          views[i].style.display = 'none';
+        }
+
+        var activeView = document.getElementById('normal-view-' + type);
+        if (activeView) activeView.style.display = 'block';
+
+        var titles = {
+          shipping: 'Shipping Policy – Petova',
+          refund: 'Refund Policy – Petova',
+          privacy: 'Privacy Policy – Petova',
+          terms: 'Terms of Service – Petova',
+          about: 'About Us – Petova'
+        };
+        if (titles[type]) {
+          document.title = titles[type];
+        }
+      }
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', resolvePolicyPage);
+    } else {
+      resolvePolicyPage();
+    }
+  })();
+</script>

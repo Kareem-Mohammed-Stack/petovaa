@@ -1,0 +1,572 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "title_JizAxD": {
+          "type": "title",
+          "settings": {
+            "title_size": 28,
+            "title_height": 120,
+            "text_transform": "none"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "price_style": "price",
+            "price_size": 23,
+            "badge_text_1": 13,
+            "price_first": false,
+            "badge_bg_1": "#fb7f20",
+            "badge_price_1": "#ffffff",
+            "price_size_2": 1,
+            "badge_price": "#8b8d8f",
+            "price_bold_2": false,
+            "sale_price_color": "#fb7f20",
+            "regular_price_color": "#212121",
+            "price_bold": true,
+            "badge_hide": false,
+            "taxes_hide": true,
+            "shipping_hide": true,
+            "padding_top": 4,
+            "padding_bottom": 4
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "label_style": "body",
+            "font_size": 14,
+            "font_style": "normal",
+            "swatchType": "variantImage",
+            "optionName": "Color",
+            "swatchStyle": "square-round-corners",
+            "swatchSize": 48,
+            "swatchHeight": 48,
+            "size_trigger": "Size",
+            "chart_id": "Size Chart",
+            "size_page": ""
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_full_button": true,
+            "lm_main_button": "#fb7f20",
+            "lm_main_button_gr": "linear-gradient(108deg, #fb7f20, #e06810 68%)",
+            "lm_main_text": "#ffffff",
+            "lm_button_animation": "glowing",
+            "show_gift_card_recipient": true,
+            "skip_cart": false,
+            "cart_text": ""
+          }
+        },
+        "payment_WzytkV": {
+          "type": "payment",
+          "settings": {
+            "original": "custom",
+            "payment_icon": "visa,master,paypal,apple_pay,shopify-pay,google-pay",
+            "payment_content_alignment": "center"
+          }
+        },
+        "icon_with_text": {
+          "type": "icon-with-text",
+          "settings": {
+            "layout": "horizontal",
+            "color_scheme": "accent-2",
+            "icon_font_size": 11,
+            "icon_1": "box",
+            "heading_1": "<strong>FREE SHIPPING WORLDWIDE</strong>",
+            "icon_2": "return",
+            "heading_2": "<strong>14 DAY RETURNS</strong>",
+            "icon_3": "chat_bubble",
+            "heading_3": "<strong>24/7 SUPPORT</strong>"
+          }
+        },
+        "collapsible_description_J7mCJj": {
+          "type": "collapsible_description",
+          "settings": {
+            "heading": "Description",
+            "icon": "none",
+            "content": "",
+            "page": ""
+          }
+        },
+        "tab_shipping": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Shipping Policy",
+            "icon": "none",
+            "content": "<p>Shipping takes around 14 business days. All orders include tracked shipping.</p>",
+            "page": ""
+          }
+        },
+        "tab_returns": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Return Policy",
+            "icon": "none",
+            "content": "<p>Your satisfaction is our priority. You may return eligible items within 14 days of delivery. Refunds are issued within 14 days after we receive and approve your return.</p>",
+            "page": ""
+          }
+        },
+        "tab_service": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Customer Service",
+            "icon": "none",
+            "content": "<p>Need help? Our friendly team is just an email away.</p><p><a href=\"mailto:petova.global@gmail.com\">petova.global@gmail.com</a></p>",
+            "page": ""
+          }
+        },
+        "pl_badge": {
+          "type": "text",
+          "settings": {
+            "text": "Bamboo and wood · Adjustable height · Dual or single bowl",
+            "text_style": "body"
+          }
+        },
+        "pl_benefits": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{% render 'petovaa-pl-benefits', items: 'ruler|Adjustable height for any size dog;;bone|Raised bowls ease neck and joint strain;;leaf|Natural bamboo and wood build;;shield|Wide base resists tipping and sliding;;bowl|Dual-bowl or single-bowl styles;;home|Natural wood tone fits your decor' %}"
+          }
+        }
+      },
+      "block_order": [
+        "title_JizAxD",
+        "pl_badge",
+        "pl_benefits",
+        "price",
+        "variant_picker",
+        "buy_buttons",
+        "payment_WzytkV",
+        "icon_with_text",
+        "collapsible_description_J7mCJj",
+        "tab_shipping",
+        "tab_returns",
+        "tab_service"
+      ],
+      "custom_css": [],
+      "settings": {
+        "enable_sticky_info": true,
+        "show_feature_media": true,
+        "color_scheme": "",
+        "show_container": false,
+        "container_radius": 10,
+        "container_padding": 30,
+        "container_color": "#ffffff",
+        "container_border_color": "#87725d",
+        "container_text": "",
+        "container_text_bg": "#212121",
+        "container_text_txt": "#ffffff",
+        "show_container_mb": false,
+        "container_padding_mb": 20,
+        "container_radius_mb": 8,
+        "container_color_mb": "#ffffff",
+        "container_border_color_mb": "#87725d",
+        "media_size": "medium",
+        "constrain_to_viewport": false,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail",
+        "thumbnail_size": 70,
+        "thumbnail_radius": 4,
+        "media_position": "left",
+        "image_zoom": "none",
+        "mobile_thumbnails": "show",
+        "show_full_image": true,
+        "first_image_size": 100,
+        "second_image_size": 0,
+        "hide_variants": true,
+        "enable_video_looping": true,
+        "padding_top": 8,
+        "padding_bottom": 76,
+        "padding_top_mb": 0,
+        "padding_bottom_mb": 36
+      }
+    },
+    "pl_01_hero": {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "scheme-15ab6c1a-5144-4b7d-a402-482fa31b8c04",
+        "eyebrow": "Raised dog feeder",
+        "heading": "Mealtime at the right height.",
+        "text": "A bamboo and wood stand that lifts the bowls off the floor and adjusts to your dog’s size, so eating and drinking take less bending and stretching.",
+        "cta_label": "Choose your style",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 3,
+        "image_alt": "Natural bamboo raised bowl stand with two stainless steel bowls on a white background",
+        "padding_top": 72,
+        "padding_bottom": 72
+      },
+      "blocks": {
+        "stat_1": {
+          "type": "stat",
+          "settings": {
+            "value": "3 styles",
+            "label": "two dual-bowl, one single-bowl"
+          }
+        },
+        "stat_2": {
+          "type": "stat",
+          "settings": {
+            "value": "Adjustable",
+            "label": "height for small to large dogs"
+          }
+        },
+        "stat_3": {
+          "type": "stat",
+          "settings": {
+            "value": "Bamboo + wood",
+            "label": "natural, sturdy build"
+          }
+        }
+      },
+      "block_order": [
+        "stat_1",
+        "stat_2",
+        "stat_3"
+      ]
+    },
+    "pl_02_image_text": {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "background-1",
+        "image_position": "left",
+        "eyebrow": "One stand, many sizes",
+        "heading": "Set the height to fit your dog",
+        "text": "The legs have a row of holes and screw knobs, so you can raise or lower the bowls as needed. The listing photos show the stand set for everything from small pets to large dogs.",
+        "cta_label": "",
+        "product_image_index": 1,
+        "image_alt": "Bamboo bowl stand with pour-in water and food, and a row of small and large pets eating at different stand heights",
+        "padding_top": 72,
+        "padding_bottom": 72
+      },
+      "blocks": {
+        "bullet_1": {
+          "type": "bullet",
+          "settings": {
+            "text": "Adjustable riser structure"
+          }
+        },
+        "bullet_2": {
+          "type": "bullet",
+          "settings": {
+            "text": "Suited to small and large pets"
+          }
+        },
+        "bullet_3": {
+          "type": "bullet",
+          "settings": {
+            "text": "Holes and screw knobs on the legs"
+          }
+        }
+      },
+      "block_order": [
+        "bullet_1",
+        "bullet_2",
+        "bullet_3"
+      ]
+    },
+    "pl_03_features": {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "color_scheme": "accent-2",
+        "heading": "Why a raised feeder",
+        "columns": "3",
+        "padding_top": 72,
+        "padding_bottom": 72
+      },
+      "blocks": {
+        "feature_1": {
+          "type": "feature",
+          "settings": {
+            "title": "Less strain at mealtime",
+            "text": "Raising the bowls is designed to reduce neck and joint strain while your dog eats and drinks, and to encourage better posture."
+          }
+        },
+        "feature_2": {
+          "type": "feature",
+          "settings": {
+            "title": "Stays in place",
+            "text": "A wide base is designed to stop the stand tipping or sliding while your dog eats or drinks with enthusiasm."
+          }
+        },
+        "feature_3": {
+          "type": "feature",
+          "settings": {
+            "title": "Looks good at home",
+            "text": "The natural wood color blends in with most home decor, so the feeding corner looks tidy."
+          }
+        }
+      },
+      "block_order": [
+        "feature_1",
+        "feature_2",
+        "feature_3"
+      ]
+    },
+    "pl_04_image_text": {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "inverse",
+        "image_position": "right",
+        "eyebrow": "Natural materials",
+        "heading": "Bamboo and wood instead of plastic",
+        "text": "Crafted from durable bamboo and wood, this stand is an eco-friendly, sturdy alternative to plastic stands. Pick two bowls for food and water, or a single-bowl stand for a smaller setup.",
+        "cta_label": "",
+        "product_image_index": 2,
+        "image_alt": "Beagle eating dry food from a bowl on the raised bamboo stand",
+        "padding_top": 72,
+        "padding_bottom": 72
+      },
+      "blocks": {
+        "bullet_1": {
+          "type": "bullet",
+          "settings": {
+            "text": "Durable bamboo and wood construction"
+          }
+        },
+        "bullet_2": {
+          "type": "bullet",
+          "settings": {
+            "text": "Style 1 and Style 2 dual-bowl stands"
+          }
+        },
+        "bullet_3": {
+          "type": "bullet",
+          "settings": {
+            "text": "Single-bowl style available"
+          }
+        }
+      },
+      "block_order": [
+        "bullet_1",
+        "bullet_2",
+        "bullet_3"
+      ]
+    },
+    "pl_05_steps": {
+      "type": "petovaa-pl-steps",
+      "settings": {
+        "color_scheme": "background-1",
+        "heading": "Setting it up",
+        "padding_top": 72,
+        "padding_bottom": 72
+      },
+      "blocks": {
+        "step_1": {
+          "type": "step",
+          "settings": {
+            "title": "Pick your style",
+            "text": "Choose a dual-bowl stand for food and water, or the single-bowl stand."
+          }
+        },
+        "step_2": {
+          "type": "step",
+          "settings": {
+            "title": "Set the height",
+            "text": "Move the bowl platform to the hole that suits your dog and fix it with the screw knobs."
+          }
+        },
+        "step_3": {
+          "type": "step",
+          "settings": {
+            "title": "Add food and water",
+            "text": "Place the bowls on the stand and fill them."
+          }
+        }
+      },
+      "block_order": [
+        "step_1",
+        "step_2",
+        "step_3"
+      ]
+    },
+    "pl_06_specs": {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "accent-2",
+        "specs_heading": "Specifications",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Good to know",
+        "padding_top": 72,
+        "padding_bottom": 72
+      },
+      "blocks": {
+        "spec_1": {
+          "type": "spec",
+          "settings": {
+            "label": "Material",
+            "value": "Bamboo and wood"
+          }
+        },
+        "spec_2": {
+          "type": "spec",
+          "settings": {
+            "label": "Color",
+            "value": "Natural wood color"
+          }
+        },
+        "spec_3": {
+          "type": "spec",
+          "settings": {
+            "label": "Style options",
+            "value": "Style 1 (dual-bowl stand), Style 2 (dual-bowl stand), Single bowl stand"
+          }
+        },
+        "spec_4": {
+          "type": "spec",
+          "settings": {
+            "label": "Category",
+            "value": "Pet feeding accessories"
+          }
+        },
+        "spec_5": {
+          "type": "spec",
+          "settings": {
+            "label": "In the box",
+            "value": "Wooden stand x 1; bowl x 2 (Style 1 and 2) or bowl x 1 (Single bowl)"
+          }
+        },
+        "note_6": {
+          "type": "note",
+          "settings": {
+            "text": "If your dog has neck, back or joint problems, ask your vet which feeding height is right."
+          }
+        },
+        "note_7": {
+          "type": "note",
+          "settings": {
+            "text": "Wipe the bamboo clean with a damp cloth rather than soaking it."
+          }
+        }
+      },
+      "block_order": [
+        "spec_1",
+        "spec_2",
+        "spec_3",
+        "spec_4",
+        "spec_5",
+        "note_6",
+        "note_7"
+      ]
+    },
+    "pl_07_faq_cta": {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "background-1",
+        "faq_heading": "Frequently asked questions",
+        "cta_scheme": "scheme-15ab6c1a-5144-4b7d-a402-482fa31b8c04",
+        "cta_heading": "Lift the bowls, keep the look.",
+        "cta_text": "Choose a dual-bowl or single-bowl stand and set it to the height that suits your dog.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Choose your style",
+        "padding_top": 72,
+        "padding_bottom": 72
+      },
+      "blocks": {
+        "faq_1": {
+          "type": "faq",
+          "settings": {
+            "question": "Is the height adjustable?",
+            "answer": "<p>Yes. It has an adjustable riser structure so you can change the height for different dog sizes and breeds.</p>"
+          }
+        },
+        "faq_2": {
+          "type": "faq",
+          "settings": {
+            "question": "Which style should I choose?",
+            "answer": "<p>Style 1 and Style 2 are dual-bowl stands, handy for food and water side by side. The Single bowl option holds one bowl.</p>"
+          }
+        },
+        "faq_3": {
+          "type": "faq",
+          "settings": {
+            "question": "What is it made of?",
+            "answer": "<p>The stand is made of bamboo and wood in a natural wood color.</p>"
+          }
+        },
+        "faq_4": {
+          "type": "faq",
+          "settings": {
+            "question": "Will it slide or tip over?",
+            "answer": "<p>It is designed with a wide base to prevent tipping and sliding while pets eat or drink.</p>"
+          }
+        },
+        "faq_5": {
+          "type": "faq",
+          "settings": {
+            "question": "What is included?",
+            "answer": "<p>One wooden stand, plus two bowls for Style 1 and Style 2, or one bowl for the Single bowl style.</p>"
+          }
+        },
+        "faq_6": {
+          "type": "faq",
+          "settings": {
+            "question": "Is it suitable for small and large dogs?",
+            "answer": "<p>Yes. The adjustable design is made to suit different dog sizes and breeds.</p>"
+          }
+        },
+        "policies_7": {
+          "type": "policies",
+          "settings": {
+            "question": "How do shipping and returns work?",
+            "answer": "For the full details, see our {shipping_policy} and {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      },
+      "block_order": [
+        "faq_1",
+        "faq_2",
+        "faq_3",
+        "faq_4",
+        "faq_5",
+        "faq_6",
+        "policies_7"
+      ]
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "heading": "You may also like",
+        "heading_size": "h2",
+        "collection_text_alignment": "left",
+        "products_to_show": 8,
+        "columns_desktop": 4,
+        "color_scheme": "background-1",
+        "image_ratio": "adapt",
+        "image_no_crop": true,
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_quick_desc": false,
+        "quick_desc_legth": 90,
+        "quick_desc_size": 13,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    }
+  },
+  "order": [
+    "main",
+    "pl_01_hero",
+    "pl_02_image_text",
+    "pl_03_features",
+    "pl_04_image_text",
+    "pl_05_steps",
+    "pl_06_specs",
+    "pl_07_faq_cta",
+    "related-products"
+  ]
+}

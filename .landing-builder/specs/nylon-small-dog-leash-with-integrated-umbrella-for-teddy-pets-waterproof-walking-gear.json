@@ -1,0 +1,134 @@
+{
+  "handle": "nylon-small-dog-leash-with-integrated-umbrella-for-teddy-pets-waterproof-walking-gear",
+  "suffix": "lp-nylon-small-dog-leash-with-integrated-umbrella-for-teddy",
+  "badge": "67.5 cm · One umbrella leash",
+  "benefits": [
+    ["umbrella", "Clear canopy in the photos"],
+    ["ruler", "Listed length 67.5 cm"],
+    ["pin", "Chain with a metal clasp"],
+    ["hand", "White J-hook handle"],
+    ["paw", "Listed for small dogs"],
+    ["layers", "Nylon, per the listing"]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "scheme-15ab6c1a-5144-4b7d-a402-482fa31b8c04",
+        "eyebrow": "Walking umbrella",
+        "heading": "A clear canopy with a leash chain.",
+        "text": "The listing calls this a nylon pet umbrella and leash, 67.5 cm long, for small dogs such as Teddy. Photos show a clear canopy, metal ribs, a white J-hook, and a short chain with a clasp. One piece is in the box.",
+        "cta_label": "See the umbrella leash",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 4,
+        "image_alt": "Clear dome umbrella with metal ribs, a white J-shaped handle, and a short metal chain hanging inside the canopy, on a white background",
+        "padding_top": 64,
+        "padding_bottom": 64
+      },
+      "blocks": [
+        {"type": "stat", "settings": {"value": "67.5 cm", "label": "listed length"}},
+        {"type": "stat", "settings": {"value": "1 piece", "label": "umbrella leash"}},
+        {"type": "stat", "settings": {"value": "Small dogs", "label": "as listed"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "background-1",
+        "image_position": "right",
+        "eyebrow": "On a walk",
+        "heading": "The canopy sits over a small dog.",
+        "text": "One photo shows a small white dog in a harness on wet pavement, with the clear canopy held above it and a line running up to the person. The description says the umbrella and leash are meant to keep the pet dry while walking. The harness in that photo is not listed in the packing list.",
+        "cta_label": "Check the specs",
+        "product_image_index": 0,
+        "image_alt": "Small white dog wearing a gray harness under a clear umbrella on wet pavement, with a person in jeans holding the line",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "bullet", "settings": {"text": "Clear canopy over the dog"}},
+        {"type": "bullet", "settings": {"text": "Line runs from the dog to the handler"}},
+        {"type": "bullet", "settings": {"text": "Packing list is the umbrella leash only"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "color_scheme": "accent-2",
+        "eyebrow": "What the photos show",
+        "heading": "Ribs, a hook, and a clasp.",
+        "text": "Close-ups show metal ribs under a clear canopy, a white curved handle, and a metal chain ending in a lobster clasp. The listing names the material as nylon and the style as umbrella.",
+        "columns": "3",
+        "padding_top": 56,
+        "padding_bottom": 56
+      },
+      "blocks": [
+        {"type": "feature", "settings": {"icon": "umbrella", "title": "Clear canopy", "text": "The product photos show a transparent dome, not a fabric cover."}},
+        {"type": "feature", "settings": {"icon": "shield", "title": "Metal ribs", "text": "Silver ribs run from the center of the canopy to the edge."}},
+        {"type": "feature", "settings": {"icon": "pin", "title": "Chain and clasp", "text": "A short chain ends in a lobster clasp. Photo text says it attaches at the collar."}},
+        {"type": "feature", "settings": {"icon": "hand", "title": "J-hook", "text": "The handle in the product photo is a white J-hook on a slim shaft."}},
+        {"type": "feature", "settings": {"icon": "ruler", "title": "67.5 cm", "text": "The only size option is 67.5 cm length."}},
+        {"type": "feature", "settings": {"icon": "paw", "title": "Small dogs", "text": "The listing names small dogs, with Teddy as the example."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-steps",
+      "settings": {
+        "color_scheme": "background-2",
+        "eyebrow": "On a rainy walk",
+        "heading": "Open it, clip it, hold the hook.",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "step", "settings": {"title": "Open the canopy", "text": "Photos show a clear dome on metal ribs with a white J-hook at the top."}},
+        {"type": "step", "settings": {"title": "Clip the chain", "text": "The close-up shows a lobster clasp on a short metal chain. The photo caption says it attaches to the collar."}},
+        {"type": "step", "settings": {"title": "Hold the handle", "text": "The listing describes it as a leash and umbrella together, so one person holds the hook while the dog walks under the canopy."}},
+        {"type": "step", "settings": {"title": "Match the size", "text": "The only listed length is 67.5 cm, and the listing points it at small dogs."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "inverse",
+        "specs_heading": "Listed specifications",
+        "footnote": "Specifications are provided by the manufacturer. Canopy and hardware details are from the product photos.",
+        "notes_heading": "Good to know",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "spec", "settings": {"label": "Type", "value": "Pet umbrella / dog leash"}},
+        {"type": "spec", "settings": {"label": "Material", "value": "Nylon, as listed"}},
+        {"type": "spec", "settings": {"label": "Length", "value": "67.5 cm"}},
+        {"type": "spec", "settings": {"label": "Style", "value": "Umbrella"}},
+        {"type": "spec", "settings": {"label": "Pets", "value": "Small dogs, Teddy given as an example"}},
+        {"type": "spec", "settings": {"label": "In the box", "value": "1 pet umbrella leash"}},
+        {"type": "note", "settings": {"text": "The title calls this waterproof walking gear. The description says it is meant to keep the pet dry on walks. It does not list a waterproof rating."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "background-1",
+        "faq_heading": "Umbrella leash questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "One size, one umbrella leash.",
+        "cta_text": "67.5 cm, listed for small dogs. The box contains the umbrella leash.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Add the umbrella leash",
+        "padding_top": 64,
+        "padding_bottom": 72
+      },
+      "blocks": [
+        {"type": "faq", "settings": {"question": "What size is it?", "answer": "<p>The only option is 67.5 cm length. The listing says it is for small dogs, with Teddy as an example.</p>"}},
+        {"type": "faq", "settings": {"question": "What is it made of?", "answer": "<p>The specification list says nylon. The photos show a clear canopy, metal ribs, a white J-hook, and a metal chain with a clasp.</p>"}},
+        {"type": "faq", "settings": {"question": "Does a harness come with it?", "answer": "<p>No. The packing list is one pet umbrella leash. A harness appears on the dog in a lifestyle photo, and it is not listed as included.</p>"}},
+        {"type": "faq", "settings": {"question": "How does the leash attach?", "answer": "<p>Photos show a short metal chain ending in a lobster clasp. The caption on that photo says it attaches to the collar.</p>"}},
+        {"type": "policies", "settings": {"question": "How do shipping and returns work?", "answer": "For the full details, see our {shipping_policy} and {refund_policy}.", "shipping_label": "shipping policy", "refund_label": "refund policy"}}
+      ]
+    },
+    {"from_default": "related-products"}
+  ]
+}

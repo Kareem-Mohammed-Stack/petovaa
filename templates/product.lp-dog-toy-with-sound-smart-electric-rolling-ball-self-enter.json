@@ -1,0 +1,596 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "title_JizAxD": {
+          "type": "title",
+          "settings": {
+            "title_size": 28,
+            "title_height": 120,
+            "text_transform": "none"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "price_style": "price",
+            "price_size": 23,
+            "badge_text_1": 13,
+            "price_first": false,
+            "badge_bg_1": "#fb7f20",
+            "badge_price_1": "#ffffff",
+            "price_size_2": 1,
+            "badge_price": "#8b8d8f",
+            "price_bold_2": false,
+            "sale_price_color": "#fb7f20",
+            "regular_price_color": "#212121",
+            "price_bold": true,
+            "badge_hide": false,
+            "taxes_hide": true,
+            "shipping_hide": true,
+            "padding_top": 4,
+            "padding_bottom": 4
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "label_style": "body",
+            "font_size": 14,
+            "font_style": "normal",
+            "swatchType": "variantImage",
+            "optionName": "Color",
+            "swatchStyle": "square-round-corners",
+            "swatchSize": 48,
+            "swatchHeight": 48,
+            "size_trigger": "Size",
+            "chart_id": "Size Chart",
+            "size_page": ""
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_full_button": true,
+            "lm_main_button": "#fb7f20",
+            "lm_main_button_gr": "linear-gradient(108deg, #fb7f20, #e06810 68%)",
+            "lm_main_text": "#ffffff",
+            "lm_button_animation": "glowing",
+            "show_gift_card_recipient": true,
+            "skip_cart": false,
+            "cart_text": ""
+          }
+        },
+        "payment_WzytkV": {
+          "type": "payment",
+          "settings": {
+            "original": "custom",
+            "payment_icon": "visa,master,paypal,apple_pay,shopify-pay,google-pay",
+            "payment_content_alignment": "center"
+          }
+        },
+        "icon_with_text": {
+          "type": "icon-with-text",
+          "settings": {
+            "layout": "horizontal",
+            "color_scheme": "accent-2",
+            "icon_font_size": 11,
+            "icon_1": "box",
+            "heading_1": "<strong>FREE SHIPPING WORLDWIDE</strong>",
+            "icon_2": "return",
+            "heading_2": "<strong>14 DAY RETURNS</strong>",
+            "icon_3": "chat_bubble",
+            "heading_3": "<strong>24/7 SUPPORT</strong>"
+          }
+        },
+        "collapsible_description_J7mCJj": {
+          "type": "collapsible_description",
+          "settings": {
+            "heading": "Description",
+            "icon": "none",
+            "content": "",
+            "page": ""
+          }
+        },
+        "tab_shipping": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Shipping Policy",
+            "icon": "none",
+            "content": "<p>Shipping takes around 14 business days. All orders include tracked shipping.</p>",
+            "page": ""
+          }
+        },
+        "tab_returns": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Return Policy",
+            "icon": "none",
+            "content": "<p>Your satisfaction is our priority. You may return eligible items within 14 days of delivery. Refunds are issued within 14 days after we receive and approve your return.</p>",
+            "page": ""
+          }
+        },
+        "tab_service": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Customer Service",
+            "icon": "none",
+            "content": "<p>Need help? Our friendly team is just an email away.</p><p><a href=\"mailto:petova.global@gmail.com\">petova.global@gmail.com</a></p>",
+            "page": ""
+          }
+        },
+        "pl_badge": {
+          "type": "text",
+          "settings": {
+            "text": "ABS body · Sound or silent options",
+            "text_style": "body"
+          }
+        },
+        "pl_benefits": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{% render 'petovaa-pl-benefits', items: 'ball|Electric ball rolls on its own;;volume|Bird chirp on sound models;;tooth|Bumpy surface for chewing;;bone|Knotted rope on the ball;;battery|300 mAh on powered models;;layers|ABS body, listed at 203 g' %}"
+          }
+        }
+      },
+      "block_order": [
+        "title_JizAxD",
+        "pl_badge",
+        "pl_benefits",
+        "price",
+        "variant_picker",
+        "buy_buttons",
+        "payment_WzytkV",
+        "icon_with_text",
+        "collapsible_description_J7mCJj",
+        "tab_shipping",
+        "tab_returns",
+        "tab_service"
+      ],
+      "custom_css": [],
+      "settings": {
+        "enable_sticky_info": true,
+        "show_feature_media": true,
+        "color_scheme": "",
+        "show_container": false,
+        "container_radius": 10,
+        "container_padding": 30,
+        "container_color": "#ffffff",
+        "container_border_color": "#87725d",
+        "container_text": "",
+        "container_text_bg": "#212121",
+        "container_text_txt": "#ffffff",
+        "show_container_mb": false,
+        "container_padding_mb": 20,
+        "container_radius_mb": 8,
+        "container_color_mb": "#ffffff",
+        "container_border_color_mb": "#87725d",
+        "media_size": "medium",
+        "constrain_to_viewport": false,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail",
+        "thumbnail_size": 70,
+        "thumbnail_radius": 4,
+        "media_position": "left",
+        "image_zoom": "none",
+        "mobile_thumbnails": "show",
+        "show_full_image": true,
+        "first_image_size": 100,
+        "second_image_size": 0,
+        "hide_variants": true,
+        "enable_video_looping": true,
+        "padding_top": 8,
+        "padding_bottom": 76,
+        "padding_top_mb": 0,
+        "padding_bottom_mb": 36
+      }
+    },
+    "pl_01_hero": {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "scheme-15ab6c1a-5144-4b7d-a402-482fa31b8c04",
+        "eyebrow": "Knot toy",
+        "heading": "A rolling ball with a knotted rope.",
+        "text": "The listing describes an ABS knot toy that rolls on its own. Blue and orange options are named as sound balls. Red and green are named as silent rolling balls. A fifth option is the chew-knot ball. Photos show a ribbed ball with a knotted rope, and a small white dog pulling the rope on a tile floor.",
+        "cta_label": "See the options",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 4,
+        "image_alt": "Orange and blue ribbed plastic balls, each with a matching knotted rope, side by side on a white background",
+        "padding_top": 64,
+        "padding_bottom": 64
+      },
+      "blocks": {
+        "stat_1": {
+          "type": "stat",
+          "settings": {
+            "value": "203 g",
+            "label": "listed weight"
+          }
+        },
+        "stat_2": {
+          "type": "stat",
+          "settings": {
+            "value": "300 mAh",
+            "label": "powered models"
+          }
+        },
+        "stat_3": {
+          "type": "stat",
+          "settings": {
+            "value": "ABS",
+            "label": "listed material"
+          }
+        }
+      },
+      "block_order": [
+        "stat_1",
+        "stat_2",
+        "stat_3"
+      ]
+    },
+    "pl_02_features": {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "color_scheme": "background-1",
+        "eyebrow": "What the listing says",
+        "heading": "Roll, chirp, or stay quiet.",
+        "text": "Not every option does the same thing. The names on the product options split sound balls from silent rolling balls.",
+        "columns": "3",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": {
+        "feature_1": {
+          "type": "feature",
+          "settings": {
+            "icon": "ball",
+            "title": "Self-moving roll",
+            "text": "The description says an electric rolling mechanism starts chase and play."
+          }
+        },
+        "feature_2": {
+          "type": "feature",
+          "settings": {
+            "icon": "volume",
+            "title": "Chirp on some models",
+            "text": "Interactive sound is listed as bird chirping. Blue and orange options are the sound balls."
+          }
+        },
+        "feature_3": {
+          "type": "feature",
+          "settings": {
+            "icon": "tooth",
+            "title": "Bumpy chew surface",
+            "text": "The listing says the texture helps clean teeth and massage gums during a bite."
+          }
+        },
+        "feature_4": {
+          "type": "feature",
+          "settings": {
+            "icon": "bone",
+            "title": "Knotted rope",
+            "text": "Photos show a knotted rope on the ball. A replacement rope is listed if that option is selected."
+          }
+        },
+        "feature_5": {
+          "type": "feature",
+          "settings": {
+            "icon": "battery",
+            "title": "300 mAh battery",
+            "text": "Battery capacity is listed as 300 mAh for the models that use it."
+          }
+        },
+        "feature_6": {
+          "type": "feature",
+          "settings": {
+            "icon": "layers",
+            "title": "ABS, about 203 g",
+            "text": "Material is ABS. Weight is listed as 203 g. The category is knot toys."
+          }
+        }
+      },
+      "block_order": [
+        "feature_1",
+        "feature_2",
+        "feature_3",
+        "feature_4",
+        "feature_5",
+        "feature_6"
+      ]
+    },
+    "pl_03_image_text": {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "inverse",
+        "image_position": "left",
+        "eyebrow": "In the photos",
+        "heading": "A rope to pull, a ball that sits on the floor.",
+        "text": "Photos show a small white dog on gray tile, holding the orange rope while an orange ball and a blue ball sit nearby. The balls are ribbed plastic with a clear band and a knotted rope. The description also names strawberry and ice cream models; those shapes are not what these photos show.",
+        "cta_label": "Read the specs",
+        "product_image_index": 3,
+        "image_alt": "Small white dog on a gray tile floor, mouth open, holding the rope of an orange ribbed ball, with a blue ball behind",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": {
+        "bullet_1": {
+          "type": "bullet",
+          "settings": {
+            "text": "Tagged for cats and dogs; the write-up talks about dogs"
+          }
+        },
+        "bullet_2": {
+          "type": "bullet",
+          "settings": {
+            "text": "Bite-resistant material is listed as a way to last through chewing"
+          }
+        },
+        "bullet_3": {
+          "type": "bullet",
+          "settings": {
+            "text": "One photo labels a woven rope ball as 6 cm across"
+          }
+        }
+      },
+      "block_order": [
+        "bullet_1",
+        "bullet_2",
+        "bullet_3"
+      ]
+    },
+    "pl_04_steps": {
+      "type": "petovaa-pl-steps",
+      "settings": {
+        "color_scheme": "background-2",
+        "eyebrow": "Using it",
+        "heading": "Pick the model, then set it down.",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": {
+        "step_1": {
+          "type": "step",
+          "settings": {
+            "title": "Choose the option",
+            "text": "Blue and orange are sound toy balls. Red and green are silent rolling balls. The chew-knot ball is a separate option."
+          }
+        },
+        "step_2": {
+          "type": "step",
+          "settings": {
+            "title": "Charge the powered ones",
+            "text": "The packing list includes a USB cable. Battery capacity is 300 mAh on the models that use a battery."
+          }
+        },
+        "step_3": {
+          "type": "step",
+          "settings": {
+            "title": "Put it on the floor",
+            "text": "The listing says the electric ball rolls on its own to start play. Sound models add a chirp."
+          }
+        },
+        "step_4": {
+          "type": "step",
+          "settings": {
+            "title": "Stay with them",
+            "text": "It is a chew toy. The surface is described as bite-resistant, and the rope is meant to be pulled. Supervise play."
+          }
+        }
+      },
+      "block_order": [
+        "step_1",
+        "step_2",
+        "step_3",
+        "step_4"
+      ]
+    },
+    "pl_05_specs": {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "accent-2",
+        "specs_heading": "Specifications",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Good to know",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": {
+        "spec_1": {
+          "type": "spec",
+          "settings": {
+            "label": "Material",
+            "value": "ABS"
+          }
+        },
+        "spec_2": {
+          "type": "spec",
+          "settings": {
+            "label": "Category",
+            "value": "Knot toys"
+          }
+        },
+        "spec_3": {
+          "type": "spec",
+          "settings": {
+            "label": "Weight",
+            "value": "203 g"
+          }
+        },
+        "spec_4": {
+          "type": "spec",
+          "settings": {
+            "label": "Battery",
+            "value": "300 mAh on relevant models"
+          }
+        },
+        "spec_5": {
+          "type": "spec",
+          "settings": {
+            "label": "Sound options",
+            "value": "Blue and orange sound toy ball chew knots"
+          }
+        },
+        "spec_6": {
+          "type": "spec",
+          "settings": {
+            "label": "Silent options",
+            "value": "Red and green silent rolling ball chew knots"
+          }
+        },
+        "spec_7": {
+          "type": "spec",
+          "settings": {
+            "label": "Other option",
+            "value": "Chew knot ball"
+          }
+        },
+        "spec_8": {
+          "type": "spec",
+          "settings": {
+            "label": "Named models",
+            "value": "Strawberry, ice cream, 008, and P06 (chirp on 008 and P06)"
+          }
+        },
+        "spec_9": {
+          "type": "spec",
+          "settings": {
+            "label": "In the box",
+            "value": "Rolling toy, USB cable, manual, replacement rope if selected"
+          }
+        },
+        "note_10": {
+          "type": "note",
+          "settings": {
+            "text": "Sound is not on every option. Red and green are named silent. The 300 mAh figure is only for models that use a battery."
+          }
+        },
+        "note_11": {
+          "type": "note",
+          "settings": {
+            "text": "A product photo labels a woven rope ball “Colorful chew rope ball size S” and “6 cm in diameter.” That number is not in the written specifications, so it may apply only to that rope ball."
+          }
+        }
+      },
+      "block_order": [
+        "spec_1",
+        "spec_2",
+        "spec_3",
+        "spec_4",
+        "spec_5",
+        "spec_6",
+        "spec_7",
+        "spec_8",
+        "spec_9",
+        "note_10",
+        "note_11"
+      ]
+    },
+    "pl_06_faq_cta": {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "background-1",
+        "faq_heading": "Ball questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "Sound ball, silent ball, or the rope ball.",
+        "cta_text": "ABS, listed at 203 g. A USB cable is in the packing list.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Choose a ball",
+        "padding_top": 64,
+        "padding_bottom": 72
+      },
+      "blocks": {
+        "faq_1": {
+          "type": "faq",
+          "settings": {
+            "question": "Do all the colors make a sound?",
+            "answer": "<p>No. Blue and orange are named sound toy balls. Red and green are named silent rolling balls. The description says bird chirping on models 008 and P06.</p>"
+          }
+        },
+        "faq_2": {
+          "type": "faq",
+          "settings": {
+            "question": "What is in the box?",
+            "answer": "<p>An intelligent rolling toy, a USB cable, and a manual. A replacement rope is included only if that option is selected.</p>"
+          }
+        },
+        "faq_3": {
+          "type": "faq",
+          "settings": {
+            "question": "What is it made of, and how heavy is it?",
+            "answer": "<p>ABS, listed at 203 g. The category is knot toys.</p>"
+          }
+        },
+        "faq_4": {
+          "type": "faq",
+          "settings": {
+            "question": "Does it need a battery?",
+            "answer": "<p>Battery capacity is listed as 300 mAh for the models that use one. The packing list includes a USB cable. The chew-knot ball is a separate option.</p>"
+          }
+        },
+        "faq_5": {
+          "type": "faq",
+          "settings": {
+            "question": "Is the 6 cm size for every ball?",
+            "answer": "<p>Only one photo states it, on a woven rope ball labeled 6 cm in diameter. The written specifications do not repeat that measurement.</p>"
+          }
+        },
+        "policies_6": {
+          "type": "policies",
+          "settings": {
+            "question": "How do shipping and returns work?",
+            "answer": "For the full details, see our {shipping_policy} and {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      },
+      "block_order": [
+        "faq_1",
+        "faq_2",
+        "faq_3",
+        "faq_4",
+        "faq_5",
+        "policies_6"
+      ]
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "heading": "You may also like",
+        "heading_size": "h2",
+        "collection_text_alignment": "left",
+        "products_to_show": 8,
+        "columns_desktop": 4,
+        "color_scheme": "background-1",
+        "image_ratio": "adapt",
+        "image_no_crop": true,
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_quick_desc": false,
+        "quick_desc_legth": 90,
+        "quick_desc_size": 13,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    }
+  },
+  "order": [
+    "main",
+    "pl_01_hero",
+    "pl_02_features",
+    "pl_03_image_text",
+    "pl_04_steps",
+    "pl_05_specs",
+    "pl_06_faq_cta",
+    "related-products"
+  ]
+}

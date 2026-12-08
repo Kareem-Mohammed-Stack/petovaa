@@ -1,0 +1,115 @@
+{
+  "handle": "pet-electric-nail-grinder-for-pets",
+  "suffix": "lp-pet-electric-nail-grinder-for-pets",
+  "badge": "White or green · 17.5 cm",
+  "benefits": [
+    ["battery", "Charging cable in the box"],
+    ["move", "Photo lists 5000 and 7500 RPM"],
+    ["ruler", "17.5 by 8 by 4 cm"],
+    ["weight", "Listed weight 146 g"],
+    ["layers", "White or green body"],
+    ["box", "Two spare grinding heads"]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "background-1",
+        "eyebrow": "Nail grinder",
+        "heading": "A 17.5 cm electric grinder, white or green.",
+        "text": "ABS body, listed at 17.5 × 8 × 4 cm and 146 g. The pack includes the grinder, a user manual, a charging cable, and two replacement grinding heads. The listing says it is for cats, dogs, rabbits, and other small pets. A product photo prints two speeds: 5000 RPM and 7500 RPM.",
+        "cta_label": "Choose white or green",
+        "note": "Specifications are provided by the manufacturer. Speeds are printed on a product photo.",
+        "product_image_index": 0,
+        "image_alt": "White electric pet nail grinder with a metal grinding bit, a paw-shaped button, a dotted power button, and a small red light",
+        "padding_top": 64,
+        "padding_bottom": 64
+      },
+      "blocks": [
+        {"type": "stat", "settings": {"value": "17.5 cm", "label": "listed length"}},
+        {"type": "stat", "settings": {"value": "2 colors", "label": "white or green"}},
+        {"type": "stat", "settings": {"value": "2 heads", "label": "replacements in the box"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "accent-2",
+        "image_position": "right",
+        "eyebrow": "On the photo",
+        "heading": "The chart prints two speeds.",
+        "text": "One photo labels gear 1 at 5000 RPM for soft nails and gear 2 at 7500 RPM for thick, hard nails. Another photo shows three openings: a file, a small-pet port, and a large-pet port, plus a separate metal bit and a cap. The written specs do not repeat those speeds.",
+        "cta_label": "See what is in the box",
+        "product_image_index": 1,
+        "image_alt": "Close-up of a white nail grinder beside text that lists 5000 RPM and 7500 RPM",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "bullet", "settings": {"text": "Photo: 5000 RPM and 7500 RPM"}},
+        {"type": "bullet", "settings": {"text": "Photo: three grinding openings"}},
+        {"type": "bullet", "settings": {"text": "A cap is shown over the bit"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "inverse",
+        "specs_heading": "Listed specifications",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "In the pack",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "spec", "settings": {"label": "Material", "value": "ABS"}},
+        {"type": "spec", "settings": {"label": "Size", "value": "17.5 × 8 × 4 cm"}},
+        {"type": "spec", "settings": {"label": "Product weight", "value": "146 g"}},
+        {"type": "spec", "settings": {"label": "Gross weight", "value": "155 g"}},
+        {"type": "spec", "settings": {"label": "Colors", "value": "White, green"}},
+        {"type": "spec", "settings": {"label": "Pets listed", "value": "Cats, dogs, rabbits, other small pets"}},
+        {"type": "spec", "settings": {"label": "Pack", "value": "Grinder, manual, charging cable, 2 replacement heads"}},
+        {"type": "note", "settings": {"text": "The listing calls the motor quiet and the head gentle. It does not give a noise level in decibels or a charge time. If you are unsure how short to grind a nail, ask a groomer or vet."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-steps",
+      "settings": {
+        "color_scheme": "background-2",
+        "eyebrow": "From the listing",
+        "heading": "Charge it, pick a speed, grind a little.",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "step", "settings": {"title": "Use the cable in the box", "text": "A charging cable is packed with the grinder. No battery size is listed."}},
+        {"type": "step", "settings": {"title": "Choose white or green", "text": "Both colors are the same 17.5 × 8 × 4 cm size."}},
+        {"type": "step", "settings": {"title": "Match the speed on the photo", "text": "The photo marks 5000 RPM for soft nails and 7500 RPM for thick, hard nails."}},
+        {"type": "step", "settings": {"title": "Stop if you are unsure", "text": "The listing says the head is meant to avoid cutting too far. It does not replace a groomer if you do not know the nail."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "scheme-15ab6c1a-5144-4b7d-a402-482fa31b8c04",
+        "faq_heading": "Grinder questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "White body or green body.",
+        "cta_text": "Same listed size. The box includes a cable and two spare heads.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Choose a color",
+        "padding_top": 64,
+        "padding_bottom": 72
+      },
+      "blocks": [
+        {"type": "faq", "settings": {"question": "What comes in the box?", "answer": "<p>One nail grinder, one user manual, one charging cable, and two replacement grinding heads.</p>"}},
+        {"type": "faq", "settings": {"question": "What speeds does it list?", "answer": "<p>A product photo prints 5000 RPM for soft nails and 7500 RPM for thick, hard nails. The written specification list does not repeat those numbers.</p>"}},
+        {"type": "faq", "settings": {"question": "Which pets are listed?", "answer": "<p>Cats, dogs, rabbits, and other small pets. The only size option is 17.5 × 8 × 4 cm.</p>"}},
+        {"type": "faq", "settings": {"question": "How heavy is it?", "answer": "<p>The listing says 146 g for the product and 155 g gross.</p>"}},
+        {"type": "policies", "settings": {"question": "How do shipping and returns work?", "answer": "For the full details, see our {shipping_policy} and {refund_policy}.", "shipping_label": "shipping policy", "refund_label": "refund policy"}}
+      ]
+    },
+    {"from_default": "related-products"}
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "handle": "pet-carrier-backpack-for-small-dogps",
+  "suffix": "lp-pet-carrier-backpack-for-small-dogps",
+  "badge": "Mesh sides · Chest or back",
+  "benefits": [
+    ["paw", "Title says for small dogs"],
+    ["wind", "Listing mentions mesh panels"],
+    ["grip", "Padded adjustable straps"],
+    ["smile", "Bear patch on the pocket"],
+    ["layers", "Quilted lining shows inside"],
+    ["move", "Photos show chest or back"]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "scheme-c8c05c75-1914-4148-9446-95aa92ade006",
+        "eyebrow": "Pet carrier",
+        "heading": "A cream carrier with leg holes and mesh sides.",
+        "text": "The title calls this a carrier backpack for small dogs. The listing mentions a secure fit, mesh panels, padded adjustable shoulder straps, and a light build for walks and trips. Photos show a cream body, brown straps, a bear-face pocket, a drawstring top, and two openings at the bottom. A photo also says it is suitable for cats and dogs. No weight limit or size chart is given.",
+        "cta_label": "See the carrier",
+        "note": "Specifications are provided by the manufacturer. No pet weight limit is listed.",
+        "product_image_index": 1,
+        "image_alt": "Cream pet carrier with brown straps, mesh side panels, a bear-face pocket, a drawstring top, and two bottom openings",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "stat", "settings": {"value": "2 ways", "label": "chest or backpack"}},
+        {"type": "stat", "settings": {"value": "Mesh", "label": "side panels listed"}},
+        {"type": "stat", "settings": {"value": "1 size", "label": "no chart given"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "inverse",
+        "image_position": "right",
+        "eyebrow": "On the photos",
+        "heading": "Legs come out the bottom openings.",
+        "text": "Lifestyle photos show a cat in the carrier, with both front legs through the lower holes, worn against the chest and also on the back. One caption says comfortable and breathable for cats and dogs. Another says close-fitting with a comfortable back. The product shot shows yellow cord locks on the drawstring and plastic buckles on the straps.",
+        "cta_label": "Look at the openings",
+        "product_image_index": 0,
+        "image_alt": "Cream and brown carrier standing upright, with a bear pocket, mesh sides, and a cinched drawstring top",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "bullet", "settings": {"text": "Two bottom openings for legs"}},
+        {"type": "bullet", "settings": {"text": "Drawstring closes the top"}},
+        {"type": "bullet", "settings": {"text": "Buckles on the shoulder straps"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "color_scheme": "background-1",
+        "eyebrow": "From the listing",
+        "heading": "Mesh, padding, and a light build.",
+        "text": "The written description is five lines. It does not list fabric content, dimensions, or a maximum pet weight.",
+        "columns": "3",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "feature", "settings": {"icon": "wind", "title": "Mesh panels", "text": "The listing says the panels are airy for ventilation. Mesh is visible on both sides of the product photo."}},
+        {"type": "feature", "settings": {"icon": "grip", "title": "Padded straps", "text": "The listing says the shoulder straps are padded and adjustable. Buckles are visible."}},
+        {"type": "feature", "settings": {"icon": "feather", "title": "Light, unweighed", "text": "The listing calls the build strong yet lightweight. No gram weight is given."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "accent-2",
+        "specs_heading": "What is stated",
+        "footnote": "Dimensions and a pet weight limit are not in the listing.",
+        "notes_heading": "Title versus photo",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "spec", "settings": {"label": "Title", "value": "Carrier backpack for small dogs"}},
+        {"type": "spec", "settings": {"label": "Photo caption", "value": "Suitable for cats and dogs"}},
+        {"type": "spec", "settings": {"label": "Straps", "value": "Padded, adjustable, with buckles"}},
+        {"type": "spec", "settings": {"label": "Sides", "value": "Mesh panels"}},
+        {"type": "spec", "settings": {"label": "Front", "value": "Pocket with a bear-face patch"}},
+        {"type": "spec", "settings": {"label": "Closure", "value": "Drawstring with cord locks"}},
+        {"type": "spec", "settings": {"label": "Options", "value": "One variant"}},
+        {"type": "note", "settings": {"text": "The title names small dogs. A photo caption also names cats. There is no weight, chest, or length chart, so fit is not specified beyond those words."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "scheme-15ab6c1a-5144-4b7d-a402-482fa31b8c04",
+        "faq_heading": "Carrier questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "One cream carrier backpack.",
+        "cta_text": "Mesh sides, a bear pocket, and padded straps. No size chart is listed.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "View the carrier",
+        "padding_top": 56,
+        "padding_bottom": 68
+      },
+      "blocks": [
+        {"type": "faq", "settings": {"question": "Which pets does the listing name?", "answer": "<p>The title says small dogs. A product photo caption says the carrier is suitable for cats and dogs. No weight limit is printed.</p>"}},
+        {"type": "faq", "settings": {"question": "How is it worn in the photos?", "answer": "<p>One photo shows it on the chest. Another shows it on the back. The pet’s legs come through the two bottom openings.</p>"}},
+        {"type": "faq", "settings": {"question": "What closes the top?", "answer": "<p>A drawstring with cord locks. The product photo also shows a quilted brown lining around the opening.</p>"}},
+        {"type": "faq", "settings": {"question": "Is there a size chart?", "answer": "<p>No. There is one variant, and the description does not list height, width, or a maximum pet weight.</p>"}},
+        {"type": "policies", "settings": {"question": "How do shipping and returns work?", "answer": "For the full details, see our {shipping_policy} and {refund_policy}.", "shipping_label": "shipping policy", "refund_label": "refund policy"}}
+      ]
+    },
+    {"from_default": "product-landing-images"},
+    {"from_default": "related-products"}
+  ]
+}

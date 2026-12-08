@@ -1,0 +1,67 @@
+{
+  "handle": "dog-toy-with-sound-smart-electric-rolling-ball-self-entertainment-boredom-buster-cat-teeth-grinding-and-cleaning-bite-resistant-dog-teasing-ball",
+  "suffix": "lp-dog-toy-with-sound-smart-electric-rolling-ball-self-enter",
+  "url": "http://127.0.0.1:9292/products/dog-toy-with-sound-smart-electric-rolling-ball-self-entertainment-boredom-buster-cat-teeth-grinding-and-cleaning-bite-resistant-dog-teasing-ball?view=lp-dog-toy-with-sound-smart-electric-rolling-ball-self-enter",
+  "at": "2026-11-29T00:49:13.906Z",
+  "pass": true,
+  "issues": [
+    "note (pre-existing theme issue, not a landing error): related-products: Liquid error (snippets/card-image-swatches line 169): invalid url input)"
+  ],
+  "viewports": {
+    "desktop": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [
+        "related-products: Liquid error (snippets/card-image-swatches line 169): invalid url input)"
+      ],
+      "title": "Dog Toy with Sound, Smart Electric Rolling Ball, Self-Entertainment Boredom Buster, Cat Teeth Grinding and Cleaning, Bite-Resistant Dog Teasing Ball",
+      "h1": 1,
+      "plSections": 7,
+      "benefits": 6,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 5,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    },
+    "mobile": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [
+        "related-products: Liquid error (snippets/card-image-swatches line 169): invalid url input)"
+      ],
+      "title": "Dog Toy with Sound, Smart Electric Rolling Ball, Self-Entertainment Boredom Buster, Cat Teeth Grinding and Cleaning, Bite-Resistant Dog Teasing Ball",
+      "h1": 1,
+      "plSections": 7,
+      "benefits": 6,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 5,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    }
+  },
+  "ctaScroll": true,
+  "variantSwitch": {
+    "before": "57023895437684",
+    "after": "57023895568756",
+    "changed": true
+  },
+  "atc": "sold out - button disabled (expected for unavailable variant)"
+}

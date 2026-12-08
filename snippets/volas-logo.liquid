@@ -1,0 +1,51 @@
+{%- comment -%}
+  Petvaa brand logo from theme assets (SVG).
+  Params:
+    - logo_style: horizontal | stacked | icon (default: horizontal)
+    - light: true for white logo (transparent / dark headers / dark footer)
+    - class: extra img classes
+    - width: pixel width, defaults to settings.logo_width
+    - enable_3d: true to wrap with hover 3D canvas (header)
+{%- endcomment -%}
+{%- liquid
+  assign logo_style = logo_style | default: 'horizontal'
+  assign logo_width = width | default: settings.logo_width | default: 80
+  if logo_style == 'icon'
+    if light
+      assign logo_file = 'petvaa-icon-white.png'
+    else
+      assign logo_file = 'petvaa-icon.png'
+    endif
+    assign logo_height = logo_width
+  else
+    if light
+      assign logo_file = 'petvaa-logo-white.png'
+    else
+      assign logo_file = 'petvaa-logo.png'
+    endif
+    assign logo_height = logo_width | times: 576 | divided_by: 836
+  endif
+-%}
+{%- if enable_3d -%}
+  <span class="logo-3d-host {{ class }}" data-logo-3d>
+    <img
+      src="{{ logo_file | asset_url }}"
+      alt="{{ shop.name | escape }}"
+      width="{{ logo_width }}"
+      height="{{ logo_height }}"
+      class="header__heading-logo motion-reduce {{ class }}"
+      style="width: {{ logo_width }}px; height: auto; max-width: 100%;"
+      data-logo-3d-img
+    >
+    <canvas class="logo-3d-canvas" data-logo-3d-canvas aria-hidden="true"></canvas>
+  </span>
+{%- else -%}
+  <img
+    src="{{ logo_file | asset_url }}"
+    alt="{{ shop.name | escape }}"
+    width="{{ logo_width }}"
+    height="{{ logo_height }}"
+    class="header__heading-logo motion-reduce {{ class }}"
+    style="width: {{ logo_width }}px; height: auto; max-width: 100%;"
+  >
+{%- endif -%}

@@ -1,0 +1,131 @@
+{
+  "handle": "pet-supplies-cat-grass-pot-toys",
+  "suffix": "lp-pet-supplies-cat-grass-pot-toys",
+  "badge": "Four colors · Plastic pot",
+  "benefits": [
+    ["leaf", "Soilless cat grass planter"],
+    ["layers", "Plant tray lifts off the base"],
+    ["droplet", "Photo shows an overflow hole"],
+    ["paw", "Ivory, green, blue, or pink"],
+    ["box", "Pack lists one pot only"],
+    ["wash", "Listing says easy to clean"]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "background-1",
+        "eyebrow": "Cat grass pot",
+        "heading": "A ribbed plastic pot for growing cat grass.",
+        "text": "The listing calls this a plastic cat grass planter that also works as a chew toy. Colors are ivory white, grass green, lake blue, and pink. Photos show a two-layer pot: a colored tray with a grate, and a lighter base underneath. The packing list is one pot. Seeds and soil are not listed.",
+        "cta_label": "Choose a pot color",
+        "note": "Specifications are provided by the manufacturer. Growing steps below are printed on a product image.",
+        "product_image_index": 0,
+        "image_alt": "Gray and white cat beside a green ribbed pot of tall grass, with cut blades on a wooden board and a plate",
+        "padding_top": 56,
+        "padding_bottom": 56
+      },
+      "blocks": [
+        {"type": "stat", "settings": {"value": "4 colors", "label": "ivory, green, blue, pink"}},
+        {"type": "stat", "settings": {"value": "2 layers", "label": "tray over a base"}},
+        {"type": "stat", "settings": {"value": "1 pot", "label": "in the packing list"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "inverse",
+        "image_position": "right",
+        "eyebrow": "What the photos show",
+        "heading": "The tray lifts off the water base.",
+        "text": "One photo pulls a clear, perforated tray of roots up out of a white ribbed pot. Another photo labels the pot a soilless hydroponic grass box. Empty pots in green, ivory, lake blue, and pink each show a slotted grate on top and a translucent lower ring.",
+        "cta_label": "See the four colors",
+        "product_image_index": 4,
+        "image_alt": "Four empty ribbed pots in green, ivory, lake blue, and pink, each with a slotted grate on top",
+        "padding_top": 56,
+        "padding_bottom": 56
+      },
+      "blocks": [
+        {"type": "bullet", "settings": {"text": "Grated tray sits on a lower base"}},
+        {"type": "bullet", "settings": {"text": "Photo shows roots when the tray lifts"}},
+        {"type": "bullet", "settings": {"text": "A photo prints an overflow hole"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-steps",
+      "settings": {
+        "color_scheme": "accent-2",
+        "eyebrow": "Printed growing method",
+        "heading": "Four steps printed on a product image.",
+        "padding_top": 56,
+        "padding_bottom": 56
+      },
+      "blocks": [
+        {"type": "step", "settings": {"title": "Soak seeds 8 hours", "text": "The image says to soak seeds in water for 8 hours. Seeds are not in the packing list."}},
+        {"type": "step", "settings": {"title": "Spread them on the tray", "text": "Spread seeds evenly on the tray and do not stack them."}},
+        {"type": "step", "settings": {"title": "Fill to the overflow hole", "text": "Add water until it overflows from the hole, which the image says means the water has reached the seeds. It also says to add water daily."}},
+        {"type": "step", "settings": {"title": "Change water after sprouting", "text": "After germination, the image says to change the water every 1–2 days."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "scheme-c8c05c75-1914-4148-9446-95aa92ade006",
+        "specs_heading": "What the listing states",
+        "footnote": "The written weight is labeled an estimate, so it is left off this page. No pot diameter is given.",
+        "notes_heading": "Read this before you plant",
+        "padding_top": 56,
+        "padding_bottom": 56
+      },
+      "blocks": [
+        {"type": "spec", "settings": {"label": "Material", "value": "Plastic, described as non-toxic"}},
+        {"type": "spec", "settings": {"label": "Colors", "value": "Ivory White, Grass Green, Lake Blue, Pink"}},
+        {"type": "spec", "settings": {"label": "Product type", "value": "Chew toy with a grass planter"}},
+        {"type": "spec", "settings": {"label": "Packing list", "value": "Cat grass pot toy × 1"}},
+        {"type": "spec", "settings": {"label": "Growing style on photos", "value": "Soilless hydroponic"}},
+        {"type": "spec", "settings": {"label": "Water change on the image", "value": "Every 1–2 days after germination"}},
+        {"type": "note", "settings": {"text": "A description image prints health phrases about vitamins, fiber, and hairballs. Those are not repeated here. One image also says “fresh catnip,” while the title calls it cat grass. The pot does not include seeds."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "color_scheme": "background-2",
+        "eyebrow": "On the pot",
+        "heading": "Four colors, one shape.",
+        "text": "Each color is the same ribbed pot with a grated top tray and a lighter base. The listing says it is light enough to move and easy to clean.",
+        "columns": "3",
+        "padding_top": 56,
+        "padding_bottom": 56
+      },
+      "blocks": [
+        {"type": "feature", "settings": {"icon": "layers", "title": "Two pieces", "text": "A photo separates the plant tray from the water base so you can change water or trim grass."}},
+        {"type": "feature", "settings": {"icon": "droplet", "title": "Overflow hole", "text": "The growing-method image tells you to stop filling when water spills from the hole."}},
+        {"type": "feature", "settings": {"icon": "leaf", "title": "Grass, not included", "text": "Lifestyle photos show tall blades. The packing list is the empty pot."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "scheme-15ab6c1a-5144-4b7d-a402-482fa31b8c04",
+        "faq_heading": "Pot questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "Ivory, green, lake blue, or pink.",
+        "cta_text": "Same plastic pot in each color. The pack lists one pot and no seeds.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Pick a color",
+        "padding_top": 60,
+        "padding_bottom": 72
+      },
+      "blocks": [
+        {"type": "faq", "settings": {"question": "What is in the box?", "answer": "<p>The packing list is one cat grass pot toy. Seeds, soil, and a growing kit are not listed.</p>"}},
+        {"type": "faq", "settings": {"question": "Which colors can I choose?", "answer": "<p>Ivory White, Grass Green, Lake Blue, and Pink. Photos show the same ribbed shape in each color.</p>"}},
+        {"type": "faq", "settings": {"question": "How does the photo say to grow grass?", "answer": "<p>Soak seeds for 8 hours, spread them on the tray without stacking, fill water to the overflow hole, and change the water every 1–2 days after germination. You supply the seeds.</p>"}},
+        {"type": "faq", "settings": {"question": "Is a weight or size listed?", "answer": "<p>The description writes “13g” and then says that figure is estimated, so it is not treated as a specification. No diameter or height is given for the pot. One photo prints “4 cm” next to grass being cut.</p>"}},
+        {"type": "policies", "settings": {"question": "How do shipping and returns work?", "answer": "For the full details, see our {shipping_policy} and {refund_policy}.", "shipping_label": "shipping policy", "refund_label": "refund policy"}}
+      ]
+    },
+    {"from_default": "related-products"}
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "handle": "elizabethan-collar-for-pets",
+  "suffix": "lp-elizabethan-collar-for-pets",
+  "url": "http://127.0.0.1:9292/products/elizabethan-collar-for-pets?view=lp-elizabethan-collar-for-pets",
+  "at": "2026-11-29T00:57:08.798Z",
+  "pass": true,
+  "issues": [
+    "note (pre-existing theme issue, not a landing error): related-products: Liquid error (snippets/card-image-swatches line 169): invalid url input)"
+  ],
+  "viewports": {
+    "desktop": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [
+        "related-products: Liquid error (snippets/card-image-swatches line 169): invalid url input)"
+      ],
+      "title": "Elizabethan Collar for Pets",
+      "h1": 1,
+      "plSections": 6,
+      "benefits": 6,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 9,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    },
+    "mobile": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [
+        "related-products: Liquid error (snippets/card-image-swatches line 169): invalid url input)"
+      ],
+      "title": "Elizabethan Collar for Pets",
+      "h1": 1,
+      "plSections": 6,
+      "benefits": 6,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 9,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    }
+  },
+  "ctaScroll": true,
+  "variantSwitch": {
+    "before": "57022512628084",
+    "after": "57022512890228",
+    "changed": true
+  },
+  "atc": "sold out - button disabled (expected for unavailable variant)"
+}

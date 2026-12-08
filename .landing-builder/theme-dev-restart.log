@@ -1,0 +1,18 @@
+╭─ success ────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│  Preview your theme (t)                                                      │
+│    • [1]                                                                     │
+│                                                                              │
+│  Next steps                                                                  │
+│    • Share your theme preview (p) [2]                                        │
+│      https://petovaa-xw1uaweh.myshopify.com/?preview_theme_id=196959175028   │
+│    • Customize your theme at the theme editor (e) [3]                        │
+│    • Preview your gift cards (g) [4]                                         │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+[1] http://127.0.0.1:9292
+[2] https://petovaa-xw1uaweh.myshopify.com/?preview_theme_id=196959175028
+[3] https://petovaa-xw1uaweh.myshopify.com/admin/themes/196959175028/editor?hr=9292
+[4] http://127.0.0.1:9292/gift_cards/[store_id]/preview
+
+• 02:19:43 Request »    GET 200 /products/smart-rechargeable-remote-control-cat-toy-car?view=cat-toy-car 

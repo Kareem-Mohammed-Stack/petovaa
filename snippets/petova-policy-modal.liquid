@@ -1,0 +1,278 @@
+<style>
+  .petova-policy-modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 999999;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+    box-sizing: border-box;
+  }
+  .petova-policy-modal.is-active {
+    display: flex;
+  }
+  .petova-policy-modal__overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(3, 38, 92, 0.65);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    cursor: pointer;
+  }
+  .petova-policy-modal__dialog {
+    position: relative;
+    background: #ffffff;
+    width: 100%;
+    max-width: 840px;
+    max-height: 85vh;
+    border-radius: 16px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    z-index: 2;
+    animation: petovaModalPop 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  @keyframes petovaModalPop {
+    from {
+      opacity: 0;
+      transform: scale(0.96) translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1) translateY(0);
+    }
+  }
+  .petova-policy-modal__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.25rem 1.75rem;
+    border-bottom: 1px solid #edf2f7;
+    background: #fafbfc;
+  }
+  .petova-policy-modal__brand {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #03265c;
+    letter-spacing: -0.01em;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  .petova-policy-modal__close {
+    background: #f1f5f9;
+    border: none;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #475569;
+    transition: all 0.15s ease;
+  }
+  .petova-policy-modal__close:hover {
+    background: #03265c;
+    color: #ffffff;
+  }
+  .petova-policy-modal__tabs {
+    display: flex;
+    gap: 0.5rem;
+    padding: 0.75rem 1.75rem;
+    background: #f8fafc;
+    border-bottom: 1px solid #e2e8f0;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  .petova-policy-tab-btn {
+    border: 1px solid transparent;
+    background: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #64748b;
+    padding: 0.4rem 0.85rem;
+    border-radius: 6px;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all 0.2s;
+  }
+  .petova-policy-tab-btn:hover {
+    color: #03265c;
+    background: #edf2f7;
+  }
+  .petova-policy-tab-btn.is-active {
+    background: #03265c;
+    color: #ffffff;
+  }
+  .petova-policy-modal__body {
+    padding: 2rem 2.25rem;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    flex: 1;
+    color: #334155;
+  }
+  .petova-modal-tab-content {
+    display: none;
+  }
+  .petova-modal-tab-content.is-active {
+    display: block;
+  }
+  @media (max-width: 600px) {
+    .petova-policy-modal {
+      padding: 0;
+    }
+    .petova-policy-modal__dialog {
+      max-height: 94vh;
+      border-radius: 16px 16px 0 0;
+      position: absolute;
+      bottom: 0;
+    }
+    .petova-policy-modal__body {
+      padding: 1.25rem 1.25rem 2rem;
+    }
+  }
+</style>
+
+<div class="petova-policy-modal" id="petovaPolicyModal" role="dialog" aria-modal="true" aria-label="Store Information">
+  <div class="petova-policy-modal__overlay" id="petovaPolicyModalOverlay"></div>
+  <div class="petova-policy-modal__dialog">
+    <div class="petova-policy-modal__header">
+      <div class="petova-policy-modal__brand">
+        <span style="color:#fb7f20;">●</span> Petova Policies & Support
+      </div>
+      <button type="button" class="petova-policy-modal__close" id="petovaPolicyModalClose" aria-label="Close modal">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div class="petova-policy-modal__tabs">
+      <button type="button" class="petova-policy-tab-btn" data-policy-tab="shipping">Shipping Policy</button>
+      <button type="button" class="petova-policy-tab-btn" data-policy-tab="refund">Refund Policy</button>
+      <button type="button" class="petova-policy-tab-btn" data-policy-tab="privacy">Privacy Policy</button>
+      <button type="button" class="petova-policy-tab-btn" data-policy-tab="terms">Terms of Service</button>
+      <button type="button" class="petova-policy-tab-btn" data-policy-tab="about">About Us</button>
+    </div>
+
+    <div class="petova-policy-modal__body">
+      <div class="petova-modal-tab-content" id="modal-tab-shipping">
+        {% render 'petova-policy-content', policy_type: 'shipping' %}
+      </div>
+      <div class="petova-modal-tab-content" id="modal-tab-refund">
+        {% render 'petova-policy-content', policy_type: 'refund' %}
+      </div>
+      <div class="petova-modal-tab-content" id="modal-tab-privacy">
+        {% render 'petova-policy-content', policy_type: 'privacy' %}
+      </div>
+      <div class="petova-modal-tab-content" id="modal-tab-terms">
+        {% render 'petova-policy-content', policy_type: 'terms' %}
+      </div>
+      <div class="petova-modal-tab-content" id="modal-tab-about">
+        {% render 'petova-policy-content', policy_type: 'about' %}
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  (function() {
+    var modal = document.getElementById('petovaPolicyModal');
+    var overlay = document.getElementById('petovaPolicyModalOverlay');
+    var closeBtn = document.getElementById('petovaPolicyModalClose');
+
+    function openModalTab(type) {
+      if (!modal) return;
+      var tabs = modal.querySelectorAll('.petova-policy-tab-btn');
+      var contents = modal.querySelectorAll('.petova-modal-tab-content');
+
+      tabs.forEach(function(tab) {
+        tab.classList.toggle('is-active', tab.getAttribute('data-policy-tab') === type);
+      });
+
+      contents.forEach(function(content) {
+        content.classList.remove('is-active');
+      });
+
+      var activeContent = document.getElementById('modal-tab-' + type);
+      if (activeContent) {
+        activeContent.classList.add('is-active');
+      }
+
+      modal.classList.add('is-active');
+      document.body.style.overflow = 'hidden';
+      if (activeContent) {
+        activeContent.parentElement.scrollTop = 0;
+      }
+    }
+
+    function closeModal() {
+      if (!modal) return;
+      modal.classList.remove('is-active');
+      document.body.style.overflow = '';
+    }
+
+    if (overlay) overlay.addEventListener('click', closeModal);
+    if (closeBtn) closeBtn.addEventListener('click', closeModal);
+
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape' && modal && modal.classList.contains('is-active')) {
+        closeModal();
+      }
+    });
+
+    if (modal) {
+      modal.querySelectorAll('.petova-policy-tab-btn').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          openModalTab(this.getAttribute('data-policy-tab'));
+        });
+      });
+    }
+
+    // Intercept clicks on policy links across footer and body
+    document.addEventListener('click', function(e) {
+      var trigger = e.target.closest('[data-policy-trigger]');
+      if (trigger) {
+        var pType = trigger.getAttribute('data-policy-trigger');
+        if (pType) {
+          e.preventDefault();
+          openModalTab(pType);
+          return;
+        }
+      }
+
+      // Also intercept any a tag with href targeting policies or about-us
+      var a = e.target.closest('a');
+      if (a && a.href && !e.metaKey && !e.ctrlKey && !e.shiftKey) {
+        var h = a.href.toLowerCase();
+        var detected = null;
+        if (h.indexOf('/policies/shipping-policy') !== -1 || h.indexOf('/pages/shipping-policy') !== -1) {
+          detected = 'shipping';
+        } else if (h.indexOf('/policies/refund-policy') !== -1 || h.indexOf('/pages/refund-policy') !== -1) {
+          detected = 'refund';
+        } else if (h.indexOf('/policies/privacy-policy') !== -1 || h.indexOf('/pages/privacy-policy') !== -1) {
+          detected = 'privacy';
+        } else if (h.indexOf('/policies/terms-of-service') !== -1 || h.indexOf('/pages/terms-of-service') !== -1) {
+          detected = 'terms';
+        } else if (h.indexOf('/pages/about-us') !== -1 || h.indexOf('/pages/about') !== -1) {
+          detected = 'about';
+        }
+
+        if (detected) {
+          e.preventDefault();
+          openModalTab(detected);
+        }
+      }
+    });
+  })();
+</script>

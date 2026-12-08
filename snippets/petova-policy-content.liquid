@@ -1,0 +1,130 @@
+{%- comment -%}
+  Petova Store Policies and Information Content
+  Renders standardized policy and about-us content across modals, pages, and fallback templates.
+{%- endcomment -%}
+
+{%- case policy_type -%}
+  {%- when 'shipping' -%}
+    <div class="petova-policy-document">
+      <h1>Shipping Policy</h1>
+      <div class="petova-policy-highlight">
+        <p><strong>Shipping takes around 14 business days. All orders include tracked shipping.</strong></p>
+      </div>
+
+      <h2>Order Processing</h2>
+      <p>All orders are processed and prepared for shipment within 1–2 business days (excluding weekends and holidays). Once your order has been handed over to our shipping carrier, you will receive an automated shipping confirmation email containing your tracking number.</p>
+
+      <h2>Tracked Delivery</h2>
+      <p>Every order placed on Petova includes full end-to-end tracking. As soon as your package is dispatched, you can follow its transit in real time using the tracking link sent to your email.</p>
+
+      <h2>Shipping Timeline</h2>
+      <p>Shipping takes around 14 business days. All orders include tracked shipping. Please note that during peak seasonal periods or unexpected customs inspections, delivery times may vary slightly.</p>
+
+      <h2>Incorrect Address & Delivery Assistance</h2>
+      <p>Please double-check your shipping address during checkout. If you notice any typo or error, please notify us immediately at <a href="mailto:petova.global@gmail.com">petova.global@gmail.com</a> before your order is dispatched. We are not responsible for orders delivered to incorrect addresses provided at checkout.</p>
+
+      <h2>Lost or Damaged Shipments</h2>
+      <p>If your package arrives damaged or appears lost in transit, please contact our support team at <a href="mailto:petova.global@gmail.com">petova.global@gmail.com</a> with your order number. We will investigate with the carrier and provide a prompt replacement or refund.</p>
+
+      <h2>Contact Information</h2>
+      <p>For any questions regarding shipping or your order status, please reach out to us at <a href="mailto:petova.global@gmail.com">petova.global@gmail.com</a>. Our support team is here to help you 7 days a week.</p>
+    </div>
+
+  {%- when 'refund' -%}
+    <div class="petova-policy-document">
+      <h1>Refund & Return Policy</h1>
+      <div class="petova-policy-highlight">
+        <p><strong>30-Day Satisfaction Guarantee. Contact petova.global@gmail.com for easy, hassle-free returns.</strong></p>
+      </div>
+
+      <h2>30-Day Return Policy</h2>
+      <p>We want you and your pet to love your Petova products. We offer a 30-day return policy, which means you have 30 days after receiving your item to request a return or exchange.</p>
+
+      <h2>Eligibility for Returns</h2>
+      <p>To be eligible for a return, your item must be in the same condition that you received it, unused or gently inspected, with all original tags, components, and packaging intact. You will also need the receipt or proof of purchase.</p>
+
+      <h2>How to Initiate a Return</h2>
+      <p>To start a return, simply contact us at <a href="mailto:petova.global@gmail.com">petova.global@gmail.com</a> with your order number and the reason for the return. Our dedicated customer service team will review your request and provide detailed return instructions.</p>
+
+      <h2>Damaged, Defective, or Incorrect Items</h2>
+      <p>Please inspect your order upon reception. If the item is defective, damaged, or if you receive the wrong item, contact us immediately at <a href="mailto:petova.global@gmail.com">petova.global@gmail.com</a> with photos or a brief description of the issue. We will replace or refund it immediately at zero additional cost to you.</p>
+
+      <h2>Refund Process</h2>
+      <p>Once your return is received and inspected, we will notify you of the approval or rejection of your refund. If approved, your refund will be processed automatically to your original payment method within 3–5 business days. Please remember it can take some time for your bank or credit card company to post the refund.</p>
+
+      <h2>Contact Us</h2>
+      <p>If you have any questions concerning our Refund & Return Policy, contact us anytime at <a href="mailto:petova.global@gmail.com">petova.global@gmail.com</a>.</p>
+    </div>
+
+  {%- when 'privacy' -%}
+    <div class="petova-policy-document">
+      <h1>Privacy Policy</h1>
+      <div class="petova-policy-highlight">
+        <p><strong>Petova is committed to protecting your privacy and personal data.</strong></p>
+      </div>
+
+      <h2>Information We Collect</h2>
+      <p>When you visit Petova or make a purchase, we collect certain information to provide you with the best possible shopping experience. This includes device information (such as browser version, IP address, time zone, and cookie information) and order information (such as name, billing address, shipping address, payment information, email address, and phone number).</p>
+
+      <h2>How We Use Your Information</h2>
+      <p>We use your personal information solely to fulfill orders placed through the site (including processing payment details, arranging for shipping, providing invoices and order confirmations), communicate with you regarding your orders or inquiries, screen orders for potential risk or fraud, and improve our store experience.</p>
+
+      <h2>Data Protection & Security</h2>
+      <p>Your payment details are encrypted using industry-standard SSL technology. We do not store or sell your full credit card numbers or sensitive financial data. We never sell, rent, or trade your personal information to third parties.</p>
+
+      <h2>Your Rights</h2>
+      <p>Depending on your location (including the EU, UK, and California), you have the right to access personal information we hold about you, to ask that your personal information be corrected, updated, or deleted. If you would like to exercise this right, please contact us at <a href="mailto:petova.global@gmail.com">petova.global@gmail.com</a>.</p>
+
+      <h2>Contact Us</h2>
+      <p>If you have questions about our privacy practices or wish to make a request, please contact our Privacy Team by email at <a href="mailto:petova.global@gmail.com">petova.global@gmail.com</a>.</p>
+    </div>
+
+  {%- when 'terms' -%}
+    <div class="petova-policy-document">
+      <h1>Terms of Service</h1>
+      <div class="petova-policy-highlight">
+        <p><strong>Welcome to Petova. Please review our Terms of Service below.</strong></p>
+      </div>
+
+      <h2>Overview</h2>
+      <p>This website is operated by Petova. Throughout the site, the terms "we", "us" and "our" refer to Petova. By visiting our site and/or purchasing something from us, you engage in our "Service" and agree to be bound by the following terms and conditions.</p>
+
+      <h2>Online Store Terms</h2>
+      <p>By agreeing to these Terms of Service, you represent that you are at least the age of majority in your state or province of residence. You may not use our products for any unauthorized or illegal purpose nor violate any laws in your jurisdiction.</p>
+
+      <h2>Products & Pricing</h2>
+      <p>Prices for our products are subject to change without notice. We reserve the right at any time to modify or discontinue products without notice. We make every effort to display as accurately as possible the colors and images of our products that appear at the store.</p>
+
+      <h2>Shipping & Delivery</h2>
+      <p>Shipping takes around 14 business days. All orders include tracked shipping. Delivery timelines are estimates and Petova is not liable for carrier delays beyond our reasonable control.</p>
+
+      <h2>Returns & Refunds</h2>
+      <p>All returns and refunds are governed by our Refund Policy. Please contact <a href="mailto:petova.global@gmail.com">petova.global@gmail.com</a> to initiate any return request within 30 days of receiving your item.</p>
+
+      <h2>Governing Law & Disputes</h2>
+      <p>These Terms of Service and any separate agreements whereby we provide you Services shall be governed by and construed in accordance with applicable laws.</p>
+
+      <h2>Contact Information</h2>
+      <p>Questions about the Terms of Service should be sent to us at <a href="mailto:petova.global@gmail.com">petova.global@gmail.com</a>.</p>
+    </div>
+
+  {%- when 'about' -%}
+    <div class="petova-policy-document">
+      <h1>About Petova</h1>
+      <div class="petova-policy-highlight">
+        <p><strong>Thoughtfully curated essentials for happy pets and happier homes.</strong></p>
+      </div>
+
+      <h2>Our Story</h2>
+      <p>At Petova, we believe pets are family. That's why we set out to create a trusted destination where loving pet parents can discover smart, reliable, and premium everyday essentials designed to bring comfort, wellness, and joy into daily routines.</p>
+
+      <h2>Our Mission</h2>
+      <p>Our mission is simple: provide thoughtful, durable, and practical pet care innovations that make life easier for you and more comfortable for your furry companions. Every item in our catalog is carefully selected and quality-checked before it reaches your door.</p>
+
+      <h2>Our Customer Promise</h2>
+      <p>We are dedicated to unmatched customer care. Shipping takes around 14 business days. All orders include tracked shipping. If you ever have a question or need assistance with your order, our dedicated support team is here for you every step of the way.</p>
+
+      <h2>Get in Touch</h2>
+      <p>Have questions, feedback, or a partnership inquiry? Reach out to our team anytime at <a href="mailto:petova.global@gmail.com">petova.global@gmail.com</a>.</p>
+    </div>
+{%- endcase -%}

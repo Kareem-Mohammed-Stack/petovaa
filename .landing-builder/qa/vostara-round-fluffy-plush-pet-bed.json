@@ -1,0 +1,64 @@
+{
+  "handle": "vostara-round-fluffy-plush-pet-bed",
+  "suffix": "lp-vostara-round-fluffy-plush-pet-bed",
+  "url": "http://127.0.0.1:9292/products/vostara-round-fluffy-plush-pet-bed?view=lp-vostara-round-fluffy-plush-pet-bed",
+  "at": "2026-11-29T08:35:25.941Z",
+  "pass": true,
+  "issues": [],
+  "viewports": {
+    "desktop": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "petovaa Round Fluffy Plush Pet Bed",
+      "h1": 1,
+      "plSections": 6,
+      "benefits": 6,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 4,
+      "atcPresent": true,
+      "atcDisabled": false,
+      "atcText": "Add to cart",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    },
+    "mobile": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "petovaa Round Fluffy Plush Pet Bed",
+      "h1": 1,
+      "plSections": 6,
+      "benefits": 6,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 4,
+      "atcPresent": true,
+      "atcDisabled": false,
+      "atcText": "Add to cart",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    }
+  },
+  "ctaScroll": true,
+  "variantSwitch": {
+    "before": "56487389430132",
+    "after": "56487389528436",
+    "changed": true
+  },
+  "atc": {
+    "count": 1,
+    "drawer": true
+  }
+}

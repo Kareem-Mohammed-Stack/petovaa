@@ -1,0 +1,98 @@
+{
+  "handle": "wooden-wall-mounted-cat-bed-window-sill-hammock-for-indoor-pets-space-saving-pet-nest",
+  "suffix": "lp-wooden-wall-mounted-cat-bed-window-sill-hammock-for-indoo",
+  "badge": "Wood perch · L1 or L2",
+  "benefits": [
+    ["home", "Wall or window-sill mount"],
+    ["layers", "Listing: one or two layers"],
+    ["box", "Includes a hardware kit"],
+    ["paw", "Listing: domestic cats"],
+    ["feather", "Photos: wood frame, cream pad"],
+    ["wind", "Listing function: breathable"]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "scheme-c8c05c75-1914-4148-9446-95aa92ade006",
+        "eyebrow": "Window perch",
+        "heading": "A wood cat perch for a wall or a window sill.",
+        "text": "The listing says the material is wood and the options are a single layer or a double layer. Checkout names those options L1 and L2. It does not say which name is which layer. Photos show a light wood frame with black knobs, a cream bolstered pad, and, on some photos, a second fabric shelf below. The pack is one wooden cat bed, a mounting hardware kit, and an instruction manual.",
+        "cta_label": "Compare L1 and L2",
+        "note": "The listing says the perch is for standard domestic cats of a general body type. It does not print a kilogram limit or centimeter sizes.",
+        "product_image_index": 2,
+        "image_alt": "Light wood window perch with a cream bolstered top bed and a lower fabric shelf, with an orange and white cat on the top bed",
+        "padding_top": 48,
+        "padding_bottom": 48
+      },
+      "blocks": [
+        {"type": "stat", "settings": {"value": "L1 / L2", "label": "the two option names"}},
+        {"type": "stat", "settings": {"value": "Wood", "label": "listed material"}},
+        {"type": "stat", "settings": {"value": "3 pieces", "label": "bed, hardware, manual"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "accent-2",
+        "image_position": "left",
+        "eyebrow": "Two photo layouts",
+        "heading": "Some photos are one shelf. Some are two.",
+        "text": "One set of photos is a single cream bed on a wood bracket at a window, beside a bed, or on a floor stand. Other photos stack a bolstered top bed over a plain fabric shelf, with black knobs on the side rails. The listing says it can mount on a wall or a window sill. A diagram draws measurement lines, and the written specifications do not include those numbers.",
+        "cta_label": "Read the pack list",
+        "product_image_index": 0,
+        "image_alt": "Two-level wood cat perch in a window, with a cream bolstered top bed and a lower fabric shelf, and a cat on each level",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "bullet", "settings": {"text": "Black knobs on the side rails"}},
+        {"type": "bullet", "settings": {"text": "Cream bolster around the top pad"}},
+        {"type": "bullet", "settings": {"text": "Hardware kit is in the pack"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "background-1",
+        "specs_heading": "What the listing states",
+        "footnote": "L1 and L2 are the checkout names. The listing’s layer words are single layer and double layer.",
+        "notes_heading": "Cats named in the listing",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "spec", "settings": {"label": "Material", "value": "Wood"}},
+        {"type": "spec", "settings": {"label": "Type", "value": "Wall or window-sill hammock"}},
+        {"type": "spec", "settings": {"label": "Layers", "value": "Single or double"}},
+        {"type": "spec", "settings": {"label": "Options", "value": "L1 and L2"}},
+        {"type": "spec", "settings": {"label": "Capacity line", "value": "Standard domestic cats"}},
+        {"type": "spec", "settings": {"label": "Packing list", "value": "Bed, hardware kit, manual"}},
+        {"type": "note", "settings": {"text": "The listing names British shorthairs, Ragdolls, fold-eared cats, and Burmese cats as examples. It does not give a weight in kilograms."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "inverse",
+        "faq_heading": "Perch questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "L1 or L2. The pack includes hardware.",
+        "cta_text": "The listing says wall-mount or window-sill mount, in a single layer or a double layer.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Choose L1 or L2",
+        "padding_top": 56,
+        "padding_bottom": 64
+      },
+      "blocks": [
+        {"type": "faq", "settings": {"question": "What is the difference between L1 and L2?", "answer": "<p>Those are the two option names. The listing says the product comes as a single layer or a double layer. It does not state which name is which. Photos show both a one-shelf perch and a two-shelf frame.</p>"}},
+        {"type": "faq", "settings": {"question": "What is in the box?", "answer": "<p>One wooden cat bed, one mounting hardware kit, and one instruction manual.</p>"}},
+        {"type": "faq", "settings": {"question": "Where does the listing say it mounts?", "answer": "<p>On a wall or a window sill. Photos also show a one-level version on a floor stand and beside a bed.</p>"}},
+        {"type": "faq", "settings": {"question": "What weight does it list?", "answer": "<p>It says standard domestic cats of a general body type. No kilogram number or centimeter size is in the written specifications.</p>"}},
+        {"type": "policies", "settings": {"question": "How do shipping and returns work?", "answer": "For the full details, see our {shipping_policy} and {refund_policy}.", "shipping_label": "shipping policy", "refund_label": "refund policy"}}
+      ]
+    },
+    {"from_default": "related-products"}
+  ]
+}

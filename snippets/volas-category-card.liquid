@@ -1,0 +1,84 @@
+{%- liquid
+  assign ratio = 100
+  case image_ratio
+    when 'portrait'
+      assign ratio = 125
+    when 'landscape'
+      assign ratio = 72
+  endcase
+
+  assign handle_downcase = card_collection.handle | default: '' | downcase
+  assign title_downcase = card_title | default: '' | downcase
+  assign custom_asset = ''
+
+  if handle_downcase == 'electrics' or handle_downcase contains 'electr' or title_downcase contains 'electr' or title_downcase contains 'tech'
+    assign custom_asset = 'volas-cat-electronics.jpg'
+  elsif handle_downcase == 'accessories' or handle_downcase contains 'access' or title_downcase contains 'access' or title_downcase contains 'bag' or title_downcase contains 'jewelry'
+    assign custom_asset = 'volas-cat-accessories.jpg'
+  elsif handle_downcase == 'cosmetics' or handle_downcase contains 'nutrit' or title_downcase contains 'nutrit' or title_downcase contains 'cosmet' or title_downcase contains 'beauty' or title_downcase contains 'skin'
+    assign custom_asset = 'volas-cat-nutritions.jpg'
+  elsif handle_downcase == 'pets' or handle_downcase contains 'pet' or title_downcase contains 'pet'
+    assign custom_asset = 'volas-cat-pets.jpg'
+  elsif handle_downcase == 'all' or handle_downcase contains 'best' or title_downcase contains 'best' or title_downcase contains 'seller'
+    assign custom_asset = 'volas-cat-bestsellers.jpg'
+  elsif handle_downcase == 'new-arrivals' or handle_downcase contains 'new' or title_downcase contains 'new' or title_downcase contains 'arrival'
+    assign custom_asset = 'volas-cat-new-arrivals.jpg'
+  endif
+-%}
+
+<a href="{{ card_link }}" class="volas-cat-card">
+  <div class="volas-cat-card__media" style="--vcats-ratio: {{ ratio }}%;">
+    {%- if card_image != blank -%}
+      {{
+        card_image
+        | image_url: width: 1200
+        | image_tag:
+          loading: 'lazy',
+          widths: '400, 600, 800, 1200',
+          sizes: '(min-width: 990px) 33vw, (min-width: 750px) 50vw, 50vw',
+          alt: card_title,
+          class: 'volas-cat-card__img'
+      }}
+    {%- elsif custom_asset != blank -%}
+      <img
+        src="{{ custom_asset | asset_url }}"
+        alt="{{ card_title | escape }}"
+        width="800"
+        height="1000"
+        loading="lazy"
+        decoding="async"
+        class="volas-cat-card__img"
+      >
+    {%- elsif card_collection != blank and card_collection.featured_image != blank -%}
+      {{
+        card_collection.featured_image
+        | image_url: width: 1200
+        | image_tag:
+          loading: 'lazy',
+          widths: '400, 600, 800, 1200',
+          sizes: '(min-width: 990px) 33vw, (min-width: 750px) 50vw, 50vw',
+          alt: card_title,
+          class: 'volas-cat-card__img'
+      }}
+    {%- else -%}
+      <span class="volas-cat-card__placeholder" aria-hidden="true"></span>
+    {%- endif -%}
+    <span class="volas-cat-card__overlay" aria-hidden="true"></span>
+    <div class="volas-cat-card__copy">
+      <div>
+        <h3 class="volas-cat-card__title">{{ card_title | escape }}</h3>
+        {%- if show_count and card_collection != blank -%}
+          <span class="volas-cat-card__meta">
+            {{ card_collection.all_products_count }}
+            {%- if card_collection.all_products_count == 1 %} product{% else %} products{% endif -%}
+          </span>
+        {%- endif -%}
+      </div>
+      <span class="volas-cat-card__arrow" aria-hidden="true">
+        <svg viewBox="0 0 16 16">
+          <path d="M3 8h10M9 4l4 4-4 4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </span>
+    </div>
+  </div>
+</a>

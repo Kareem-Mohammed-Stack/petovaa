@@ -1,0 +1,114 @@
+{
+  "handle": "pet-cat-toys",
+  "suffix": "lp-pet-cat-toys",
+  "badge": "Plush bird · Two colors to order",
+  "benefits": [
+    ["feather", "Plush bird, one per order"],
+    ["volume", "Chirping sound, as listed"],
+    ["move", "Listing says it shakes itself"],
+    ["battery", "Photo prints USB charging"],
+    ["weight", "Brown chart lists 115 g"],
+    ["layers", "Two colors you can order"]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "background-1",
+        "eyebrow": "Cat toy",
+        "heading": "One plush bird, in two colors.",
+        "text": "The store offers Lomi rice dumplings and Leo black zha zha que. Photos show a brown bird with a pale belly and a black bird with red wings. The listing calls it a plush chewing toy that flutters, shakes on its own, and chirps. One toy is in the pack.",
+        "cta_label": "Choose a bird",
+        "note": "Specifications are provided by the manufacturer. Measurements below are printed on the product charts.",
+        "product_image_index": 3,
+        "image_alt": "Brown and cream plush bird with a yellow beak, a gray feather tuft, and a small black clip on its back, on a white background",
+        "padding_top": 64,
+        "padding_bottom": 64
+      },
+      "blocks": [
+        {"type": "stat", "settings": {"value": "2 colors", "label": "you can order"}},
+        {"type": "stat", "settings": {"value": "Plush", "label": "listed material"}},
+        {"type": "stat", "settings": {"value": "1 toy", "label": "in the pack"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "accent-2",
+        "image_position": "right",
+        "eyebrow": "Leo black zha zha que",
+        "heading": "The black bird’s chart says 22 cm long.",
+        "text": "That photo labels length 22 cm, height 12 cm, and width 16 cm. The bird is black with red wings, a red beak, and a red mark on the face. The brown bird has a different chart: 24 cm, 23 cm, and 6 cm, plus a net weight of 115 g.",
+        "cta_label": "See both charts",
+        "product_image_index": 5,
+        "image_alt": "Black plush bird with red wings and a red beak, with chart lines marking 22 cm length, 12 cm height, and 16 cm width",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "bullet", "settings": {"text": "Black bird chart: 22 × 12 × 16 cm"}},
+        {"type": "bullet", "settings": {"text": "Brown bird chart: 24 cm, 23 cm, 6 cm"}},
+        {"type": "bullet", "settings": {"text": "Brown chart also prints 115 g"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-steps",
+      "settings": {
+        "color_scheme": "inverse",
+        "eyebrow": "What the listing says it does",
+        "heading": "It flutters, shakes, and chirps.",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "step", "settings": {"title": "Pick the color you can buy", "text": "Lomi rice dumplings or Leo black zha zha que. Two other names appear in the description and are not options."}},
+        {"type": "step", "settings": {"title": "Charge, if you use the port", "text": "A product photo prints USB charging, three flutter modes, and a clap trigger. The description does not list a battery size or a charge time."}},
+        {"type": "step", "settings": {"title": "Let it move", "text": "The overview says the toy shakes on its own and makes a chirping sound."}},
+        {"type": "step", "settings": {"title": "One bird", "text": "The packing list is one plush bird toy. A small clip is visible on the brown bird’s back."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "scheme-15ab6c1a-5144-4b7d-a402-482fa31b8c04",
+        "specs_heading": "Listed details",
+        "footnote": "Chart numbers are printed on the product photos, not in the written specifications.",
+        "notes_heading": "Colors",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "spec", "settings": {"label": "Material", "value": "Plush"}},
+        {"type": "spec", "settings": {"label": "Type", "value": "Chewing toy, pet toy"}},
+        {"type": "spec", "settings": {"label": "Order options", "value": "Lomi rice dumplings; Leo black zha zha que"}},
+        {"type": "spec", "settings": {"label": "Black bird chart", "value": "22 cm long, 12 cm high, 16 cm wide"}},
+        {"type": "spec", "settings": {"label": "Brown bird chart", "value": "24 cm, 23 cm, 6 cm; 115 g"}},
+        {"type": "spec", "settings": {"label": "In the pack", "value": "1 plush bird toy"}},
+        {"type": "note", "settings": {"text": "The description also names Bangdi blue bird and Puwu brown woodpecker. Those are not choices in the variant list."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "background-2",
+        "faq_heading": "Bird toy questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "Brown bird or black bird.",
+        "cta_text": "Both are plush. The charts on the photos are not the same size.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Choose a color",
+        "padding_top": 64,
+        "padding_bottom": 72
+      },
+      "blocks": [
+        {"type": "faq", "settings": {"question": "Which colors can I buy?", "answer": "<p>Two: Lomi rice dumplings and Leo black zha zha que. The description also names a blue bird and a brown woodpecker, and those are not options.</p>"}},
+        {"type": "faq", "settings": {"question": "Does it make noise?", "answer": "<p>The listing says it has a chirping sound. A product photo also prints that it can make sounds.</p>"}},
+        {"type": "faq", "settings": {"question": "How does it charge?", "answer": "<p>A product photo prints USB charging. The written description does not give a battery size or a charge time.</p>"}},
+        {"type": "faq", "settings": {"question": "Are both birds the same size?", "answer": "<p>No. The black bird’s chart says 22 cm long, 12 cm high, and 16 cm wide. The brown bird’s chart prints 24 cm, 23 cm, 6 cm, and 115 g.</p>"}},
+        {"type": "policies", "settings": {"question": "How do shipping and returns work?", "answer": "For the full details, see our {shipping_policy} and {refund_policy}.", "shipping_label": "shipping policy", "refund_label": "refund policy"}}
+      ]
+    },
+    {"from_default": "related-products"}
+  ]
+}

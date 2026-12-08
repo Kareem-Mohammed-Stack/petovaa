@@ -1,0 +1,67 @@
+{
+  "handle": "cat-petting-gloves-with-rubber-bristles-for-removing-loose-fur-and-grooming-pets",
+  "suffix": "lp-cat-petting-gloves-with-rubber-bristles-for-removing-loos",
+  "url": "http://127.0.0.1:9292/products/cat-petting-gloves-with-rubber-bristles-for-removing-loose-fur-and-grooming-pets?view=lp-cat-petting-gloves-with-rubber-bristles-for-removing-loos",
+  "at": "2026-11-29T00:32:21.421Z",
+  "pass": true,
+  "issues": [
+    "note (pre-existing theme issue, not a landing error): related-products: Liquid error (snippets/card-image-swatches line 169): invalid url input)"
+  ],
+  "viewports": {
+    "desktop": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [
+        "related-products: Liquid error (snippets/card-image-swatches line 169): invalid url input)"
+      ],
+      "title": "Cat Petting Gloves with Rubber Bristles for Removing Loose Fur and Grooming Pets",
+      "h1": 1,
+      "plSections": 7,
+      "benefits": 6,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 2,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    },
+    "mobile": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [
+        "related-products: Liquid error (snippets/card-image-swatches line 169): invalid url input)"
+      ],
+      "title": "Cat Petting Gloves with Rubber Bristles for Removing Loose Fur and Grooming Pets",
+      "h1": 1,
+      "plSections": 7,
+      "benefits": 6,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 2,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    }
+  },
+  "ctaScroll": true,
+  "variantSwitch": {
+    "before": "57022653268340",
+    "after": "57022653301108",
+    "changed": true
+  },
+  "atc": "sold out - button disabled (expected for unavailable variant)"
+}

@@ -1,0 +1,67 @@
+{
+  "handle": "plush-dog-toy-with-sound-squeaky-duck-companion-for-pets",
+  "suffix": "lp-plush-dog-toy-with-sound-squeaky-duck-companion-for-pets",
+  "url": "http://127.0.0.1:9292/products/plush-dog-toy-with-sound-squeaky-duck-companion-for-pets?view=lp-plush-dog-toy-with-sound-squeaky-duck-companion-for-pets",
+  "at": "2026-11-29T08:39:14.781Z",
+  "pass": true,
+  "issues": [
+    "note (pre-existing theme issue, not a landing error): related-products: Liquid error (snippets/card-image-swatches line 169): invalid url input)"
+  ],
+  "viewports": {
+    "desktop": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [
+        "related-products: Liquid error (snippets/card-image-swatches line 169): invalid url input)"
+      ],
+      "title": "Plush Dog Toy with Sound Squeaky Duck Companion for Pets",
+      "h1": 1,
+      "plSections": 5,
+      "benefits": 6,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 4,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    },
+    "mobile": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [
+        "related-products: Liquid error (snippets/card-image-swatches line 169): invalid url input)"
+      ],
+      "title": "Plush Dog Toy with Sound Squeaky Duck Companion for Pets",
+      "h1": 1,
+      "plSections": 5,
+      "benefits": 6,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 4,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    }
+  },
+  "ctaScroll": true,
+  "variantSwitch": {
+    "before": "57022494867828",
+    "after": "57022494966132",
+    "changed": true
+  },
+  "atc": "sold out - button disabled (expected for unavailable variant)"
+}

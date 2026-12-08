@@ -1,0 +1,99 @@
+{
+  "handle": "sollora-pet-spray-massage-comb-cat-steam-comb-hair-comb",
+  "suffix": "lp-sollora-pet-spray-massage-comb-cat-steam-comb-hair-comb",
+  "badge": "White or orange · Spray comb",
+  "benefits": [
+    ["brush", "Oval pad of cone bristles"],
+    ["droplet", "Listing calls it a steam mist"],
+    ["hand", "Listing says one-handed use"],
+    ["layers", "Brush plus a button reservoir"],
+    ["paw", "White or orange"],
+    ["wind", "Photo shows mist at center"]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "background-1",
+        "eyebrow": "Spray comb",
+        "heading": "An oval brush with a button on a separate piece.",
+        "text": "The listing calls this a spray massage comb with a gentle steam mist, for brushing, loose fur, and tangles, held in one hand. Photos show an oval pad of cone-shaped bristles with a small hole in the center, a loop handle, and a second piece with a round button. Colors at checkout are white and orange. No tank size or temperature is listed.",
+        "cta_label": "Choose white or orange",
+        "note": "Specifications are provided by the manufacturer. A photo mentions an essence; that is not repeated as a proven effect.",
+        "product_image_index": 1,
+        "image_alt": "White oval pet brush with beige cone bristles and a loop handle, beside a white reservoir with a gold button",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "stat", "settings": {"value": "2 colors", "label": "white or orange"}},
+        {"type": "stat", "settings": {"value": "2 pieces", "label": "brush and reservoir"}},
+        {"type": "stat", "settings": {"value": "Center", "label": "hole in the bristle pad"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "accent-2",
+        "image_position": "right",
+        "eyebrow": "What a photo prints",
+        "heading": "One click, then mist from the pad.",
+        "text": "A product image says “one spray click button, one click spray” and shows mist leaving the middle of an orange bristle pad. Another photo shows loose fur caught on the cones. A card in the product shot reads “GREEN PLANTS.” The listing does not name a scent or a fill volume.",
+        "cta_label": "See both colors",
+        "product_image_index": 0,
+        "image_alt": "White spray brush standing on an orange platform, with a button piece resting on a card behind it",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "bullet", "settings": {"text": "Photo: one click, then spray"}},
+        {"type": "bullet", "settings": {"text": "Mist leaves the center hole"}},
+        {"type": "bullet", "settings": {"text": "Fur is shown caught on the cones"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "inverse",
+        "specs_heading": "Listing and photo labels",
+        "footnote": "No milliliter capacity, bristle count, or temperature is given.",
+        "notes_heading": "Lines not repeated as facts",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "spec", "settings": {"label": "Colors", "value": "White, orange"}},
+        {"type": "spec", "settings": {"label": "Listing", "value": "Steam mist, massage comb, one-handed"}},
+        {"type": "spec", "settings": {"label": "Fur", "value": "Listing says it helps with loose fur and tangles"}},
+        {"type": "spec", "settings": {"label": "Shown pieces", "value": "Bristle brush and a button reservoir"}},
+        {"type": "spec", "settings": {"label": "Bristles", "value": "Cone-shaped, around an oval pad"}},
+        {"type": "spec", "settings": {"label": "Spray point", "value": "Hole in the center of the pad"}},
+        {"type": "note", "settings": {"text": "A photo prints “leave-in antibacterial essence” and “no static electricity.” Those phrases are on the image only. This page does not treat them as tested results. Nothing in the text says the reservoir is filled when it ships."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "scheme-c8c05c75-1914-4148-9446-95aa92ade006",
+        "faq_heading": "Comb questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "White body or orange bristles.",
+        "cta_text": "Same listing for both colors. The photos show a brush and a separate button piece.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Pick a color",
+        "padding_top": 56,
+        "padding_bottom": 68
+      },
+      "blocks": [
+        {"type": "faq", "settings": {"question": "What colors are for sale?", "answer": "<p>White and orange. Photos show a white brush with beige cones and an orange-bristle brush with a beige body.</p>"}},
+        {"type": "faq", "settings": {"question": "How does the photo say the spray works?", "answer": "<p>It says one click of the button releases a spray. Mist is shown coming from the hole in the middle of the bristles. No water capacity is listed.</p>"}},
+        {"type": "faq", "settings": {"question": "Is it hot steam?", "answer": "<p>The title and description say steam mist. They do not give a temperature. The photos show a fine spray.</p>"}},
+        {"type": "faq", "settings": {"question": "Does it include a liquid?", "answer": "<p>The packing list is not written out. A photo mentions a leave-in essence. The listing does not say a bottle of liquid is in the box.</p>"}},
+        {"type": "policies", "settings": {"question": "How do shipping and returns work?", "answer": "For the full details, see our {shipping_policy} and {refund_policy}.", "shipping_label": "shipping policy", "refund_label": "refund policy"}}
+      ]
+    },
+    {"from_default": "product-landing-images"},
+    {"from_default": "related-products"}
+  ]
+}

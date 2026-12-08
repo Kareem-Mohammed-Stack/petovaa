@@ -1,0 +1,118 @@
+{
+  "handle": "dog-clothes-to-prevent-cold-cat-autumn-and-winter-warm-vest",
+  "suffix": "lp-dog-clothes-to-prevent-cold-cat-autumn-and-winter-warm-ve",
+  "badge": "Plush sweater · S–XL · Warm Sun, green, or red",
+  "benefits": [
+    ["layers", "Soft plush, striped in photos"],
+    ["thermometer", "Listed for autumn and winter"],
+    ["ruler", "Neck, bust, and back on chart"],
+    ["paw", "High neck, front legs out"],
+    ["sun", "Warm Sun, Forest Green, Red"],
+    ["box", "One sweater in the box"]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "inverse",
+        "eyebrow": "Autumn and winter layer",
+        "heading": "A plush pullover with the legs out.",
+        "text": "The title calls this a vest. The description calls it a plush sweater with a wrap-style fit for dogs and cats in autumn and winter. Photos show a fuzzy high-neck pullover with stripes, and the front legs free. Colors listed: Warm Sun, Forest Green, and Red.",
+        "cta_label": "Choose color and size",
+        "note": "Specifications are provided by the manufacturer. Centimeter measurements below are from the Warm Sun size-chart photo.",
+        "product_image_index": 0,
+        "image_alt": "Brown dachshund sitting on a leather bench in a fuzzy mustard, cream, and white striped sweater with a high neck",
+        "padding_top": 64,
+        "padding_bottom": 64
+      },
+      "blocks": [
+        {"type": "stat", "settings": {"value": "3 colors", "label": "Warm Sun, green, red"}},
+        {"type": "stat", "settings": {"value": "S–XL", "label": "four sizes"}},
+        {"type": "stat", "settings": {"value": "3–12 kg", "label": "weight span on the chart"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "background-1",
+        "image_position": "right",
+        "eyebrow": "How it sits",
+        "heading": "Torso covered, legs free.",
+        "text": "On the dog in the photos, the sweater has a ribbed high neck and a striped body. The front legs come out at the chest. The description says soft plush fabric and color-block stripes. No temperature rating is given.",
+        "cta_label": "Open the size chart",
+        "product_image_index": 3,
+        "image_alt": "Brown dachshund standing on its hind legs in a mustard and cream striped sleeveless sweater with a high neck",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "bullet", "settings": {"text": "Listed for dogs and cats"}},
+        {"type": "bullet", "settings": {"text": "Daily wear and outdoor use, as described"}},
+        {"type": "bullet", "settings": {"text": "Packing list: 1 pet sweater"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "scheme-c8c05c75-1914-4148-9446-95aa92ade006",
+        "specs_heading": "Size chart from the Warm Sun photo",
+        "footnote": "Neck, bust, and back length are centimeters. Weight is kilograms. The chart image is labeled Warm Sun Fluff. The written description lists the same weight bands.",
+        "notes_heading": "Good to know",
+        "padding_top": 64,
+        "padding_bottom": 64
+      },
+      "blocks": [
+        {"type": "spec", "settings": {"label": "Material", "value": "Soft plush fabric"}},
+        {"type": "spec", "settings": {"label": "Colors", "value": "Warm Sun, Forest Green, Red"}},
+        {"type": "spec", "settings": {"label": "S", "value": "Neck 30 cm, bust 40 cm, back 30 cm, about 3–5 kg"}},
+        {"type": "spec", "settings": {"label": "M", "value": "Neck 34 cm, bust 44 cm, back 35 cm, about 5–7 kg"}},
+        {"type": "spec", "settings": {"label": "L", "value": "Neck 38 cm, bust 48 cm, back 40 cm, about 7–10 kg"}},
+        {"type": "spec", "settings": {"label": "XL", "value": "Neck 42 cm, bust 54 cm, back 45 cm, about 10–12 kg"}},
+        {"type": "spec", "settings": {"label": "Season", "value": "Autumn and winter"}},
+        {"type": "spec", "settings": {"label": "In the box", "value": "1 pet sweater"}},
+        {"type": "note", "settings": {"text": "Weight bands meet at 5, 7, and 10 kg. Measure neck, bust, and back if your pet is near a boundary."}},
+        {"type": "note", "settings": {"text": "The centimeter chart photo is labeled for Warm Sun. Forest Green and Red use the same size names. A separate chart for those colors is not shown."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-steps",
+      "settings": {
+        "color_scheme": "accent-2",
+        "eyebrow": "Sizing",
+        "heading": "Measure, then match the chart.",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "step", "settings": {"title": "Weigh your pet", "text": "S is about 3–5 kg, M 5–7 kg, L 7–10 kg, XL 10–12 kg."}},
+        {"type": "step", "settings": {"title": "Measure in centimeters", "text": "The chart lists neck circumference, bust, and back length for the Warm Sun photo."}},
+        {"type": "step", "settings": {"title": "Pick a color", "text": "Warm Sun, Forest Green, or Red. The photos that show the garment are the mustard-and-cream Warm Sun stripe."}},
+        {"type": "step", "settings": {"title": "Legs stay out", "text": "Photos show a high-neck pullover with the front legs free, not a full-leg suit."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "background-1",
+        "faq_heading": "Sweater questions",
+        "cta_scheme": "background-2",
+        "cta_heading": "Three colors, four sizes.",
+        "cta_text": "Plush pullover for autumn and winter. Check neck, bust, and back before you choose S through XL.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Choose color and size",
+        "padding_top": 64,
+        "padding_bottom": 72
+      },
+      "blocks": [
+        {"type": "faq", "settings": {"question": "Is it a vest or a sweater?", "answer": "<p>The product title says vest. The description and packing list say a pet sweater. Photos show a high-neck pullover with the front legs out.</p>"}},
+        {"type": "faq", "settings": {"question": "What sizes are there?", "answer": "<p>S about 3–5 kg, M 5–7 kg, L 7–10 kg, XL 10–12 kg. The Warm Sun chart photo also lists neck, bust, and back length in centimeters.</p>"}},
+        {"type": "faq", "settings": {"question": "Which colors can I order?", "answer": "<p>Warm Sun, Forest Green, and Red. The garment photos shown here are the Warm Sun stripe.</p>"}},
+        {"type": "faq", "settings": {"question": "What is it made of?", "answer": "<p>Soft plush fabric, described for autumn and winter. No temperature rating is given.</p>"}},
+        {"type": "faq", "settings": {"question": "What is in the box?", "answer": "<p>One pet sweater.</p>"}},
+        {"type": "policies", "settings": {"question": "How do shipping and returns work?", "answer": "For the full details, see our {shipping_policy} and {refund_policy}.", "shipping_label": "shipping policy", "refund_label": "refund policy"}}
+      ]
+    },
+    {"from_default": "related-products"}
+  ]
+}

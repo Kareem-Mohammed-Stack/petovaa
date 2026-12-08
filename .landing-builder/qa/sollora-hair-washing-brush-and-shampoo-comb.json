@@ -1,0 +1,65 @@
+{
+  "handle": "sollora-hair-washing-brush-and-shampoo-comb",
+  "suffix": "lp-sollora-hair-washing-brush-and-shampoo-comb",
+  "url": "http://127.0.0.1:9292/products/sollora-hair-washing-brush-and-shampoo-comb?view=lp-sollora-hair-washing-brush-and-shampoo-comb",
+  "at": "2026-11-29T08:29:46.880Z",
+  "pass": true,
+  "issues": [
+    "note (pre-existing theme issue, not a landing error): related-products: Liquid error (snippets/card-image-swatches line 169): invalid url input)"
+  ],
+  "viewports": {
+    "desktop": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [
+        "related-products: Liquid error (snippets/card-image-swatches line 169): invalid url input)"
+      ],
+      "title": "petovaa Neakasa P1 Pro Pet Grooming Clipper",
+      "h1": 1,
+      "plSections": 6,
+      "benefits": 6,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 0,
+      "atcPresent": true,
+      "atcDisabled": false,
+      "atcText": "Add to cart",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    },
+    "mobile": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [
+        "related-products: Liquid error (snippets/card-image-swatches line 169): invalid url input)"
+      ],
+      "title": "petovaa Neakasa P1 Pro Pet Grooming Clipper",
+      "h1": 1,
+      "plSections": 6,
+      "benefits": 6,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 0,
+      "atcPresent": true,
+      "atcDisabled": false,
+      "atcText": "Add to cart",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    }
+  },
+  "ctaScroll": true,
+  "atc": {
+    "count": 1,
+    "drawer": true
+  }
+}

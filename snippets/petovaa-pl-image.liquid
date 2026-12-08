@@ -1,0 +1,27 @@
+{%- comment -%}
+  Renders a landing-page image: image_picker override first, else product.images[index].
+  Params: product_ref, img_index, img_override, alt_text, loading, sizes, css_class
+{%- endcomment -%}
+{%- liquid
+  assign pl_img = blank
+  if img_override != blank
+    assign pl_img = img_override
+  elsif img_index != blank
+    assign pl_idx = img_index | plus: 0
+    assign pl_img = product_ref.images[pl_idx]
+  endif
+  assign pl_loading = loading | default: 'lazy'
+  assign pl_alt = alt_text | default: pl_img.alt | default: product_ref.title
+-%}
+{%- if pl_img != blank -%}
+  {{
+    pl_img
+    | image_url: width: 1600
+    | image_tag:
+      loading: pl_loading,
+      sizes: sizes,
+      widths: '360, 540, 720, 900, 1100, 1400, 1600',
+      alt: pl_alt,
+      class: css_class
+  }}
+{%- endif -%}

@@ -1,0 +1,73 @@
+{
+  "handle": "plush-jingle-bell-dog-chew-toy-interactive-rolling-bouncing-ball-for-large-pets",
+  "suffix": "lp-plush-jingle-bell-dog-chew-toy-interactive-rolling-bounci",
+  "url": "http://127.0.0.1:9292/products/plush-jingle-bell-dog-chew-toy-interactive-rolling-bouncing-ball-for-large-pets?view=lp-plush-jingle-bell-dog-chew-toy-interactive-rolling-bounci",
+  "at": "2026-11-29T10:14:42.940Z",
+  "pass": false,
+  "issues": [
+    "note (pre-existing theme issue, not a landing error): related-products: Liquid error (snippets/card-image-swatches line 169): invalid url input)",
+    "desktop: JS errors: Failed to load resource: net::ERR_FAILED",
+    "mobile: JS errors: Failed to load resource: net::ERR_FAILED"
+  ],
+  "viewports": {
+    "desktop": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [
+        "related-products: Liquid error (snippets/card-image-swatches line 169): invalid url input)"
+      ],
+      "title": "Plush Jingle Bell Dog Chew Toy Interactive Rolling Bouncing Ball for Large Pets",
+      "h1": 1,
+      "plSections": 5,
+      "benefits": 6,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 2,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": [
+        "Failed to load resource: net::ERR_FAILED"
+      ]
+    },
+    "mobile": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [
+        "related-products: Liquid error (snippets/card-image-swatches line 169): invalid url input)"
+      ],
+      "title": "Plush Jingle Bell Dog Chew Toy Interactive Rolling Bouncing Ball for Large Pets",
+      "h1": 1,
+      "plSections": 5,
+      "benefits": 6,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 2,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": [
+        "Failed to load resource: net::ERR_FAILED"
+      ]
+    }
+  },
+  "ctaScroll": true,
+  "variantSwitch": {
+    "before": "57023249514868",
+    "after": "57023249547636",
+    "changed": true
+  },
+  "atc": "sold out - button disabled (expected for unavailable variant)"
+}

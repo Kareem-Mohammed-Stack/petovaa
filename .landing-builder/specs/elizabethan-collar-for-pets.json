@@ -1,0 +1,121 @@
+{
+  "handle": "elizabethan-collar-for-pets",
+  "suffix": "lp-elizabethan-collar-for-pets",
+  "badge": "Plastic cone · Neck 15–52 cm",
+  "benefits": [
+    ["shield", "Listed to limit licking a wound"],
+    ["ruler", "Nine neck sizes, 15 to 52 cm"],
+    ["layers", "Listed material is plastic"],
+    ["paw", "Tagged for cats and dogs"],
+    ["grip", "Photos show a Velcro strap"],
+    ["feather", "Clear cone with black trim"]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "background-2",
+        "eyebrow": "Recovery cone",
+        "heading": "A clear cone in nine neck sizes.",
+        "text": "The listing calls this an Elizabethan collar made of plastic. It is described as a way to keep a pet from licking, scratching, or biting a wound after surgery or during recovery. Neck sizes run from 15–19 cm up to 48–52 cm. The box contains one collar. Ask your vet whether a cone is appropriate, and which size to use.",
+        "cta_label": "Check the sizes",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 0,
+        "image_alt": "Row of clear plastic pet cones with black trim and a perforated panel, plus a small inset of a gray cat wearing one",
+        "padding_top": 64,
+        "padding_bottom": 64
+      },
+      "blocks": [
+        {"type": "stat", "settings": {"value": "9", "label": "neck sizes"}},
+        {"type": "stat", "settings": {"value": "15–52 cm", "label": "neck range"}},
+        {"type": "stat", "settings": {"value": "1", "label": "collar in the box"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "scheme-15ab6c1a-5144-4b7d-a402-482fa31b8c04",
+        "image_position": "left",
+        "eyebrow": "What the photos show",
+        "heading": "Clear plastic, black trim, a strap.",
+        "text": "Photos show a transparent cone with black edging and a perforated panel. One shot lays the collar flat as a curved sheet before it is formed into a cone. Another photo overlay calls the edge cotton fabric with a soft velvet trim, and another calls out a widened Velcro strap. The written material line says plastic.",
+        "cta_label": "See every size",
+        "product_image_index": 3,
+        "image_alt": "Several clear collars laid flat in a fan, with black trim and perforated panels",
+        "padding_top": 56,
+        "padding_bottom": 56
+      },
+      "blocks": [
+        {"type": "bullet", "settings": {"text": "Tagged for cats, dogs, and puppies"}},
+        {"type": "bullet", "settings": {"text": "Written material is plastic"}},
+        {"type": "bullet", "settings": {"text": "Each size lists a neck range and a depth"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-steps",
+      "settings": {
+        "color_scheme": "inverse",
+        "eyebrow": "Choosing a size",
+        "heading": "Measure the neck, then match a number.",
+        "padding_top": 56,
+        "padding_bottom": 56
+      },
+      "blocks": [
+        {"type": "step", "settings": {"title": "Measure around the neck", "text": "Sizes are given as neck circumference, from 15 cm to 52 cm. The listing does not say where on the neck to place the tape."}},
+        {"type": "step", "settings": {"title": "Match neck and depth", "text": "Each option lists both. No. 7 is the smallest neck (15–19 cm, depth 8.5 cm). Extra large is 48–52 cm, depth 28 cm."}},
+        {"type": "step", "settings": {"title": "Fasten the strap", "text": "Photos show a Velcro-style strap on the cone. The packing list is one Elizabethan collar."}},
+        {"type": "step", "settings": {"title": "Check with your vet", "text": "The listing describes use after surgery or during recovery. A vet should say if a cone is right, and for how long."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "background-1",
+        "specs_heading": "Sizes",
+        "footnote": "Specifications are provided by the manufacturer. Neck and depth are in centimeters.",
+        "notes_heading": "Good to know",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "spec", "settings": {"label": "Material", "value": "Plastic"}},
+        {"type": "spec", "settings": {"label": "No. 7", "value": "Neck 15–19 cm, depth 8.5 cm"}},
+        {"type": "spec", "settings": {"label": "No. 6", "value": "Neck 20–23 cm, depth 10.5 cm"}},
+        {"type": "spec", "settings": {"label": "No. 5", "value": "Neck 24–27 cm, depth 12 cm"}},
+        {"type": "spec", "settings": {"label": "No. 4", "value": "Neck 28–32 cm, depth 12.5 cm"}},
+        {"type": "spec", "settings": {"label": "No. 3", "value": "Neck 33–37 cm, depth 13.5 cm"}},
+        {"type": "spec", "settings": {"label": "No. 2+", "value": "Neck 38–41 cm, depth 18 cm"}},
+        {"type": "spec", "settings": {"label": "No. 2", "value": "Neck 42–44 cm, depth 20 cm"}},
+        {"type": "spec", "settings": {"label": "No. 1", "value": "Neck 45–47 cm, depth 22 cm"}},
+        {"type": "spec", "settings": {"label": "Extra large", "value": "Neck 48–52 cm, depth 28 cm"}},
+        {"type": "spec", "settings": {"label": "In the box", "value": "Elizabethan collar × 1"}},
+        {"type": "note", "settings": {"text": "The listing says the cone is to keep a pet from licking, scratching, or biting a wound after surgery or during recovery. It does not replace veterinary care. Ask your vet before using one."}},
+        {"type": "note", "settings": {"text": "Number 7 is the smallest neck. Extra large is the widest. Depth is listed beside each neck range; the description does not define how depth is measured."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "accent-2",
+        "faq_heading": "Cone questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "Match the neck, then check with your vet.",
+        "cta_text": "Plastic Elizabethan collar. Nine sizes, neck 15–52 cm. One collar in the box.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Choose a neck size",
+        "padding_top": 64,
+        "padding_bottom": 68
+      },
+      "blocks": [
+        {"type": "faq", "settings": {"question": "What sizes are there?", "answer": "<p>Nine. Neck ranges are 15–19, 20–23, 24–27, 28–32, 33–37, 38–41, 42–44, 45–47, and 48–52 cm. Each one also lists a depth, from 8.5 cm to 28 cm.</p>"}},
+        {"type": "faq", "settings": {"question": "What is it made of?", "answer": "<p>The specification says plastic. Photos show a clear cone with black trim, a perforated panel, and a strap. One photo overlay mentions cotton fabric edging and a soft velvet trim.</p>"}},
+        {"type": "faq", "settings": {"question": "Will it fit a cat and a dog?", "answer": "<p>The product is tagged for cats, dogs, and puppies. Fit depends on the neck measurement, not the species label.</p>"}},
+        {"type": "faq", "settings": {"question": "What is in the box?", "answer": "<p>One Elizabethan collar.</p>"}},
+        {"type": "faq", "settings": {"question": "Can I use this after surgery without asking a vet?", "answer": "<p>The listing describes that use. It is not a substitute for veterinary advice. Ask your vet if a cone is appropriate and which size to choose.</p>"}},
+        {"type": "policies", "settings": {"question": "How do shipping and returns work?", "answer": "For the full details, see our {shipping_policy} and {refund_policy}.", "shipping_label": "shipping policy", "refund_label": "refund policy"}}
+      ]
+    },
+    {"from_default": "related-products"}
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "handle": "washable-cat-bed-for-pets",
+  "suffix": "lp-washable-cat-bed-for-pets",
+  "url": "http://127.0.0.1:9292/products/washable-cat-bed-for-pets?view=lp-washable-cat-bed-for-pets",
+  "at": "2026-11-29T10:11:48.531Z",
+  "pass": false,
+  "issues": [
+    "desktop: JS errors: Failed to load resource: net::ERR_FAILED",
+    "mobile: JS errors: Failed to load resource: net::ERR_FAILED"
+  ],
+  "viewports": {
+    "desktop": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "Washable Cat Bed for Pets",
+      "h1": 1,
+      "plSections": 5,
+      "benefits": 6,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 8,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": [
+        "Failed to load resource: net::ERR_FAILED"
+      ]
+    },
+    "mobile": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "Washable Cat Bed for Pets",
+      "h1": 1,
+      "plSections": 5,
+      "benefits": 6,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 8,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": [
+        "Failed to load resource: net::ERR_FAILED"
+      ]
+    }
+  },
+  "ctaScroll": true,
+  "variantSwitch": {
+    "before": "57023146230132",
+    "after": "57023146557812",
+    "changed": true
+  },
+  "atc": "sold out - button disabled (expected for unavailable variant)"
+}

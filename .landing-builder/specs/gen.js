@@ -1,0 +1,101 @@
+// helper to write the 3 specs compactly
+const fs=require('fs');
+const bl=(type,s)=>({type,settings:s});
+const P={padding_top:72,padding_bottom:72};
+const specs=[];
+
+// 1. Feeder
+specs.push({handle:'automatic-cat-and-dog-2-in-1-gravity-water-and-food-distributor',suffix:'lp-automatic-cat-and-dog-2-in-1-gravity-water-and-food-distr',
+badge:'2-in-1 food and water station · For cats and small-to-medium dogs',
+benefits:[['droplet','Gravity water refill, no overflow'],['bowl','Food and water in one unit'],['box','Top-opening hopper, easy refills'],['paw','Cats and small-to-medium dogs'],['wash','Easy-clean, scratch-resistant plastic'],['clock','Up to 3300 ml on the Luxury model']],
+sections:[
+{type:'petovaa-pl-hero',settings:{color_scheme:'accent-2',eyebrow:'Cat and dog feeder',heading:'Food and water, ready all day.',text:'One compact base holds a gravity-fed food hopper and a water bottle, so your pet always has fresh supplies within reach, even when you are out or away overnight.',cta_label:'Choose your model',note:'Specifications are provided by the manufacturer.',product_image_index:0,image_alt:'White 2-in-1 pet feeder with a gray lid, a water bottle on the left and a dry food hopper on the right, on a light floor',...P},
+ blocks:[bl('stat',{value:'2-in-1',label:'food and water in one unit'}),bl('stat',{value:'3 models',label:'Basic, Flagship and Luxury'}),bl('stat',{value:'Up to 3300 ml',label:'Luxury model capacity'})]},
+{type:'petovaa-pl-features',settings:{color_scheme:'background-1',heading:'What it does for your pet',columns:'4',...P},
+ blocks:[bl('feature',{title:'Gravity does the work',text:'Dry food slides down from the hopper as your pet eats, and the water bottle refills the bowl as it empties. No power or batteries needed.'}),
+  bl('feature',{title:'Water without the spill',text:'The siphon-style bottle tops up the water bowl and stops once it is full, so it does not overflow.'}),
+  bl('feature',{title:'Space-saving',text:'Food and water share one base, which means one footprint on your floor instead of two separate stations.'}),
+  bl('feature',{title:'Pick your setup',text:'Models range from a basic style to a flagship with adjustable flow control and a filter bowl, up to a Luxury model with up to 3300 ml capacity.'})]},
+{type:'petovaa-pl-image-text',settings:{color_scheme:'inverse',image_position:'right',eyebrow:'Fresh water',heading:'A water bottle that tops itself up',text:'Fill the bottle, flip it onto the base and let the siphon do the rest. The bowl stays full as your pet drinks, and the flagship and Luxury models add a filter bowl to help keep the water clean.',cta_label:'',product_image_index:3,image_alt:'Clear water bottle being turned over above the base of the pet feeder next to a bowl of dry food',...P},
+ blocks:[bl('bullet',{text:'Siphon refill that stops when the bowl is full'}),bl('bullet',{text:'Filter bowl on Flagship and Luxury models'}),bl('bullet',{text:'Clear bottle so you can see the water level'})]},
+{type:'petovaa-pl-image-text',settings:{color_scheme:'background-1',image_position:'left',eyebrow:'Dry food',heading:'Fill from the top, serve from the front',text:'The food hopper opens at the top, so refilling takes a scoop and a few seconds. Food drops into the bowl by gravity and the flagship model lets you control the output, which helps with portions and spills.',cta_label:'',product_image_index:2,image_alt:'Scoop pouring dry food into the top opening of the hopper on the white pet feeder',...P},
+ blocks:[bl('bullet',{text:'Top-opening hopper for quick refills'}),bl('bullet',{text:'Adjustable flow control on the Flagship model'}),bl('bullet',{text:'Dual-bowl layout for cats and small-to-medium dogs'})]},
+{type:'petovaa-pl-steps',settings:{color_scheme:'accent-2',heading:'Set up in three steps',...P},
+ blocks:[bl('step',{title:'Fill the hopper',text:'Open the lid on top and pour in dry food.'}),bl('step',{title:'Fill the bottle',text:'Fill the water bottle, then flip it onto the base so it can refill the bowl.'}),bl('step',{title:'Let them help themselves',text:'Food and water are replenished as your pet eats and drinks. Check both regularly.'})]},
+{type:'petovaa-pl-specs',settings:{color_scheme:'background-1',specs_heading:'Specifications',footnote:'Specifications are provided by the manufacturer and vary by model.',notes_heading:'Good to know',...P},
+ blocks:[bl('spec',{label:'Material',value:'Plastic'}),bl('spec',{label:'Models',value:'Basic Style, Flagship Model, Luxury Model'}),bl('spec',{label:'Capacity',value:'Up to 3300 ml (Luxury Model)'}),bl('spec',{label:'Features',value:'Integrated water and grain dispensing, controllable output, filter bowl (Flagship / Luxury)'}),bl('spec',{label:'Colors',value:'Gray, Blue, Pink, Yellow, Lemon Yellow, Ocean Blue, Vibrant Orange'}),bl('spec',{label:'Weight',value:'Approx. 500 g (varies by model)'}),bl('spec',{label:'Suitable for',value:'Cats and dogs'}),bl('spec',{label:'In the box',value:'Pet feeder set x 1'}),
+  bl('note',{text:'Features such as adjustable output and the filter bowl depend on the model. Check the option name before you order.'}),bl('note',{text:'Gravity feeders give constant access to food. If your pet needs measured portions, ask your vet whether free feeding suits them.'})]},
+{type:'petovaa-pl-faq-cta',settings:{faq_scheme:'background-1',faq_heading:'Frequently asked questions',cta_scheme:'inverse',cta_heading:'One station for food and water.',cta_text:'Choose your model and color, and give your pet a feeder that keeps going while you are away.',show_price:true,price_prefix:'',cta_label:'Choose your model',...P},
+ blocks:[bl('faq',{question:'Does it need electricity or batteries?',answer:'<p>No. It is gravity-fed, so food and water are dispensed without power.</p>'}),
+  bl('faq',{question:'Is it suitable for both cats and dogs?',answer:'<p>Yes. It is designed for cats and for small-to-medium sized dogs with its dual-bowl structure.</p>'}),
+  bl('faq',{question:'What capacity does it hold?',answer:'<p>Up to 3300 ml on the Luxury model. Capacity varies by model.</p>'}),
+  bl('faq',{question:'Does it come with a water filter?',answer:'<p>A filter bowl is included on the Flagship and Luxury models, not on the Basic style.</p>'}),
+  bl('faq',{question:'What is it made of and how do I clean it?',answer:'<p>It is made of plastic that is easy to clean and resistant to scratches.</p>'}),
+  bl('faq',{question:'What is in the box?',answer:'<p>One pet feeder set.</p>'}),
+  bl('policies',{question:'How do shipping and returns work?',answer:'For the full details, see our {shipping_policy} and {refund_policy}.',shipping_label:'shipping policy',refund_label:'refund policy'})]},
+{from_default:'related-products'}]});
+
+// 2. Cat toy
+specs.push({handle:'automatic-electric-cat-toy-interactive-rotating',suffix:'lp-automatic-electric-cat-toy-interactive-rotating',
+badge:'Pop-up teaser toy · Battery powered · Orange or green',
+benefits:[['target','6 holes, teasers pop up at random'],['paw','Triggers natural hunting instincts'],['home','Solo play while you are busy or away'],['battery','AA or rechargeable battery set'],['shield','Wide plate that does not tip over'],['move','Light 300 g body, easy to move']],
+sections:[
+{type:'petovaa-pl-hero',settings:{color_scheme:'inverse',eyebrow:'Interactive cat toy',heading:'Whack-a-mole, for cats.',text:'Six holes, one hidden teaser at a time. Teasers pop up and retract at random, so your indoor cat gets something to watch, stalk and swat while you are busy.',cta_label:'Choose your style',note:'Specifications are provided by the manufacturer.',product_image_index:4,image_alt:'Orange round cat toy with a white top and colorful teasers sticking out of its holes, on a white background',...P},
+ blocks:[bl('stat',{value:'6 holes',label:'random pop-up teasers'}),bl('stat',{value:'300 g',label:'lightweight body'}),bl('stat',{value:'2 colors',label:'orange or green'})]},
+{type:'petovaa-pl-image-text',settings:{color_scheme:'scheme-c8c05c75-1914-4148-9446-95aa92ade006',image_position:'left',eyebrow:'Made for indoor hunters',heading:'Never the same move twice',text:'Cats love prey that is hard to predict. Here the teasers appear and disappear from different holes at random, which keeps your cat guessing and gives them a reason to pounce.',cta_label:'',product_image_index:1,image_alt:'Orange kitten leaping toward the orange pop-up teaser toy on a beige rug',...P},
+ blocks:[bl('bullet',{text:'Random expansion and contraction from 6 holes'}),bl('bullet',{text:'Colorful teasers to catch your cat’s eye'}),bl('bullet',{text:'Designed for indoor play'})]},
+{type:'petovaa-pl-features',settings:{color_scheme:'accent-2',heading:'Easy for you, fun for them',columns:'3',...P},
+ blocks:[bl('feature',{title:'Plays on its own',text:'Built for self-entertainment, so your cat has something to do when you are busy or out of the house.'}),
+  bl('feature',{title:'Switch on and go',text:'No assembly. Put in the batteries, flip the switch and the teasers start popping up.'}),
+  bl('feature',{title:'Choose your power',text:'Pick standard AA batteries or a rechargeable battery set, depending on the option you select.'}),
+  bl('feature',{title:'Tough plastic',text:'Made from pet-safe plastic that resists biting and scratching during active play.'}),
+  bl('feature',{title:'Light and portable',text:'At about 300 g it is easy to carry from room to room.'}),
+  bl('feature',{title:'Wide, steady base',text:'The wider plate is designed to stay put while your cat plays around it.'})]},
+{type:'petovaa-pl-image-text',settings:{color_scheme:'background-1',image_position:'right',eyebrow:'Room to play',heading:'A wide plate with 360° of playing space',text:'Your cat can come at it from any side. The wide, stable plate is built to stay in place while they paw, pounce and circle the teasers.',cta_label:'',product_image_index:2,image_alt:'Ginger and white cat resting a paw on the wide orange plate of the toy while reaching for the colorful teasers',...P},
+ blocks:[bl('bullet',{text:'Open 360° play area'}),bl('bullet',{text:'Wider plate that is stable and does not tip over'}),bl('bullet',{text:'Compact enough for any living space'})]},
+{type:'petovaa-pl-steps',settings:{color_scheme:'inverse',heading:'Ready in three steps',...P},
+ blocks:[bl('step',{title:'Add batteries',text:'Insert the batteries for your option, standard or rechargeable set.'}),bl('step',{title:'Switch it on',text:'Turn the switch on and the teasers start to pop up from the holes at random.'}),bl('step',{title:'Let your cat play',text:'Place it on the floor and watch. Put it away when playtime is over.'})]},
+{type:'petovaa-pl-specs',settings:{color_scheme:'background-1',specs_heading:'Specifications',footnote:'Specifications are provided by the manufacturer.',notes_heading:'Good to know',...P},
+ blocks:[bl('spec',{label:'Material',value:'Plastic'}),bl('spec',{label:'Weight',value:'300 g (single item) / 270 g net product weight'}),bl('spec',{label:'Power supply',value:'Battery-powered: standard AA batteries or rechargeable battery set'}),bl('spec',{label:'Colors',value:'Orange, Green'}),bl('spec',{label:'Options',value:'6-hole retractable tray in orange or green; also offered with standard or rechargeable battery set'}),bl('spec',{label:'Use',value:'Indoor'}),bl('spec',{label:'In the box',value:'Electric cat toy x 1, battery set x 1 (depending on the option selected)'}),
+  bl('note',{text:'This is a play toy, not a chew toy. Supervise play and put it away afterwards.'}),bl('note',{text:'Every cat reacts differently. Some pounce right away, others watch for a few sessions first.'})]},
+{type:'petovaa-pl-faq-cta',settings:{faq_scheme:'background-1',faq_heading:'Frequently asked questions',cta_scheme:'accent-2',cta_heading:'Give your cat something to hunt.',cta_text:'Pick orange or green, choose your battery option and bring the pop-up game home.',show_price:true,price_prefix:'',cta_label:'Choose your style',...P},
+ blocks:[bl('faq',{question:'How does it work?',answer:'<p>Six holes in the top have retractable teasers that pop up and pull back at random, which encourages your cat to stalk and swat.</p>'}),
+  bl('faq',{question:'What power does it use?',answer:'<p>Batteries. You can choose standard AA batteries or a rechargeable battery set, depending on the option you select.</p>'}),
+  bl('faq',{question:'Are batteries included?',answer:'<p>The packing list includes a battery set depending on the option you choose. Check the option name, which states standard battery or rechargeable battery set.</p>'}),
+  bl('faq',{question:'Is it safe for my cat?',answer:'<p>It is made from pet-safe plastic that resists biting and scratching. It is a play toy rather than a chew toy, so supervise play.</p>'}),
+  bl('faq',{question:'Can I use it outside?',answer:'<p>It is designed for indoor use.</p>'}),
+  bl('faq',{question:'Which colors are available?',answer:'<p>Orange and green.</p>'}),
+  bl('policies',{question:'How do shipping and returns work?',answer:'For the full details, see our {shipping_policy} and {refund_policy}.',shipping_label:'shipping policy',refund_label:'refund policy'})]},
+{from_default:'related-products'}]});
+
+// 3. Bamboo bowl stand
+specs.push({handle:'bamboo-adjustable-wooden-dog-bowl-stand-riser-for-large-and-small-pets',suffix:'lp-bamboo-adjustable-wooden-dog-bowl-stand-riser-for-large-a',
+badge:'Bamboo and wood · Adjustable height · Dual or single bowl',
+benefits:[['ruler','Adjustable height for any size dog'],['bone','Raised bowls ease neck and joint strain'],['leaf','Natural bamboo and wood build'],['shield','Wide base resists tipping and sliding'],['bowl','Dual-bowl or single-bowl styles'],['home','Natural wood tone fits your decor']],
+sections:[
+{type:'petovaa-pl-hero',settings:{color_scheme:'scheme-15ab6c1a-5144-4b7d-a402-482fa31b8c04',eyebrow:'Raised dog feeder',heading:'Mealtime at the right height.',text:'A bamboo and wood stand that lifts the bowls off the floor and adjusts to your dog’s size, so eating and drinking take less bending and stretching.',cta_label:'Choose your style',note:'Specifications are provided by the manufacturer.',product_image_index:3,image_alt:'Natural bamboo raised bowl stand with two stainless steel bowls on a white background',...P},
+ blocks:[bl('stat',{value:'3 styles',label:'two dual-bowl, one single-bowl'}),bl('stat',{value:'Adjustable',label:'height for small to large dogs'}),bl('stat',{value:'Bamboo + wood',label:'natural, sturdy build'})]},
+{type:'petovaa-pl-image-text',settings:{color_scheme:'background-1',image_position:'left',eyebrow:'One stand, many sizes',heading:'Set the height to fit your dog',text:'The legs have a row of holes and screw knobs, so you can raise or lower the bowls as needed. The listing photos show the stand set for everything from small pets to large dogs.',cta_label:'',product_image_index:1,image_alt:'Bamboo bowl stand with pour-in water and food, and a row of small and large pets eating at different stand heights',...P},
+ blocks:[bl('bullet',{text:'Adjustable riser structure'}),bl('bullet',{text:'Suited to small and large pets'}),bl('bullet',{text:'Holes and screw knobs on the legs'})]},
+{type:'petovaa-pl-features',settings:{color_scheme:'accent-2',heading:'Why a raised feeder',columns:'3',...P},
+ blocks:[bl('feature',{title:'Less strain at mealtime',text:'Raising the bowls is designed to reduce neck and joint strain while your dog eats and drinks, and to encourage better posture.'}),
+  bl('feature',{title:'Stays in place',text:'A wide base is designed to stop the stand tipping or sliding while your dog eats or drinks with enthusiasm.'}),
+  bl('feature',{title:'Looks good at home',text:'The natural wood color blends in with most home decor, so the feeding corner looks tidy.'})]},
+{type:'petovaa-pl-image-text',settings:{color_scheme:'inverse',image_position:'right',eyebrow:'Natural materials',heading:'Bamboo and wood instead of plastic',text:'Crafted from durable bamboo and wood, this stand is an eco-friendly, sturdy alternative to plastic stands. Pick two bowls for food and water, or a single-bowl stand for a smaller setup.',cta_label:'',product_image_index:2,image_alt:'Beagle eating dry food from a bowl on the raised bamboo stand',...P},
+ blocks:[bl('bullet',{text:'Durable bamboo and wood construction'}),bl('bullet',{text:'Style 1 and Style 2 dual-bowl stands'}),bl('bullet',{text:'Single-bowl style available'})]},
+{type:'petovaa-pl-steps',settings:{color_scheme:'background-1',heading:'Setting it up',...P},
+ blocks:[bl('step',{title:'Pick your style',text:'Choose a dual-bowl stand for food and water, or the single-bowl stand.'}),bl('step',{title:'Set the height',text:'Move the bowl platform to the hole that suits your dog and fix it with the screw knobs.'}),bl('step',{title:'Add food and water',text:'Place the bowls on the stand and fill them.'})]},
+{type:'petovaa-pl-specs',settings:{color_scheme:'accent-2',specs_heading:'Specifications',footnote:'Specifications are provided by the manufacturer.',notes_heading:'Good to know',...P},
+ blocks:[bl('spec',{label:'Material',value:'Bamboo and wood'}),bl('spec',{label:'Color',value:'Natural wood color'}),bl('spec',{label:'Style options',value:'Style 1 (dual-bowl stand), Style 2 (dual-bowl stand), Single bowl stand'}),bl('spec',{label:'Category',value:'Pet feeding accessories'}),bl('spec',{label:'In the box',value:'Wooden stand x 1; bowl x 2 (Style 1 and 2) or bowl x 1 (Single bowl)'}),
+  bl('note',{text:'If your dog has neck, back or joint problems, ask your vet which feeding height is right.'}),bl('note',{text:'Wipe the bamboo clean with a damp cloth rather than soaking it.'})]},
+{type:'petovaa-pl-faq-cta',settings:{faq_scheme:'background-1',faq_heading:'Frequently asked questions',cta_scheme:'scheme-15ab6c1a-5144-4b7d-a402-482fa31b8c04',cta_heading:'Lift the bowls, keep the look.',cta_text:'Choose a dual-bowl or single-bowl stand and set it to the height that suits your dog.',show_price:true,price_prefix:'',cta_label:'Choose your style',...P},
+ blocks:[bl('faq',{question:'Is the height adjustable?',answer:'<p>Yes. It has an adjustable riser structure so you can change the height for different dog sizes and breeds.</p>'}),
+  bl('faq',{question:'Which style should I choose?',answer:'<p>Style 1 and Style 2 are dual-bowl stands, handy for food and water side by side. The Single bowl option holds one bowl.</p>'}),
+  bl('faq',{question:'What is it made of?',answer:'<p>The stand is made of bamboo and wood in a natural wood color.</p>'}),
+  bl('faq',{question:'Will it slide or tip over?',answer:'<p>It is designed with a wide base to prevent tipping and sliding while pets eat or drink.</p>'}),
+  bl('faq',{question:'What is included?',answer:'<p>One wooden stand, plus two bowls for Style 1 and Style 2, or one bowl for the Single bowl style.</p>'}),
+  bl('faq',{question:'Is it suitable for small and large dogs?',answer:'<p>Yes. The adjustable design is made to suit different dog sizes and breeds.</p>'}),
+  bl('policies',{question:'How do shipping and returns work?',answer:'For the full details, see our {shipping_policy} and {refund_policy}.',shipping_label:'shipping policy',refund_label:'refund policy'})]},
+{from_default:'related-products'}]});
+
+for(const s of specs) fs.writeFileSync(s.handle+'.json',JSON.stringify(s,null,2));

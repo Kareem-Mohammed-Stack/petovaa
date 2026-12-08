@@ -1,0 +1,337 @@
+{
+  "handle": "bamboo-adjustable-wooden-dog-bowl-stand-riser-for-large-and-small-pets",
+  "suffix": "lp-bamboo-adjustable-wooden-dog-bowl-stand-riser-for-large-a",
+  "badge": "Bamboo and wood · Adjustable height · Dual or single bowl",
+  "benefits": [
+    [
+      "ruler",
+      "Adjustable height for any size dog"
+    ],
+    [
+      "bone",
+      "Raised bowls ease neck and joint strain"
+    ],
+    [
+      "leaf",
+      "Natural bamboo and wood build"
+    ],
+    [
+      "shield",
+      "Wide base resists tipping and sliding"
+    ],
+    [
+      "bowl",
+      "Dual-bowl or single-bowl styles"
+    ],
+    [
+      "home",
+      "Natural wood tone fits your decor"
+    ]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "scheme-15ab6c1a-5144-4b7d-a402-482fa31b8c04",
+        "eyebrow": "Raised dog feeder",
+        "heading": "Mealtime at the right height.",
+        "text": "A bamboo and wood stand that lifts the bowls off the floor and adjusts to your dog’s size, so eating and drinking take less bending and stretching.",
+        "cta_label": "Choose your style",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 3,
+        "image_alt": "Natural bamboo raised bowl stand with two stainless steel bowls on a white background",
+        "padding_top": 72,
+        "padding_bottom": 72
+      },
+      "blocks": [
+        {
+          "type": "stat",
+          "settings": {
+            "value": "3 styles",
+            "label": "two dual-bowl, one single-bowl"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": "Adjustable",
+            "label": "height for small to large dogs"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": "Bamboo + wood",
+            "label": "natural, sturdy build"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "background-1",
+        "image_position": "left",
+        "eyebrow": "One stand, many sizes",
+        "heading": "Set the height to fit your dog",
+        "text": "The legs have a row of holes and screw knobs, so you can raise or lower the bowls as needed. The listing photos show the stand set for everything from small pets to large dogs.",
+        "cta_label": "",
+        "product_image_index": 1,
+        "image_alt": "Bamboo bowl stand with pour-in water and food, and a row of small and large pets eating at different stand heights",
+        "padding_top": 72,
+        "padding_bottom": 72
+      },
+      "blocks": [
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Adjustable riser structure"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Suited to small and large pets"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Holes and screw knobs on the legs"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "color_scheme": "accent-2",
+        "heading": "Why a raised feeder",
+        "columns": "3",
+        "padding_top": 72,
+        "padding_bottom": 72
+      },
+      "blocks": [
+        {
+          "type": "feature",
+          "settings": {
+            "title": "Less strain at mealtime",
+            "text": "Raising the bowls is designed to reduce neck and joint strain while your dog eats and drinks, and to encourage better posture."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "title": "Stays in place",
+            "text": "A wide base is designed to stop the stand tipping or sliding while your dog eats or drinks with enthusiasm."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "title": "Looks good at home",
+            "text": "The natural wood color blends in with most home decor, so the feeding corner looks tidy."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "inverse",
+        "image_position": "right",
+        "eyebrow": "Natural materials",
+        "heading": "Bamboo and wood instead of plastic",
+        "text": "Crafted from durable bamboo and wood, this stand is an eco-friendly, sturdy alternative to plastic stands. Pick two bowls for food and water, or a single-bowl stand for a smaller setup.",
+        "cta_label": "",
+        "product_image_index": 2,
+        "image_alt": "Beagle eating dry food from a bowl on the raised bamboo stand",
+        "padding_top": 72,
+        "padding_bottom": 72
+      },
+      "blocks": [
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Durable bamboo and wood construction"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Style 1 and Style 2 dual-bowl stands"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Single-bowl style available"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-steps",
+      "settings": {
+        "color_scheme": "background-1",
+        "heading": "Setting it up",
+        "padding_top": 72,
+        "padding_bottom": 72
+      },
+      "blocks": [
+        {
+          "type": "step",
+          "settings": {
+            "title": "Pick your style",
+            "text": "Choose a dual-bowl stand for food and water, or the single-bowl stand."
+          }
+        },
+        {
+          "type": "step",
+          "settings": {
+            "title": "Set the height",
+            "text": "Move the bowl platform to the hole that suits your dog and fix it with the screw knobs."
+          }
+        },
+        {
+          "type": "step",
+          "settings": {
+            "title": "Add food and water",
+            "text": "Place the bowls on the stand and fill them."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "accent-2",
+        "specs_heading": "Specifications",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Good to know",
+        "padding_top": 72,
+        "padding_bottom": 72
+      },
+      "blocks": [
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Material",
+            "value": "Bamboo and wood"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Color",
+            "value": "Natural wood color"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Style options",
+            "value": "Style 1 (dual-bowl stand), Style 2 (dual-bowl stand), Single bowl stand"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Category",
+            "value": "Pet feeding accessories"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "In the box",
+            "value": "Wooden stand x 1; bowl x 2 (Style 1 and 2) or bowl x 1 (Single bowl)"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "If your dog has neck, back or joint problems, ask your vet which feeding height is right."
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Wipe the bamboo clean with a damp cloth rather than soaking it."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "background-1",
+        "faq_heading": "Frequently asked questions",
+        "cta_scheme": "scheme-15ab6c1a-5144-4b7d-a402-482fa31b8c04",
+        "cta_heading": "Lift the bowls, keep the look.",
+        "cta_text": "Choose a dual-bowl or single-bowl stand and set it to the height that suits your dog.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Choose your style",
+        "padding_top": 72,
+        "padding_bottom": 72
+      },
+      "blocks": [
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Is the height adjustable?",
+            "answer": "<p>Yes. It has an adjustable riser structure so you can change the height for different dog sizes and breeds.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Which style should I choose?",
+            "answer": "<p>Style 1 and Style 2 are dual-bowl stands, handy for food and water side by side. The Single bowl option holds one bowl.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What is it made of?",
+            "answer": "<p>The stand is made of bamboo and wood in a natural wood color.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Will it slide or tip over?",
+            "answer": "<p>It is designed with a wide base to prevent tipping and sliding while pets eat or drink.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What is included?",
+            "answer": "<p>One wooden stand, plus two bowls for Style 1 and Style 2, or one bowl for the Single bowl style.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Is it suitable for small and large dogs?",
+            "answer": "<p>Yes. The adjustable design is made to suit different dog sizes and breeds.</p>"
+          }
+        },
+        {
+          "type": "policies",
+          "settings": {
+            "question": "How do shipping and returns work?",
+            "answer": "For the full details, see our {shipping_policy} and {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      ]
+    },
+    {
+      "from_default": "related-products"
+    }
+  ]
+}

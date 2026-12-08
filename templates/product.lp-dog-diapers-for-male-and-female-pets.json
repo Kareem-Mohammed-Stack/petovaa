@@ -1,0 +1,549 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "title_JizAxD": {
+          "type": "title",
+          "settings": {
+            "title_size": 28,
+            "title_height": 120,
+            "text_transform": "none"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "price_style": "price",
+            "price_size": 23,
+            "badge_text_1": 13,
+            "price_first": false,
+            "badge_bg_1": "#fb7f20",
+            "badge_price_1": "#ffffff",
+            "price_size_2": 1,
+            "badge_price": "#8b8d8f",
+            "price_bold_2": false,
+            "sale_price_color": "#fb7f20",
+            "regular_price_color": "#212121",
+            "price_bold": true,
+            "badge_hide": false,
+            "taxes_hide": true,
+            "shipping_hide": true,
+            "padding_top": 4,
+            "padding_bottom": 4
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "label_style": "body",
+            "font_size": 14,
+            "font_style": "normal",
+            "swatchType": "variantImage",
+            "optionName": "Color",
+            "swatchStyle": "square-round-corners",
+            "swatchSize": 48,
+            "swatchHeight": 48,
+            "size_trigger": "Size",
+            "chart_id": "Size Chart",
+            "size_page": ""
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_full_button": true,
+            "lm_main_button": "#fb7f20",
+            "lm_main_button_gr": "linear-gradient(108deg, #fb7f20, #e06810 68%)",
+            "lm_main_text": "#ffffff",
+            "lm_button_animation": "glowing",
+            "show_gift_card_recipient": true,
+            "skip_cart": false,
+            "cart_text": ""
+          }
+        },
+        "payment_WzytkV": {
+          "type": "payment",
+          "settings": {
+            "original": "custom",
+            "payment_icon": "visa,master,paypal,apple_pay,shopify-pay,google-pay",
+            "payment_content_alignment": "center"
+          }
+        },
+        "icon_with_text": {
+          "type": "icon-with-text",
+          "settings": {
+            "layout": "horizontal",
+            "color_scheme": "accent-2",
+            "icon_font_size": 11,
+            "icon_1": "box",
+            "heading_1": "<strong>FREE SHIPPING WORLDWIDE</strong>",
+            "icon_2": "return",
+            "heading_2": "<strong>14 DAY RETURNS</strong>",
+            "icon_3": "chat_bubble",
+            "heading_3": "<strong>24/7 SUPPORT</strong>"
+          }
+        },
+        "collapsible_description_J7mCJj": {
+          "type": "collapsible_description",
+          "settings": {
+            "heading": "Description",
+            "icon": "none",
+            "content": "",
+            "page": ""
+          }
+        },
+        "tab_shipping": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Shipping Policy",
+            "icon": "none",
+            "content": "<p>Shipping takes around 14 business days. All orders include tracked shipping.</p>",
+            "page": ""
+          }
+        },
+        "tab_returns": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Return Policy",
+            "icon": "none",
+            "content": "<p>Your satisfaction is our priority. You may return eligible items within 14 days of delivery. Refunds are issued within 14 days after we receive and approve your return.</p>",
+            "page": ""
+          }
+        },
+        "tab_service": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Customer Service",
+            "icon": "none",
+            "content": "<p>Need help? Our friendly team is just an email away.</p><p><a href=\"mailto:petova.global@gmail.com\">petova.global@gmail.com</a></p>",
+            "page": ""
+          }
+        },
+        "pl_badge": {
+          "type": "text",
+          "settings": {
+            "text": "Male or female · Non-woven · Pack size is in the option",
+            "text_style": "body"
+          }
+        },
+        "pl_benefits": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{% render 'petovaa-pl-benefits', items: 'paw|Female sizes listed by weight;;ruler|Male sizes listed by waist;;layers|Non-woven, with magic tape;;droplet|Urine-color option on some;;grip|Anti-slip option, XS to L;;box|Piece count is in the option' %}"
+          }
+        }
+      },
+      "block_order": [
+        "title_JizAxD",
+        "pl_badge",
+        "pl_benefits",
+        "price",
+        "variant_picker",
+        "buy_buttons",
+        "payment_WzytkV",
+        "icon_with_text",
+        "collapsible_description_J7mCJj",
+        "tab_shipping",
+        "tab_returns",
+        "tab_service"
+      ],
+      "custom_css": [],
+      "settings": {
+        "enable_sticky_info": true,
+        "show_feature_media": true,
+        "color_scheme": "",
+        "show_container": false,
+        "container_radius": 10,
+        "container_padding": 30,
+        "container_color": "#ffffff",
+        "container_border_color": "#87725d",
+        "container_text": "",
+        "container_text_bg": "#212121",
+        "container_text_txt": "#ffffff",
+        "show_container_mb": false,
+        "container_padding_mb": 20,
+        "container_radius_mb": 8,
+        "container_color_mb": "#ffffff",
+        "container_border_color_mb": "#87725d",
+        "media_size": "medium",
+        "constrain_to_viewport": false,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail",
+        "thumbnail_size": 70,
+        "thumbnail_radius": 4,
+        "media_position": "left",
+        "image_zoom": "none",
+        "mobile_thumbnails": "show",
+        "show_full_image": true,
+        "first_image_size": 100,
+        "second_image_size": 0,
+        "hide_variants": true,
+        "enable_video_looping": true,
+        "padding_top": 8,
+        "padding_bottom": 76,
+        "padding_top_mb": 0,
+        "padding_bottom_mb": 36
+      }
+    },
+    "pl_01_hero": {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "background-2",
+        "eyebrow": "Dog diapers",
+        "heading": "Female by weight. Male by waist.",
+        "text": "Non-woven dog diapers in female weight sizes and male waist sizes. The description mentions double-locked edges, a U-shaped tail hole, and magic tape. Some male options add a color-changing urine indicator or an anti-slip fit. A diaper catches a mess. It does not treat a medical condition. Check with your vet if accidents are new.",
+        "cta_label": "Match a size",
+        "note": "Specifications are provided by the manufacturer. Pack counts below are the numbers in each option name.",
+        "product_image_index": 1,
+        "image_alt": "Small white dog sitting against a white background, wearing a white diaper printed with blue bones",
+        "padding_top": 64,
+        "padding_bottom": 64
+      },
+      "blocks": {
+        "stat_1": {
+          "type": "stat",
+          "settings": {
+            "value": "8 female",
+            "label": "weight sizes, Mini to XXL"
+          }
+        },
+        "stat_2": {
+          "type": "stat",
+          "settings": {
+            "value": "4 male",
+            "label": "waist sizes, XS to L"
+          }
+        },
+        "stat_3": {
+          "type": "stat",
+          "settings": {
+            "value": "Non-woven",
+            "label": "listed material"
+          }
+        }
+      },
+      "block_order": [
+        "stat_1",
+        "stat_2",
+        "stat_3"
+      ]
+    },
+    "pl_02_specs": {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "accent-2",
+        "specs_heading": "Female packs, by weight",
+        "footnote": "Ranges overlap. Read the option name for both the weight and the piece count. The packing-list line only says one dog diaper.",
+        "notes_heading": "Male packs",
+        "padding_top": 64,
+        "padding_bottom": 64
+      },
+      "blocks": {
+        "spec_1": {
+          "type": "spec",
+          "settings": {
+            "label": "Mini",
+            "value": "0.5–1.5 kg, 22 pcs"
+          }
+        },
+        "spec_2": {
+          "type": "spec",
+          "settings": {
+            "label": "XXS",
+            "value": "1–2 kg, 20 pcs"
+          }
+        },
+        "spec_3": {
+          "type": "spec",
+          "settings": {
+            "label": "XS",
+            "value": "2–3 kg, 18 pcs"
+          }
+        },
+        "spec_4": {
+          "type": "spec",
+          "settings": {
+            "label": "S",
+            "value": "3–5 kg, 16 pcs"
+          }
+        },
+        "spec_5": {
+          "type": "spec",
+          "settings": {
+            "label": "M",
+            "value": "5–8 kg, 14 pcs"
+          }
+        },
+        "spec_6": {
+          "type": "spec",
+          "settings": {
+            "label": "L",
+            "value": "7–10 kg, 12 pcs"
+          }
+        },
+        "spec_7": {
+          "type": "spec",
+          "settings": {
+            "label": "XL",
+            "value": "10–15 kg, 10 pcs"
+          }
+        },
+        "spec_8": {
+          "type": "spec",
+          "settings": {
+            "label": "XXL",
+            "value": "12–25 kg, 8 pcs"
+          }
+        },
+        "spec_9": {
+          "type": "spec",
+          "settings": {
+            "label": "Male XS",
+            "value": "Waist 15–33 cm, 14 pcs"
+          }
+        },
+        "spec_10": {
+          "type": "spec",
+          "settings": {
+            "label": "Male S",
+            "value": "Waist 30–48 cm, 12 pcs"
+          }
+        },
+        "spec_11": {
+          "type": "spec",
+          "settings": {
+            "label": "Male M",
+            "value": "Waist 45–64 cm, 10 pcs"
+          }
+        },
+        "spec_12": {
+          "type": "spec",
+          "settings": {
+            "label": "Male L",
+            "value": "Waist 63–82 cm, 8 pcs"
+          }
+        },
+        "note_13": {
+          "type": "note",
+          "settings": {
+            "text": "Male waist bands overlap. XS runs to 33 cm and S starts at 30 cm. M and L overlap the same way."
+          }
+        },
+        "note_14": {
+          "type": "note",
+          "settings": {
+            "text": "Color + urine display and anti-slip are extra male options in XS, S, M, and L. Those option names do not repeat the waist measurement."
+          }
+        }
+      },
+      "block_order": [
+        "spec_1",
+        "spec_2",
+        "spec_3",
+        "spec_4",
+        "spec_5",
+        "spec_6",
+        "spec_7",
+        "spec_8",
+        "spec_9",
+        "spec_10",
+        "spec_11",
+        "spec_12",
+        "note_13",
+        "note_14"
+      ]
+    },
+    "pl_03_image_text": {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "scheme-c8c05c75-1914-4148-9446-95aa92ade006",
+        "image_position": "left",
+        "eyebrow": "What the listing says it does",
+        "heading": "Tape, a tail hole, and a leak edge.",
+        "text": "The description says the edges are double-locked against side leaks, the tape is adjustable, and a U-shaped opening leaves room for the tail. A color-changing moisture indicator is listed only on select models. An anti-slip version is listed separately.",
+        "cta_label": "See female and male sizes",
+        "product_image_index": 1,
+        "image_alt": "Small fluffy white dog wearing a white diaper with a blue bone print, sitting on a white background",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": {
+        "bullet_1": {
+          "type": "bullet",
+          "settings": {
+            "text": "Material listed as non-woven fabric"
+          }
+        },
+        "bullet_2": {
+          "type": "bullet",
+          "settings": {
+            "text": "Magic tape is for fastening, not a claim the diaper is washable"
+          }
+        },
+        "bullet_3": {
+          "type": "bullet",
+          "settings": {
+            "text": "Bamboo charcoal is mentioned, but not a current option"
+          }
+        }
+      },
+      "block_order": [
+        "bullet_1",
+        "bullet_2",
+        "bullet_3"
+      ]
+    },
+    "pl_04_steps": {
+      "type": "petovaa-pl-steps",
+      "settings": {
+        "color_scheme": "inverse",
+        "eyebrow": "Choosing",
+        "heading": "Pick male or female first.",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": {
+        "step_1": {
+          "type": "step",
+          "settings": {
+            "title": "Female: use weight",
+            "text": "Mini through XXL are labeled in kilograms, from 0.5 kg up to 25 kg, with overlapping bands."
+          }
+        },
+        "step_2": {
+          "type": "step",
+          "settings": {
+            "title": "Male: use waist",
+            "text": "Plain male options list waist in centimeters, from 15 cm up to 82 cm."
+          }
+        },
+        "step_3": {
+          "type": "step",
+          "settings": {
+            "title": "Then the extra male styles",
+            "text": "Color + urine display, or anti-slip, each in XS, S, M, and L."
+          }
+        },
+        "step_4": {
+          "type": "step",
+          "settings": {
+            "title": "Read the piece count",
+            "text": "It is in the option name, from 22 pieces down to 8. The packing-list line only says dog diaper x 1."
+          }
+        }
+      },
+      "block_order": [
+        "step_1",
+        "step_2",
+        "step_3",
+        "step_4"
+      ]
+    },
+    "pl_05_faq_cta": {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "background-1",
+        "faq_heading": "Diaper questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "Match the body, then the pack.",
+        "cta_text": "Female options are by weight. Male options are by waist, with indicator and anti-slip styles on some sizes.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Choose a pack",
+        "padding_top": 64,
+        "padding_bottom": 72
+      },
+      "blocks": {
+        "faq_1": {
+          "type": "faq",
+          "settings": {
+            "question": "How many diapers are in the pack?",
+            "answer": "<p>Use the number in the option name. Female packs run from 22 pieces (Mini) down to 8 (XXL). Male packs run from 14 pieces (XS) down to 8 (L). The packing-list line only says one dog diaper.</p>"
+          }
+        },
+        "faq_2": {
+          "type": "faq",
+          "settings": {
+            "question": "Are they washable?",
+            "answer": "<p>The listing describes magic tape for fastening and gives multi-piece pack counts. It does not say the diaper is washable.</p>"
+          }
+        },
+        "faq_3": {
+          "type": "faq",
+          "settings": {
+            "question": "Which ones have a urine indicator?",
+            "answer": "<p>The options named Color + urine display, in XS, S, M, and L. The description says the color change is on select models only.</p>"
+          }
+        },
+        "faq_4": {
+          "type": "faq",
+          "settings": {
+            "question": "Is there a bamboo charcoal version?",
+            "answer": "<p>The description mentions a bamboo charcoal edition. It is not one of the 20 options currently listed.</p>"
+          }
+        },
+        "faq_5": {
+          "type": "faq",
+          "settings": {
+            "question": "Will this treat incontinence?",
+            "answer": "<p>No. These are diapers for catching a mess. If accidents are new or sudden, check with your vet.</p>"
+          }
+        },
+        "policies_6": {
+          "type": "policies",
+          "settings": {
+            "question": "How do shipping and returns work?",
+            "answer": "For the full details, see our {shipping_policy} and {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      },
+      "block_order": [
+        "faq_1",
+        "faq_2",
+        "faq_3",
+        "faq_4",
+        "faq_5",
+        "policies_6"
+      ]
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "heading": "You may also like",
+        "heading_size": "h2",
+        "collection_text_alignment": "left",
+        "products_to_show": 8,
+        "columns_desktop": 4,
+        "color_scheme": "background-1",
+        "image_ratio": "adapt",
+        "image_no_crop": true,
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_quick_desc": false,
+        "quick_desc_legth": 90,
+        "quick_desc_size": 13,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    }
+  },
+  "order": [
+    "main",
+    "pl_01_hero",
+    "pl_02_specs",
+    "pl_03_image_text",
+    "pl_04_steps",
+    "pl_05_faq_cta",
+    "related-products"
+  ]
+}

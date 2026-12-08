@@ -1,0 +1,509 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "title_JizAxD": {
+          "type": "title",
+          "settings": {
+            "title_size": 28,
+            "title_height": 120,
+            "text_transform": "none"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "price_style": "price",
+            "price_size": 23,
+            "badge_text_1": 13,
+            "price_first": false,
+            "badge_bg_1": "#fb7f20",
+            "badge_price_1": "#ffffff",
+            "price_size_2": 1,
+            "badge_price": "#8b8d8f",
+            "price_bold_2": false,
+            "sale_price_color": "#fb7f20",
+            "regular_price_color": "#212121",
+            "price_bold": true,
+            "badge_hide": false,
+            "taxes_hide": true,
+            "shipping_hide": true,
+            "padding_top": 4,
+            "padding_bottom": 4
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "label_style": "body",
+            "font_size": 14,
+            "font_style": "normal",
+            "swatchType": "variantImage",
+            "optionName": "Color",
+            "swatchStyle": "square-round-corners",
+            "swatchSize": 48,
+            "swatchHeight": 48,
+            "size_trigger": "none",
+            "chart_id": "Size Chart",
+            "size_page": ""
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_full_button": true,
+            "lm_main_button": "#fb7f20",
+            "lm_main_button_gr": "linear-gradient(108deg, #fb7f20, #e06810 68%)",
+            "lm_main_text": "#ffffff",
+            "lm_button_animation": "glowing",
+            "show_gift_card_recipient": true,
+            "skip_cart": false,
+            "cart_text": ""
+          }
+        },
+        "payment_WzytkV": {
+          "type": "payment",
+          "settings": {
+            "original": "custom",
+            "payment_icon": "visa,master,paypal,apple_pay,shopify-pay,google-pay",
+            "payment_content_alignment": "center"
+          }
+        },
+        "icon_with_text": {
+          "type": "icon-with-text",
+          "settings": {
+            "layout": "horizontal",
+            "color_scheme": "accent-2",
+            "icon_font_size": 11,
+            "icon_1": "box",
+            "heading_1": "<strong>FREE SHIPPING WORLDWIDE</strong>",
+            "icon_2": "return",
+            "heading_2": "<strong>14 DAY RETURNS</strong>",
+            "icon_3": "chat_bubble",
+            "heading_3": "<strong>24/7 SUPPORT</strong>"
+          }
+        },
+        "collapsible_description_J7mCJj": {
+          "type": "collapsible_description",
+          "settings": {
+            "heading": "Description",
+            "icon": "none",
+            "content": "",
+            "page": ""
+          }
+        },
+        "tab_shipping": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Shipping Policy",
+            "icon": "none",
+            "content": "<p>Shipping takes around 14 business days. All orders include tracked shipping.</p>",
+            "page": ""
+          }
+        },
+        "tab_returns": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Return Policy",
+            "icon": "none",
+            "content": "<p>Your satisfaction is our priority. You may return eligible items within 14 days of delivery. Refunds are issued within 14 days after we receive and approve your return.</p>",
+            "page": ""
+          }
+        },
+        "tab_service": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Customer Service",
+            "icon": "none",
+            "content": "<p>Need help? Our friendly team is just an email away.</p><p><a href=\"mailto:petova.global@gmail.com\">petova.global@gmail.com</a></p>",
+            "page": ""
+          }
+        },
+        "pl_badge": {
+          "type": "text",
+          "settings": {
+            "text": "Wool · Brown with white dots · Sizes S, M, L",
+            "text_style": "body"
+          }
+        },
+        "pl_benefits": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{% render 'petovaa-pl-benefits', items: 'gift|Hooded elk cloak with antlers;;layers|Wool, white dots, white lining;;ruler|Sizes S, M, L by pet weight;;paw|Listed for dogs and cats;;heart|Brown ribbon at the neck;;box|Cloak and hat in the box' %}"
+          }
+        }
+      },
+      "block_order": [
+        "title_JizAxD",
+        "pl_badge",
+        "pl_benefits",
+        "price",
+        "variant_picker",
+        "buy_buttons",
+        "payment_WzytkV",
+        "icon_with_text",
+        "collapsible_description_J7mCJj",
+        "tab_shipping",
+        "tab_returns",
+        "tab_service"
+      ],
+      "custom_css": [],
+      "settings": {
+        "enable_sticky_info": true,
+        "show_feature_media": true,
+        "color_scheme": "",
+        "show_container": false,
+        "container_radius": 10,
+        "container_padding": 30,
+        "container_color": "#ffffff",
+        "container_border_color": "#87725d",
+        "container_text": "",
+        "container_text_bg": "#212121",
+        "container_text_txt": "#ffffff",
+        "show_container_mb": false,
+        "container_padding_mb": 20,
+        "container_radius_mb": 8,
+        "container_color_mb": "#ffffff",
+        "container_border_color_mb": "#87725d",
+        "media_size": "medium",
+        "constrain_to_viewport": false,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail",
+        "thumbnail_size": 70,
+        "thumbnail_radius": 4,
+        "media_position": "left",
+        "image_zoom": "none",
+        "mobile_thumbnails": "show",
+        "show_full_image": true,
+        "first_image_size": 100,
+        "second_image_size": 0,
+        "hide_variants": true,
+        "enable_video_looping": true,
+        "padding_top": 8,
+        "padding_bottom": 76,
+        "padding_top_mb": 0,
+        "padding_bottom_mb": 36
+      }
+    },
+    "pl_01_hero": {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "inverse",
+        "eyebrow": "Holiday pet outfit",
+        "heading": "A dotted elk cloak with antlers.",
+        "text": "A brown wool cloak with white dots, a hood shaped with antlers and ears, and a brown ribbon at the neck. Sizes S, M, and L are listed by your pet’s weight, for dogs and cats.",
+        "cta_label": "Choose a size",
+        "note": "Specifications are provided by the manufacturer. Size is by weight, not by a chest measurement.",
+        "product_image_index": 0,
+        "image_alt": "Two small fluffy dogs sitting on a tile floor, each wearing a beige spotted hooded cloak with brown antlers and a brown ribbon",
+        "padding_top": 64,
+        "padding_bottom": 64
+      },
+      "blocks": {
+        "stat_1": {
+          "type": "stat",
+          "settings": {
+            "value": "S–L",
+            "label": "three weight-based sizes"
+          }
+        },
+        "stat_2": {
+          "type": "stat",
+          "settings": {
+            "value": "Wool",
+            "label": "listed material"
+          }
+        },
+        "stat_3": {
+          "type": "stat",
+          "settings": {
+            "value": "1.5–7.5 kg",
+            "label": "combined size range"
+          }
+        }
+      },
+      "block_order": [
+        "stat_1",
+        "stat_2",
+        "stat_3"
+      ]
+    },
+    "pl_02_image_text": {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "background-1",
+        "image_position": "left",
+        "eyebrow": "What you see",
+        "heading": "White lining, antlers, and a ribbon.",
+        "text": "Laid flat, the cloak shows a pale lining, brown antlers on the hood, rounded ears, white dots on the brown pile, and a brown ribbon tied at the front. The packing list also includes a hat.",
+        "cta_label": "Check the weight chart",
+        "product_image_index": 2,
+        "image_alt": "Beige spotted pet cloak laid open, showing a white lining, brown antlers, rounded ears, and a brown satin ribbon",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": {
+        "bullet_1": {
+          "type": "bullet",
+          "settings": {
+            "text": "Listed material is wool"
+          }
+        },
+        "bullet_2": {
+          "type": "bullet",
+          "settings": {
+            "text": "Color name: Brown Dot Elk Cloak"
+          }
+        },
+        "bullet_3": {
+          "type": "bullet",
+          "settings": {
+            "text": "One color, three sizes"
+          }
+        }
+      },
+      "block_order": [
+        "bullet_1",
+        "bullet_2",
+        "bullet_3"
+      ]
+    },
+    "pl_03_specs": {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "scheme-15ab6c1a-5144-4b7d-a402-482fa31b8c04",
+        "specs_heading": "Size by weight",
+        "footnote": "Weight ranges are from the manufacturer. They meet at 2.5 kg and 5 kg, so check the nearest size.",
+        "notes_heading": "Good to know",
+        "padding_top": 64,
+        "padding_bottom": 64
+      },
+      "blocks": {
+        "spec_1": {
+          "type": "spec",
+          "settings": {
+            "label": "Color",
+            "value": "Brown dot elk cloak"
+          }
+        },
+        "spec_2": {
+          "type": "spec",
+          "settings": {
+            "label": "Material",
+            "value": "Wool"
+          }
+        },
+        "spec_3": {
+          "type": "spec",
+          "settings": {
+            "label": "Size S",
+            "value": "Pets weighing 1.5–2.5 kg"
+          }
+        },
+        "spec_4": {
+          "type": "spec",
+          "settings": {
+            "label": "Size M",
+            "value": "Pets weighing 2.5–5 kg"
+          }
+        },
+        "spec_5": {
+          "type": "spec",
+          "settings": {
+            "label": "Size L",
+            "value": "Pets weighing 5–7.5 kg"
+          }
+        },
+        "spec_6": {
+          "type": "spec",
+          "settings": {
+            "label": "For",
+            "value": "Dogs and cats (listed as universal)"
+          }
+        },
+        "spec_7": {
+          "type": "spec",
+          "settings": {
+            "label": "In the box",
+            "value": "Pet cloak x 1, hat x 1"
+          }
+        },
+        "note_8": {
+          "type": "note",
+          "settings": {
+            "text": "Photos show a hooded cloak. The packing list names a cloak and a hat separately. No chest, neck, or back measurements are given."
+          }
+        },
+        "note_9": {
+          "type": "note",
+          "settings": {
+            "text": "The description says it can be worn year-round, especially during the holidays. It is a costume layer, not a winter coat with a stated temperature rating."
+          }
+        }
+      },
+      "block_order": [
+        "spec_1",
+        "spec_2",
+        "spec_3",
+        "spec_4",
+        "spec_5",
+        "spec_6",
+        "spec_7",
+        "note_8",
+        "note_9"
+      ]
+    },
+    "pl_04_steps": {
+      "type": "petovaa-pl-steps",
+      "settings": {
+        "color_scheme": "accent-2",
+        "eyebrow": "Picking a size",
+        "heading": "Weigh first, then choose S, M, or L.",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": {
+        "step_1": {
+          "type": "step",
+          "settings": {
+            "title": "Weigh your pet",
+            "text": "The only size guide is body weight. There is no length or chest chart."
+          }
+        },
+        "step_2": {
+          "type": "step",
+          "settings": {
+            "title": "Match the range",
+            "text": "S is 1.5–2.5 kg, M is 2.5–5 kg, and L is 5–7.5 kg."
+          }
+        },
+        "step_3": {
+          "type": "step",
+          "settings": {
+            "title": "If you are on a boundary",
+            "text": "2.5 kg is listed in both S and M, and 5 kg is listed in both M and L. Use the size that matches how your pet is built."
+          }
+        },
+        "step_4": {
+          "type": "step",
+          "settings": {
+            "title": "Hood and ribbon",
+            "text": "Photos show the antler hood over the head and a brown ribbon at the chest."
+          }
+        }
+      },
+      "block_order": [
+        "step_1",
+        "step_2",
+        "step_3",
+        "step_4"
+      ]
+    },
+    "pl_05_faq_cta": {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "background-1",
+        "faq_heading": "Outfit questions",
+        "cta_scheme": "background-2",
+        "cta_heading": "One cloak, three weights.",
+        "cta_text": "Brown dotted wool, sizes S, M, and L. Pick the range that matches your pet.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Choose a size",
+        "padding_top": 64,
+        "padding_bottom": 72
+      },
+      "blocks": {
+        "faq_1": {
+          "type": "faq",
+          "settings": {
+            "question": "What sizes are there?",
+            "answer": "<p>S for 1.5–2.5 kg, M for 2.5–5 kg, and L for 5–7.5 kg. Only weight is listed.</p>"
+          }
+        },
+        "faq_2": {
+          "type": "faq",
+          "settings": {
+            "question": "What is it made of?",
+            "answer": "<p>Wool. Photos show a brown pile with white dots, a white lining, antlers on the hood, and a brown ribbon.</p>"
+          }
+        },
+        "faq_3": {
+          "type": "faq",
+          "settings": {
+            "question": "Is it for cats and dogs?",
+            "answer": "<p>The listing says universal, for dogs and cats, within those weights.</p>"
+          }
+        },
+        "faq_4": {
+          "type": "faq",
+          "settings": {
+            "question": "What is in the box?",
+            "answer": "<p>One pet cloak and one hat.</p>"
+          }
+        },
+        "faq_5": {
+          "type": "faq",
+          "settings": {
+            "question": "Are there other colors?",
+            "answer": "<p>No. The only color option is Brown Dot Elk Cloak.</p>"
+          }
+        },
+        "policies_6": {
+          "type": "policies",
+          "settings": {
+            "question": "How do shipping and returns work?",
+            "answer": "For the full details, see our {shipping_policy} and {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      },
+      "block_order": [
+        "faq_1",
+        "faq_2",
+        "faq_3",
+        "faq_4",
+        "faq_5",
+        "policies_6"
+      ]
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "heading": "You may also like",
+        "heading_size": "h2",
+        "collection_text_alignment": "left",
+        "products_to_show": 8,
+        "columns_desktop": 4,
+        "color_scheme": "background-1",
+        "image_ratio": "adapt",
+        "image_no_crop": true,
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_quick_desc": false,
+        "quick_desc_legth": 90,
+        "quick_desc_size": 13,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    }
+  },
+  "order": [
+    "main",
+    "pl_01_hero",
+    "pl_02_image_text",
+    "pl_03_specs",
+    "pl_04_steps",
+    "pl_05_faq_cta",
+    "related-products"
+  ]
+}

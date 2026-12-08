@@ -1,0 +1,117 @@
+{
+  "handle": "golden-retriever-christmas-advent-calendar-blind-box-acrylic-dog-ornament-holiday-tree-decoration-gift",
+  "suffix": "lp-golden-retriever-christmas-advent-calendar-blind-box-acry",
+  "badge": "Acrylic · 24 ornaments · Pomeranian",
+  "benefits": [
+    ["gift", "24 acrylic ornaments in a box"],
+    ["layers", "Acrylic, about 195 g packed"],
+    ["box", "Pack size 27 x 18.5 x 3.5 cm"],
+    ["paw", "This option is the Pomeranian"],
+    ["home", "Listed to hang on a tree"],
+    ["smile", "Called a 24-day blind box"]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "accent-2",
+        "eyebrow": "Advent ornaments",
+        "heading": "Twenty-four Pomeranian ornaments.",
+        "text": "The only option on this product is MH110 Pomeranian. The listing is an acrylic advent calendar with 24 ornaments and a box. Packed size is 27 × 18.5 × 3.5 cm, about 195 g. The title says Golden Retriever, and some photos show that style (MH024). Those photos are not the option you can select here.",
+        "cta_label": "See what is included",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 5,
+        "image_alt": "Box labeled Christmas Pomeranian 2026 beside rows of small fluffy dog ornaments in holiday clothes",
+        "padding_top": 64,
+        "padding_bottom": 56
+      },
+      "blocks": [
+        {"type": "stat", "settings": {"value": "24", "label": "acrylic ornaments"}},
+        {"type": "stat", "settings": {"value": "195 g", "label": "approx. packed weight"}},
+        {"type": "stat", "settings": {"value": "MH110", "label": "Pomeranian option"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "background-1",
+        "image_position": "right",
+        "eyebrow": "Other photos",
+        "heading": "Some pictures are the retriever set.",
+        "text": "Several photos show a box printed Christmas Golden Retriever Advent Calendar 2026, with golden-dog ornaments on a tree and a table. The written styles are MH024 Golden Retriever, MH110 Pomeranian, and MH117 Garden Dog. This product’s variant is only MH110 Pomeranian.",
+        "cta_label": "Read the specs",
+        "product_image_index": 1,
+        "image_alt": "Golden-colored dog ornaments in holiday outfits hanging from a pine branch and arranged on a wooden table",
+        "padding_top": 56,
+        "padding_bottom": 56
+      },
+      "blocks": [
+        {"type": "bullet", "settings": {"text": "Material listed as acrylic"}},
+        {"type": "bullet", "settings": {"text": "Described as hanging on a tree, door, or window"}},
+        {"type": "bullet", "settings": {"text": "Listed audience is youth and adults, 15 to 35"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-steps",
+      "settings": {
+        "color_scheme": "scheme-c8c05c75-1914-4148-9446-95aa92ade006",
+        "eyebrow": "What you get",
+        "heading": "One box, twenty-four ornaments.",
+        "padding_top": 56,
+        "padding_bottom": 56
+      },
+      "blocks": [
+        {"type": "step", "settings": {"title": "The option is Pomeranian", "text": "The color option is named MH110 Pomeranian. Golden Retriever and Garden Dog are named in the description, not as choices here."}},
+        {"type": "step", "settings": {"title": "It is sold as a blind box", "text": "The listing calls it a 24-day countdown and a blind box, with daily reveals. It does not say the doors are numbered."}},
+        {"type": "step", "settings": {"title": "Hang the ornaments", "text": "They are described as lightweight acrylic pieces for a tree, a door, or a window."}},
+        {"type": "step", "settings": {"title": "Not a chew toy", "text": "These are decorations. The material is acrylic. The listed audience is people 15 to 35, not a pet."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "inverse",
+        "specs_heading": "Specifications",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Good to know",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "spec", "settings": {"label": "Material", "value": "Acrylic"}},
+        {"type": "spec", "settings": {"label": "In the box", "value": "Advent calendar box × 1, acrylic ornaments × 24"}},
+        {"type": "spec", "settings": {"label": "Pack size", "value": "27 × 18.5 × 3.5 cm"}},
+        {"type": "spec", "settings": {"label": "Pack weight", "value": "About 195 g"}},
+        {"type": "spec", "settings": {"label": "Option for sale", "value": "MH110 Pomeranian"}},
+        {"type": "spec", "settings": {"label": "Styles named", "value": "MH024 Golden Retriever, MH110 Pomeranian, MH117 Garden Dog"}},
+        {"type": "spec", "settings": {"label": "Listed for", "value": "Youth and adults, 15–35"}},
+        {"type": "note", "settings": {"text": "The product title says Golden Retriever. The only variant is the Pomeranian style. Photos of the retriever calendar are included in the gallery."}},
+        {"type": "note", "settings": {"text": "One retriever photo prints 18 cm / 7.08 in and 26 cm / 10.23 in on the box. The written pack size is 27 × 18.5 × 3.5 cm. Those two measurements are not the same."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "background-1",
+        "faq_heading": "Calendar questions",
+        "cta_scheme": "background-2",
+        "cta_heading": "The option here is the Pomeranian set.",
+        "cta_text": "Acrylic advent box with 24 ornaments. Packed at about 195 g.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Add the Pomeranian set",
+        "padding_top": 64,
+        "padding_bottom": 68
+      },
+      "blocks": [
+        {"type": "faq", "settings": {"question": "Is this the golden retriever calendar?", "answer": "<p>The title says Golden Retriever, and some photos show that box. The only option you can select is MH110 Pomeranian. MH024 Golden Retriever and MH117 Garden Dog are named in the description, not sold as variants on this product.</p>"}},
+        {"type": "faq", "settings": {"question": "How many ornaments are included?", "answer": "<p>24 acrylic ornaments, plus the advent calendar box.</p>"}},
+        {"type": "faq", "settings": {"question": "How big and heavy is the package?", "answer": "<p>27 × 18.5 × 3.5 cm, about 195 g. A photo of the retriever box also prints 18 cm and 26 cm, which does not match that written size.</p>"}},
+        {"type": "faq", "settings": {"question": "Where are they meant to hang?", "answer": "<p>The listing says Christmas trees, doors, or windows. They are acrylic decorations, not pet toys.</p>"}},
+        {"type": "faq", "settings": {"question": "Who is it listed for?", "answer": "<p>Youth and adults, ages 15 to 35.</p>"}},
+        {"type": "policies", "settings": {"question": "How do shipping and returns work?", "answer": "For the full details, see our {shipping_policy} and {refund_policy}.", "shipping_label": "shipping policy", "refund_label": "refund policy"}}
+      ]
+    },
+    {"from_default": "related-products"}
+  ]
+}

@@ -1,0 +1,439 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "title_JizAxD": {
+          "type": "title",
+          "settings": {
+            "title_size": 28,
+            "title_height": 120,
+            "text_transform": "none"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "price_style": "price",
+            "price_size": 23,
+            "badge_text_1": 13,
+            "price_first": false,
+            "badge_bg_1": "#fb7f20",
+            "badge_price_1": "#ffffff",
+            "price_size_2": 1,
+            "badge_price": "#8b8d8f",
+            "price_bold_2": false,
+            "sale_price_color": "#fb7f20",
+            "regular_price_color": "#212121",
+            "price_bold": true,
+            "badge_hide": false,
+            "taxes_hide": true,
+            "shipping_hide": true,
+            "padding_top": 4,
+            "padding_bottom": 4
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "label_style": "body",
+            "font_size": 14,
+            "font_style": "normal",
+            "swatchType": "variantImage",
+            "optionName": "Color",
+            "swatchStyle": "square-round-corners",
+            "swatchSize": 48,
+            "swatchHeight": 48,
+            "size_trigger": "Size",
+            "chart_id": "Size Chart",
+            "size_page": ""
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_full_button": true,
+            "lm_main_button": "#fb7f20",
+            "lm_main_button_gr": "linear-gradient(108deg, #fb7f20, #e06810 68%)",
+            "lm_main_text": "#ffffff",
+            "lm_button_animation": "glowing",
+            "show_gift_card_recipient": true,
+            "skip_cart": false,
+            "cart_text": ""
+          }
+        },
+        "payment_WzytkV": {
+          "type": "payment",
+          "settings": {
+            "original": "custom",
+            "payment_icon": "visa,master,paypal,apple_pay,shopify-pay,google-pay",
+            "payment_content_alignment": "center"
+          }
+        },
+        "icon_with_text": {
+          "type": "icon-with-text",
+          "settings": {
+            "layout": "horizontal",
+            "color_scheme": "accent-2",
+            "icon_font_size": 11,
+            "icon_1": "box",
+            "heading_1": "<strong>FREE SHIPPING WORLDWIDE</strong>",
+            "icon_2": "return",
+            "heading_2": "<strong>14 DAY RETURNS</strong>",
+            "icon_3": "chat_bubble",
+            "heading_3": "<strong>24/7 SUPPORT</strong>"
+          }
+        },
+        "collapsible_description_J7mCJj": {
+          "type": "collapsible_description",
+          "settings": {
+            "heading": "Description",
+            "icon": "none",
+            "content": "",
+            "page": ""
+          }
+        },
+        "tab_shipping": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Shipping Policy",
+            "icon": "none",
+            "content": "<p>Shipping takes around 14 business days. All orders include tracked shipping.</p>",
+            "page": ""
+          }
+        },
+        "tab_returns": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Return Policy",
+            "icon": "none",
+            "content": "<p>Your satisfaction is our priority. You may return eligible items within 14 days of delivery. Refunds are issued within 14 days after we receive and approve your return.</p>",
+            "page": ""
+          }
+        },
+        "tab_service": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Customer Service",
+            "icon": "none",
+            "content": "<p>Need help? Our friendly team is just an email away.</p><p><a href=\"mailto:petova.global@gmail.com\">petova.global@gmail.com</a></p>",
+            "page": ""
+          }
+        },
+        "pl_badge": {
+          "type": "text",
+          "settings": {
+            "text": "Plush · one toy per pack",
+            "text_style": "body"
+          }
+        },
+        "pl_benefits": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{% render 'petovaa-pl-benefits', items: 'volume|Listing: built-in squeaker;;feather|Listing material: plush;;paw|Ducks, fish, and an elephant;;ruler|Duck photos print cm sizes;;box|Packing list: one plush;;weight|Listing: about 50 g, varies' %}"
+          }
+        }
+      },
+      "block_order": [
+        "title_JizAxD",
+        "pl_badge",
+        "pl_benefits",
+        "price",
+        "variant_picker",
+        "buy_buttons",
+        "payment_WzytkV",
+        "icon_with_text",
+        "collapsible_description_J7mCJj",
+        "tab_shipping",
+        "tab_returns",
+        "tab_service"
+      ],
+      "custom_css": [],
+      "settings": {
+        "enable_sticky_info": true,
+        "show_feature_media": true,
+        "color_scheme": "",
+        "show_container": false,
+        "container_radius": 10,
+        "container_padding": 30,
+        "container_color": "#ffffff",
+        "container_border_color": "#87725d",
+        "container_text": "",
+        "container_text_bg": "#212121",
+        "container_text_txt": "#ffffff",
+        "show_container_mb": false,
+        "container_padding_mb": 20,
+        "container_radius_mb": 8,
+        "container_color_mb": "#ffffff",
+        "container_border_color_mb": "#87725d",
+        "media_size": "medium",
+        "constrain_to_viewport": false,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail",
+        "thumbnail_size": 70,
+        "thumbnail_radius": 4,
+        "media_position": "left",
+        "image_zoom": "none",
+        "mobile_thumbnails": "show",
+        "show_full_image": true,
+        "first_image_size": 100,
+        "second_image_size": 0,
+        "hide_variants": true,
+        "enable_video_looping": true,
+        "padding_top": 8,
+        "padding_bottom": 76,
+        "padding_top_mb": 0,
+        "padding_bottom_mb": 36
+      }
+    },
+    "pl_01_hero": {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "accent-2",
+        "eyebrow": "Squeaker plush",
+        "heading": "One plush toy, with a squeaker the listing says is built in.",
+        "text": "Options cover yellow ducks, mint fish, saury fish, and a talking blue elephant. Photos of the ducks say to squeeze them for a sound. A photo labels the small duck 25 cm and 22 cm, the medium 32 cm and 28 cm, and the large 45 cm and 38 cm. The written weight is about 50 g and varies by size. The pack is one plush toy, not the group in the photos.",
+        "cta_label": "Choose a shape",
+        "note": "Centimeter labels are printed on product photos. The written specifications do not repeat them. The overview mentions dental health through chewing. That line is not treated as a result here.",
+        "product_image_index": 4,
+        "image_alt": "Yellow waffle-texture plush duck seen from the back, with an orange beak and orange feet on a white background",
+        "padding_top": 48,
+        "padding_bottom": 48
+      },
+      "blocks": {
+        "stat_1": {
+          "type": "stat",
+          "settings": {
+            "value": "10",
+            "label": "named options"
+          }
+        },
+        "stat_2": {
+          "type": "stat",
+          "settings": {
+            "value": "1 toy",
+            "label": "in the packing list"
+          }
+        },
+        "stat_3": {
+          "type": "stat",
+          "settings": {
+            "value": "~50 g",
+            "label": "listed weight, varies"
+          }
+        }
+      },
+      "block_order": [
+        "stat_1",
+        "stat_2",
+        "stat_3"
+      ]
+    },
+    "pl_02_image_text": {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "background-1",
+        "image_position": "left",
+        "eyebrow": "Other shapes",
+        "heading": "Fish options sit beside the ducks.",
+        "text": "Mint fish options are light yellow, navy blue, and plum red. Saury options are plum red, green, and yellowback. Photos show short chevron fish and longer fish with a colored tail. Duck options are named Accompany duck trumpet, Accompanying duck medium, and Accompany duck large. The elephant option is named Talking blue elephant.",
+        "cta_label": "See the duck photo sizes",
+        "product_image_index": 12,
+        "image_alt": "Long green plush fish with a herringbone pattern, a dark back, and a yellow-and-black striped tail",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": {
+        "bullet_1": {
+          "type": "bullet",
+          "settings": {
+            "text": "Photos say squeeze the duck for a sound"
+          }
+        },
+        "bullet_2": {
+          "type": "bullet",
+          "settings": {
+            "text": "Listing calls the build bite-resistant"
+          }
+        },
+        "bullet_3": {
+          "type": "bullet",
+          "settings": {
+            "text": "No size menu besides the named toys"
+          }
+        }
+      },
+      "block_order": [
+        "bullet_1",
+        "bullet_2",
+        "bullet_3"
+      ]
+    },
+    "pl_03_specs": {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "scheme-c8c05c75-1914-4148-9446-95aa92ade006",
+        "specs_heading": "Photo sizes for the ducks",
+        "footnote": "These centimeters are printed on photos. The listing’s only weight is about 50 g, and it says that varies by size.",
+        "notes_heading": "What the listing states",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": {
+        "spec_1": {
+          "type": "spec",
+          "settings": {
+            "label": "Small duck photo",
+            "value": "25 cm and 22 cm"
+          }
+        },
+        "spec_2": {
+          "type": "spec",
+          "settings": {
+            "label": "Medium duck photo",
+            "value": "32 cm and 28 cm"
+          }
+        },
+        "spec_3": {
+          "type": "spec",
+          "settings": {
+            "label": "Large duck photo",
+            "value": "45 cm and 38 cm"
+          }
+        },
+        "spec_4": {
+          "type": "spec",
+          "settings": {
+            "label": "Material",
+            "value": "Plush"
+          }
+        },
+        "spec_5": {
+          "type": "spec",
+          "settings": {
+            "label": "Sound",
+            "value": "Built-in squeaker"
+          }
+        },
+        "spec_6": {
+          "type": "spec",
+          "settings": {
+            "label": "Packing list",
+            "value": "Plush toy × 1"
+          }
+        },
+        "note_7": {
+          "type": "note",
+          "settings": {
+            "text": "Tags name cats and dogs. The listing does not give a weight limit for the pet. A dental-health line in the overview is not repeated as a benefit."
+          }
+        }
+      },
+      "block_order": [
+        "spec_1",
+        "spec_2",
+        "spec_3",
+        "spec_4",
+        "spec_5",
+        "spec_6",
+        "note_7"
+      ]
+    },
+    "pl_04_faq_cta": {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "inverse",
+        "faq_heading": "Toy questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "Ten named toys. The pack is one.",
+        "cta_text": "Ducks, mint fish, saury, or the talking blue elephant. Photo sizes apply to the ducks.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Pick a toy",
+        "padding_top": 56,
+        "padding_bottom": 64
+      },
+      "blocks": {
+        "faq_1": {
+          "type": "faq",
+          "settings": {
+            "question": "What does the pack include?",
+            "answer": "<p>One plush toy. Photos that stack several ducks are showing sizes, not a set.</p>"
+          }
+        },
+        "faq_2": {
+          "type": "faq",
+          "settings": {
+            "question": "How do the ducks differ in the photos?",
+            "answer": "<p>A small-size photo prints 25 cm and 22 cm, a medium photo prints 32 cm and 28 cm, and a large photo prints 45 cm and 38 cm. Option names are Accompany duck trumpet, Accompanying duck medium, and Accompany duck large.</p>"
+          }
+        },
+        "faq_3": {
+          "type": "faq",
+          "settings": {
+            "question": "What are the other options?",
+            "answer": "<p>Mint fish in light yellow, navy blue, and plum red. Saury in plum red, green, and yellowback. One option is named Talking blue elephant.</p>"
+          }
+        },
+        "faq_4": {
+          "type": "faq",
+          "settings": {
+            "question": "Where does the sound come from?",
+            "answer": "<p>The listing says a built-in squeaker. Duck photos say to squeeze the toy to make a sound. No volume figure is given.</p>"
+          }
+        },
+        "policies_5": {
+          "type": "policies",
+          "settings": {
+            "question": "How do shipping and returns work?",
+            "answer": "For the full details, see our {shipping_policy} and {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      },
+      "block_order": [
+        "faq_1",
+        "faq_2",
+        "faq_3",
+        "faq_4",
+        "policies_5"
+      ]
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "heading": "You may also like",
+        "heading_size": "h2",
+        "collection_text_alignment": "left",
+        "products_to_show": 8,
+        "columns_desktop": 4,
+        "color_scheme": "background-1",
+        "image_ratio": "adapt",
+        "image_no_crop": true,
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_quick_desc": false,
+        "quick_desc_legth": 90,
+        "quick_desc_size": 13,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    }
+  },
+  "order": [
+    "main",
+    "pl_01_hero",
+    "pl_02_image_text",
+    "pl_03_specs",
+    "pl_04_faq_cta",
+    "related-products"
+  ]
+}

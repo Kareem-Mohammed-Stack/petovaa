@@ -1,0 +1,68 @@
+{
+  "handle": "calming-liquid-for-pets",
+  "suffix": "lp-calming-liquid-for-pets",
+  "url": "http://127.0.0.1:9292/products/calming-liquid-for-pets?view=lp-calming-liquid-for-pets",
+  "at": "2026-11-29T00:30:26.834Z",
+  "pass": true,
+  "issues": [
+    "note (pre-existing theme issue, not a landing error): related-products: Liquid error (snippets/card-image-swatches line 169): invalid url input)",
+    "note: variant id unchanged after clicking last option (may be same variant or unavailable combo)"
+  ],
+  "viewports": {
+    "desktop": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [
+        "related-products: Liquid error (snippets/card-image-swatches line 169): invalid url input)"
+      ],
+      "title": "Calming Liquid for Pets",
+      "h1": 1,
+      "plSections": 7,
+      "benefits": 6,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 24,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    },
+    "mobile": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [
+        "related-products: Liquid error (snippets/card-image-swatches line 169): invalid url input)"
+      ],
+      "title": "Calming Liquid for Pets",
+      "h1": 1,
+      "plSections": 7,
+      "benefits": 6,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 24,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    }
+  },
+  "ctaScroll": true,
+  "variantSwitch": {
+    "before": "57022647435636",
+    "after": "57022647435636",
+    "changed": false
+  },
+  "atc": "sold out - button disabled (expected for unavailable variant)"
+}

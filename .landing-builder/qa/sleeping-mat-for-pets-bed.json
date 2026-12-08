@@ -1,0 +1,68 @@
+{
+  "handle": "sleeping-mat-for-pets-bed",
+  "suffix": "lp-sleeping-mat-for-pets-bed",
+  "url": "http://127.0.0.1:9292/products/sleeping-mat-for-pets-bed?view=lp-sleeping-mat-for-pets-bed",
+  "at": "2026-11-29T10:05:17.616Z",
+  "pass": false,
+  "issues": [
+    "desktop: JS errors: Failed to load resource: net::ERR_FAILED",
+    "mobile: JS errors: Failed to load resource: net::ERR_FAILED"
+  ],
+  "viewports": {
+    "desktop": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "Sleeping mat for pets' bed",
+      "h1": 1,
+      "plSections": 5,
+      "benefits": 6,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 5,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": [
+        "Failed to load resource: net::ERR_FAILED"
+      ]
+    },
+    "mobile": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "Sleeping mat for pets' bed",
+      "h1": 1,
+      "plSections": 5,
+      "benefits": 6,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 5,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": [
+        "Failed to load resource: net::ERR_FAILED"
+      ]
+    }
+  },
+  "ctaScroll": true,
+  "variantSwitch": {
+    "before": "57023135416692",
+    "after": "57023135514996",
+    "changed": true
+  },
+  "atc": "sold out - button disabled (expected for unavailable variant)"
+}

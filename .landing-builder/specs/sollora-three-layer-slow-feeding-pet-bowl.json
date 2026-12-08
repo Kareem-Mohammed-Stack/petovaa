@@ -1,0 +1,99 @@
+{
+  "handle": "sollora-three-layer-slow-feeding-pet-bowl",
+  "suffix": "lp-sollora-three-layer-slow-feeding-pet-bowl",
+  "badge": "Three trays · PP plastic",
+  "benefits": [
+    ["layers", "Three trays stack on a base"],
+    ["puzzle", "Bone nubs, maze, and honeycomb"],
+    ["bowl", "Listing: food-grade PP plastic"],
+    ["bone", "Green tray has bone shapes"],
+    ["refresh", "Center post joins the trays"],
+    ["wash", "Listing says simple to clean"]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "background-1",
+        "eyebrow": "Slow feeder",
+        "heading": "Three puzzle trays on a blue base.",
+        "text": "The listing calls this a three-level slow-feeding bowl in food-grade PP plastic, compact and simple to clean. Photos show a green tray with bone-shaped bumps, a purple maze tray, and a blue honeycomb base, held by a center post. There is one variant. A photo mentions obesity and digestion. This page does not repeat those as health effects.",
+        "cta_label": "See the bowl",
+        "note": "Specifications are provided by the manufacturer. Food in the photos is not listed as included.",
+        "product_image_index": 0,
+        "image_alt": "Round slow feeder with a green bone-pattern tray, a purple maze, a teal section, and a blue base",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "stat", "settings": {"value": "3 layers", "label": "green, purple, blue"}},
+        {"type": "stat", "settings": {"value": "PP", "label": "food-grade, per listing"}},
+        {"type": "stat", "settings": {"value": "1 piece", "label": "single variant"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "inverse",
+        "image_position": "right",
+        "eyebrow": "Diagram labels",
+        "heading": "A post runs through the middle.",
+        "text": "An exploded photo labels a food-tray holder, a first green layer, a second purple layer, and a third blue layer. The green piece has bone-shaped obstacles and a paw-shaped center. The purple piece is a maze. The blue base is a honeycomb. Kibble is shown in other photos and is not part of a packing list.",
+        "cta_label": "Look at the layers",
+        "product_image_index": 0,
+        "image_alt": "Stacked round puzzle bowl in green, purple, teal, and blue on an orange platform",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "bullet", "settings": {"text": "Green: bone-shaped bumps"}},
+        {"type": "bullet", "settings": {"text": "Purple: maze walls"}},
+        {"type": "bullet", "settings": {"text": "Blue: honeycomb base"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "accent-2",
+        "specs_heading": "What the listing states",
+        "footnote": "No diameter or capacity is given.",
+        "notes_heading": "Health lines left off",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "spec", "settings": {"label": "Type", "value": "Three-level slow-feeding bowl"}},
+        {"type": "spec", "settings": {"label": "Material", "value": "Food-grade PP plastic"}},
+        {"type": "spec", "settings": {"label": "Listing also says", "value": "Compact, stable, simple to clean"}},
+        {"type": "spec", "settings": {"label": "Layers in photos", "value": "Green, purple, blue"}},
+        {"type": "spec", "settings": {"label": "Center", "value": "Post labeled as a tray holder"}},
+        {"type": "spec", "settings": {"label": "Options", "value": "One variant"}},
+        {"type": "note", "settings": {"text": "Photos print “say goodbye to obesity” and the listing mentions digestion. Those are not restated as effects. If you are changing how a dog eats for a health reason, check with your vet."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "scheme-15ab6c1a-5144-4b7d-a402-482fa31b8c04",
+        "faq_heading": "Bowl questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "One three-layer puzzle bowl.",
+        "cta_text": "Green, purple, and blue trays on a center post. No size to choose.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "View the bowl",
+        "padding_top": 56,
+        "padding_bottom": 68
+      },
+      "blocks": [
+        {"type": "faq", "settings": {"question": "What are the three layers?", "answer": "<p>A diagram labels a green top tray, a purple middle tray, and a blue base. Patterns shown are bone bumps, a maze, and a honeycomb.</p>"}},
+        {"type": "faq", "settings": {"question": "What is it made of?", "answer": "<p>The listing says durable food-grade PP plastic. It also says the bowl is compact, stable, and simple to clean. No dishwasher instruction is written.</p>"}},
+        {"type": "faq", "settings": {"question": "Is there a size or color choice?", "answer": "<p>No. One variant. The green, purple, and blue pieces are parts of the same bowl in the photos.</p>"}},
+        {"type": "faq", "settings": {"question": "Does it come with food?", "answer": "<p>No. Photos show kibble in the trays. The description does not list food in the box.</p>"}},
+        {"type": "policies", "settings": {"question": "How do shipping and returns work?", "answer": "For the full details, see our {shipping_policy} and {refund_policy}.", "shipping_label": "shipping policy", "refund_label": "refund policy"}}
+      ]
+    },
+    {"from_default": "product-landing-images"},
+    {"from_default": "related-products"}
+  ]
+}

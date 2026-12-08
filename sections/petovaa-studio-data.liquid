@@ -1,0 +1,68 @@
+{%- comment -%}
+  Live product feed for "My Virtual Pet Studio".
+  Requested with the Section Rendering API:
+  /collections/all?section_id=petovaa-studio-data&page=1
+  Prices, availability and translations always come straight from Shopify.
+{%- endcomment -%}
+{%- assign catalogue = collections['all'] -%}
+{%- paginate catalogue.products by 50 -%}
+<script type="application/json" data-studio-products>
+{
+  "page": {{ paginate.current_page }},
+  "pages": {{ paginate.pages | default: 1 }},
+  "products": [
+    {%- for product in catalogue.products -%}
+      {
+        "id": {{ product.id }},
+        "handle": {{ product.handle | json }},
+        "title": {{ product.title | json }},
+        "url": {{ product.url | json }},
+        "type": {{ product.type | json }},
+        "tags": {{ product.tags | json }},
+        "available": {{ product.available | json }},
+        "price": {{ product.price_min | money | strip_html | json }},
+        "price_varies": {{ product.price_varies | json }},
+        "image": {% if product.featured_image %}{{ product.featured_image | image_url: width: 360 | json }}{% else %}null{% endif %},
+        "images": [
+          {%- for image in product.images limit: 6 -%}
+            {{ image | image_url: width: 720 | json }}{% unless forloop.last %},{% endunless %}
+          {%- endfor -%}
+        ],
+        "collections": [
+          {%- for collection in product.collections -%}
+            { "handle": {{ collection.handle | json }}, "title": {{ collection.title | json }} }{% unless forloop.last %},{% endunless %}
+          {%- endfor -%}
+        ],
+        "options": [
+          {%- unless product.has_only_default_variant -%}
+            {%- for option in product.options_with_values -%}
+              {
+                "name": {{ option.name | json }},
+                "values": [
+                  {%- for value in option.values -%}
+                    {{ value | append: '' | json }}{% unless forloop.last %},{% endunless %}
+                  {%- endfor -%}
+                ]
+              }{% unless forloop.last %},{% endunless %}
+            {%- endfor -%}
+          {%- endunless -%}
+        ],
+        "variants": [
+          {%- for variant in product.variants -%}
+            {
+              "id": {{ variant.id }},
+              "title": {{ variant.title | json }},
+              "options": {{ variant.options | json }},
+              "available": {{ variant.available | json }},
+              "price": {{ variant.price | money | strip_html | json }},
+              "compare": {% if variant.compare_at_price > variant.price %}{{ variant.compare_at_price | money | strip_html | json }}{% else %}null{% endif %},
+              "image": {% if variant.featured_image %}{{ variant.featured_image | image_url: width: 720 | json }}{% else %}null{% endif %}
+            }{% unless forloop.last %},{% endunless %}
+          {%- endfor -%}
+        ]
+      }{% unless forloop.last %},{% endunless %}
+    {%- endfor -%}
+  ]
+}
+</script>
+{%- endpaginate -%}

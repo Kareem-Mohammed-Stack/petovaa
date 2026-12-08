@@ -1,0 +1,61 @@
+{
+  "handle": "pet-clothing-for-small-and-medium-sized-pets",
+  "suffix": "lp-pet-clothing-for-small-and-medium-sized-pets",
+  "url": "http://127.0.0.1:9292/products/pet-clothing-for-small-and-medium-sized-pets?view=lp-pet-clothing-for-small-and-medium-sized-pets",
+  "at": "2026-11-29T08:20:08.727Z",
+  "pass": true,
+  "issues": [],
+  "viewports": {
+    "desktop": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "Pet clothing for small and medium-sized pets",
+      "h1": 1,
+      "plSections": 6,
+      "benefits": 6,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 9,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    },
+    "mobile": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "Pet clothing for small and medium-sized pets",
+      "h1": 1,
+      "plSections": 6,
+      "benefits": 6,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 9,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    }
+  },
+  "ctaScroll": true,
+  "variantSwitch": {
+    "before": "57022350328180",
+    "after": "57022350492020",
+    "changed": true
+  },
+  "atc": "sold out - button disabled (expected for unavailable variant)"
+}

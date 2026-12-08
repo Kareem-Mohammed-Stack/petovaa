@@ -1,0 +1,501 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "title_JizAxD": {
+          "type": "title",
+          "settings": {
+            "title_size": 28,
+            "title_height": 120,
+            "text_transform": "none"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "price_style": "price",
+            "price_size": 23,
+            "badge_text_1": 13,
+            "price_first": false,
+            "badge_bg_1": "#fb7f20",
+            "badge_price_1": "#ffffff",
+            "price_size_2": 1,
+            "badge_price": "#8b8d8f",
+            "price_bold_2": false,
+            "sale_price_color": "#fb7f20",
+            "regular_price_color": "#212121",
+            "price_bold": true,
+            "badge_hide": false,
+            "taxes_hide": true,
+            "shipping_hide": true,
+            "padding_top": 4,
+            "padding_bottom": 4
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "label_style": "body",
+            "font_size": 14,
+            "font_style": "normal",
+            "swatchType": "variantImage",
+            "optionName": "Color",
+            "swatchStyle": "square-round-corners",
+            "swatchSize": 48,
+            "swatchHeight": 48,
+            "size_trigger": "none",
+            "chart_id": "Size Chart",
+            "size_page": ""
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_full_button": true,
+            "lm_main_button": "#fb7f20",
+            "lm_main_button_gr": "linear-gradient(108deg, #fb7f20, #e06810 68%)",
+            "lm_main_text": "#ffffff",
+            "lm_button_animation": "glowing",
+            "show_gift_card_recipient": true,
+            "skip_cart": false,
+            "cart_text": ""
+          }
+        },
+        "payment_WzytkV": {
+          "type": "payment",
+          "settings": {
+            "original": "custom",
+            "payment_icon": "visa,master,paypal,apple_pay,shopify-pay,google-pay",
+            "payment_content_alignment": "center"
+          }
+        },
+        "icon_with_text": {
+          "type": "icon-with-text",
+          "settings": {
+            "layout": "horizontal",
+            "color_scheme": "accent-2",
+            "icon_font_size": 11,
+            "icon_1": "box",
+            "heading_1": "<strong>FREE SHIPPING WORLDWIDE</strong>",
+            "icon_2": "return",
+            "heading_2": "<strong>14 DAY RETURNS</strong>",
+            "icon_3": "chat_bubble",
+            "heading_3": "<strong>24/7 SUPPORT</strong>"
+          }
+        },
+        "collapsible_description_J7mCJj": {
+          "type": "collapsible_description",
+          "settings": {
+            "heading": "Description",
+            "icon": "none",
+            "content": "",
+            "page": ""
+          }
+        },
+        "tab_shipping": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Shipping Policy",
+            "icon": "none",
+            "content": "<p>Shipping takes around 14 business days. All orders include tracked shipping.</p>",
+            "page": ""
+          }
+        },
+        "tab_returns": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Return Policy",
+            "icon": "none",
+            "content": "<p>Your satisfaction is our priority. You may return eligible items within 14 days of delivery. Refunds are issued within 14 days after we receive and approve your return.</p>",
+            "page": ""
+          }
+        },
+        "tab_service": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Customer Service",
+            "icon": "none",
+            "content": "<p>Need help? Our friendly team is just an email away.</p><p><a href=\"mailto:petova.global@gmail.com\">petova.global@gmail.com</a></p>",
+            "page": ""
+          }
+        },
+        "pl_badge": {
+          "type": "text",
+          "settings": {
+            "text": "Indoor lamp · USB cable included",
+            "text_style": "body"
+          }
+        },
+        "pl_benefits": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{% render 'petovaa-pl-benefits', items: 'light|Projects mouse patterns;;refresh|USB cable in the box;;home|Listed for indoor use;;layers|Plastic and electronics;;box|Lamp, cable, and a manual;;paw|Photos show cats with the beam' %}"
+          }
+        }
+      },
+      "block_order": [
+        "title_JizAxD",
+        "pl_badge",
+        "pl_benefits",
+        "price",
+        "variant_picker",
+        "buy_buttons",
+        "payment_WzytkV",
+        "icon_with_text",
+        "collapsible_description_J7mCJj",
+        "tab_shipping",
+        "tab_returns",
+        "tab_service"
+      ],
+      "custom_css": [],
+      "settings": {
+        "enable_sticky_info": true,
+        "show_feature_media": true,
+        "color_scheme": "",
+        "show_container": false,
+        "container_radius": 10,
+        "container_padding": 30,
+        "container_color": "#ffffff",
+        "container_border_color": "#87725d",
+        "container_text": "",
+        "container_text_bg": "#212121",
+        "container_text_txt": "#ffffff",
+        "show_container_mb": false,
+        "container_padding_mb": 20,
+        "container_radius_mb": 8,
+        "container_color_mb": "#ffffff",
+        "container_border_color_mb": "#87725d",
+        "media_size": "medium",
+        "constrain_to_viewport": false,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail",
+        "thumbnail_size": 70,
+        "thumbnail_radius": 4,
+        "media_position": "left",
+        "image_zoom": "none",
+        "mobile_thumbnails": "show",
+        "show_full_image": true,
+        "first_image_size": 100,
+        "second_image_size": 0,
+        "hide_variants": true,
+        "enable_video_looping": true,
+        "padding_top": 8,
+        "padding_bottom": 76,
+        "padding_top_mb": 0,
+        "padding_bottom_mb": 36
+      }
+    },
+    "pl_01_hero": {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "accent-2",
+        "eyebrow": "Indoor projector",
+        "heading": "A lamp that throws mouse shapes.",
+        "text": "The listing is a cat-and-mouse projector light for indoor use. Photos show a white dome on a four-foot stand, a honeycomb top that lights up, and a white USB cable beside it. The box is the projector, a USB cable, and a user manual. No voltage is listed. The write-up’s line about an adapter is marked as a guess, so it is not repeated here.",
+        "cta_label": "See it in a room",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 2,
+        "image_alt": "White dome lamp on a four-foot stand with a glowing honeycomb top, a small mouse image above it, and a coiled USB cable",
+        "padding_top": 64,
+        "padding_bottom": 56
+      },
+      "blocks": {
+        "stat_1": {
+          "type": "stat",
+          "settings": {
+            "value": "1",
+            "label": "projector"
+          }
+        },
+        "stat_2": {
+          "type": "stat",
+          "settings": {
+            "value": "USB",
+            "label": "cable in the box"
+          }
+        },
+        "stat_3": {
+          "type": "stat",
+          "settings": {
+            "value": "Indoor",
+            "label": "listed use"
+          }
+        }
+      },
+      "block_order": [
+        "stat_1",
+        "stat_2",
+        "stat_3"
+      ]
+    },
+    "pl_02_image_text": {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "background-1",
+        "image_position": "left",
+        "eyebrow": "In a room",
+        "heading": "Cheese circles and mice on the wall.",
+        "text": "A room photo shows two cats near the lamp while yellow circles with mice are projected on the wall and floor. Blue arrows are drawn around the base in that picture. The listing says the patterns move. It does not give a speed, a timer, or a brightness number.",
+        "cta_label": "What is included",
+        "product_image_index": 0,
+        "image_alt": "White projector lamp on a floor with two cats, and yellow mouse-and-cheese shapes on the walls",
+        "padding_top": 56,
+        "padding_bottom": 56
+      },
+      "blocks": {
+        "bullet_1": {
+          "type": "bullet",
+          "settings": {
+            "text": "Product type is a cat mouse projector light"
+          }
+        },
+        "bullet_2": {
+          "type": "bullet",
+          "settings": {
+            "text": "Style is listed as modern minimalist"
+          }
+        },
+        "bullet_3": {
+          "type": "bullet",
+          "settings": {
+            "text": "Tagged for cats and dogs; the product type is for cats"
+          }
+        }
+      },
+      "block_order": [
+        "bullet_1",
+        "bullet_2",
+        "bullet_3"
+      ]
+    },
+    "pl_03_steps": {
+      "type": "petovaa-pl-steps",
+      "settings": {
+        "color_scheme": "background-2",
+        "eyebrow": "Using it",
+        "heading": "Plug in the cable and point it indoors.",
+        "padding_top": 56,
+        "padding_bottom": 56
+      },
+      "blocks": {
+        "step_1": {
+          "type": "step",
+          "settings": {
+            "title": "One piece in the set",
+            "text": "The option is a single cat and mouse projector lamp. Quantity is listed as 1 piece."
+          }
+        },
+        "step_2": {
+          "type": "step",
+          "settings": {
+            "title": "Use the USB cable",
+            "text": "A USB cable and a manual are in the packing list. No voltage, adapter, or battery size is given."
+          }
+        },
+        "step_3": {
+          "type": "step",
+          "settings": {
+            "title": "Keep it indoors",
+            "text": "Applicable scenario is indoor home use. The listing says it projects cat and mouse patterns."
+          }
+        },
+        "step_4": {
+          "type": "step",
+          "settings": {
+            "title": "Read the manual",
+            "text": "A user manual is included. The description does not list buttons, modes, or a run time."
+          }
+        }
+      },
+      "block_order": [
+        "step_1",
+        "step_2",
+        "step_3",
+        "step_4"
+      ]
+    },
+    "pl_04_specs": {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "inverse",
+        "specs_heading": "Specifications",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Good to know",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": {
+        "spec_1": {
+          "type": "spec",
+          "settings": {
+            "label": "Type",
+            "value": "Cat mouse projector light"
+          }
+        },
+        "spec_2": {
+          "type": "spec",
+          "settings": {
+            "label": "Material",
+            "value": "Plastic and electronic components"
+          }
+        },
+        "spec_3": {
+          "type": "spec",
+          "settings": {
+            "label": "Style",
+            "value": "Modern minimalist"
+          }
+        },
+        "spec_4": {
+          "type": "spec",
+          "settings": {
+            "label": "Use",
+            "value": "Indoor home"
+          }
+        },
+        "spec_5": {
+          "type": "spec",
+          "settings": {
+            "label": "Quantity",
+            "value": "1 piece"
+          }
+        },
+        "spec_6": {
+          "type": "spec",
+          "settings": {
+            "label": "In the box",
+            "value": "Projector light, USB cable, user manual"
+          }
+        },
+        "note_7": {
+          "type": "note",
+          "settings": {
+            "text": "The source text guesses at USB or adapter compatibility and then says voltage is not provided. The packing list does include a USB cable. No voltage is stated."
+          }
+        },
+        "note_8": {
+          "type": "note",
+          "settings": {
+            "text": "The listing describes the light as suitable for cats and for indoor play. It does not give lumens, a timer, or a recommended distance."
+          }
+        }
+      },
+      "block_order": [
+        "spec_1",
+        "spec_2",
+        "spec_3",
+        "spec_4",
+        "spec_5",
+        "spec_6",
+        "note_7",
+        "note_8"
+      ]
+    },
+    "pl_05_faq_cta": {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "background-1",
+        "faq_heading": "Lamp questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "One lamp, a USB cable, and a manual.",
+        "cta_text": "Indoor projector that throws mouse patterns. No voltage is listed.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Add the projector",
+        "padding_top": 64,
+        "padding_bottom": 68
+      },
+      "blocks": {
+        "faq_1": {
+          "type": "faq",
+          "settings": {
+            "question": "What does it project?",
+            "answer": "<p>The listing says cat and mouse patterns. Photos show yellow circles with mice, and a white dome with a glowing honeycomb top.</p>"
+          }
+        },
+        "faq_2": {
+          "type": "faq",
+          "settings": {
+            "question": "How is it powered?",
+            "answer": "<p>A USB cable is in the box. No voltage is listed. A sentence in the description about an adapter is written as a guess, so this page does not treat that as a specification.</p>"
+          }
+        },
+        "faq_3": {
+          "type": "faq",
+          "settings": {
+            "question": "What is in the box?",
+            "answer": "<p>One projector light, one USB cable, and one user manual.</p>"
+          }
+        },
+        "faq_4": {
+          "type": "faq",
+          "settings": {
+            "question": "Is it for outdoors?",
+            "answer": "<p>No. The applicable scenario is indoor home use.</p>"
+          }
+        },
+        "faq_5": {
+          "type": "faq",
+          "settings": {
+            "question": "Is it only for cats?",
+            "answer": "<p>The product type is a cat mouse projector light. The product is also tagged for dogs. The write-up talks about cats.</p>"
+          }
+        },
+        "policies_6": {
+          "type": "policies",
+          "settings": {
+            "question": "How do shipping and returns work?",
+            "answer": "For the full details, see our {shipping_policy} and {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      },
+      "block_order": [
+        "faq_1",
+        "faq_2",
+        "faq_3",
+        "faq_4",
+        "faq_5",
+        "policies_6"
+      ]
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "heading": "You may also like",
+        "heading_size": "h2",
+        "collection_text_alignment": "left",
+        "products_to_show": 8,
+        "columns_desktop": 4,
+        "color_scheme": "background-1",
+        "image_ratio": "adapt",
+        "image_no_crop": true,
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_quick_desc": false,
+        "quick_desc_legth": 90,
+        "quick_desc_size": 13,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    }
+  },
+  "order": [
+    "main",
+    "pl_01_hero",
+    "pl_02_image_text",
+    "pl_03_steps",
+    "pl_04_specs",
+    "pl_05_faq_cta",
+    "related-products"
+  ]
+}

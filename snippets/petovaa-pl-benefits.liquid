@@ -1,0 +1,22 @@
+{%- comment -%}
+  Petovaa landing kit: compact product-specific benefit list for the buy box (main-product "Custom Liquid" block).
+  Usage: {% render 'petovaa-pl-benefits', items: 'battery|90 min of play per charge;;remote|Remote or auto mode' %}
+  Each item = icon|text, separated by ;;  (icon names: see snippets/petovaa-pl-icon.liquid). Avoid double quotes in text.
+  Also loads the landing stylesheet early so the buy box is styled on first paint.
+{%- endcomment -%}
+{%- assign pl_items = items | split: ';;' -%}
+{%- if pl_items.size > 0 -%}
+  {{ 'petovaa-pl.css' | asset_url | stylesheet_tag }}
+  <ul class="pl-bb" role="list">
+    {%- for raw in pl_items -%}
+      {%- assign parts = raw | strip | split: '|' -%}
+      {%- if parts.size > 1 -%}
+        {%- assign icon_name = parts[0] | strip -%}
+        <li class="pl-bb__item">
+          <span class="pl-bb__icon">{% render 'petovaa-pl-icon', name: icon_name %}</span>
+          <span class="pl-bb__text">{{ parts[1] | strip | escape }}</span>
+        </li>
+      {%- endif -%}
+    {%- endfor -%}
+  </ul>
+{%- endif -%}

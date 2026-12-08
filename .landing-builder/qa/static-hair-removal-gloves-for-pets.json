@@ -1,0 +1,73 @@
+{
+  "handle": "static-hair-removal-gloves-for-pets",
+  "suffix": "lp-static-hair-removal-gloves-for-pets",
+  "url": "http://127.0.0.1:9292/products/static-hair-removal-gloves-for-pets?view=lp-static-hair-removal-gloves-for-pets",
+  "at": "2026-11-29T10:07:52.434Z",
+  "pass": false,
+  "issues": [
+    "note (pre-existing theme issue, not a landing error): related-products: Liquid error (snippets/card-image-swatches line 169): invalid url input)",
+    "desktop: JS errors: Failed to load resource: net::ERR_FAILED",
+    "mobile: JS errors: Failed to load resource: net::ERR_FAILED"
+  ],
+  "viewports": {
+    "desktop": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [
+        "related-products: Liquid error (snippets/card-image-swatches line 169): invalid url input)"
+      ],
+      "title": "Static Hair Removal Gloves for Pets",
+      "h1": 1,
+      "plSections": 5,
+      "benefits": 6,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 3,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": [
+        "Failed to load resource: net::ERR_FAILED"
+      ]
+    },
+    "mobile": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [
+        "related-products: Liquid error (snippets/card-image-swatches line 169): invalid url input)"
+      ],
+      "title": "Static Hair Removal Gloves for Pets",
+      "h1": 1,
+      "plSections": 5,
+      "benefits": 6,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 3,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": [
+        "Failed to load resource: net::ERR_FAILED"
+      ]
+    }
+  },
+  "ctaScroll": true,
+  "variantSwitch": {
+    "before": "57022685249908",
+    "after": "57022685315444",
+    "changed": true
+  },
+  "atc": "sold out - button disabled (expected for unavailable variant)"
+}

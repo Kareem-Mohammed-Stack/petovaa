@@ -1,0 +1,99 @@
+{
+  "handle": "plush-squeaky-pet-chew-toys",
+  "suffix": "lp-plush-squeaky-pet-chew-toys",
+  "badge": "52 named toys · One per order",
+  "benefits": [
+    ["volume", "Listing says a built-in squeaker"],
+    ["box", "Packing list is one plush toy"],
+    ["weight", "Listing: 80 g average"],
+    ["feather", "Ducks, a goose, and birds"],
+    ["paw", "Dogs, a donkey, a goat, an elephant"],
+    ["ball", "Rope balls and frisbee shapes"]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "background-1",
+        "eyebrow": "Plush squeaker",
+        "heading": "One plush toy. Fifty-two names to choose from.",
+        "text": "The option list is 52 separate toys, from ducks and mop dogs to fish, rope balls, frisbees, and a knot elephant. The packing list is one plush toy, not the whole set. The listing says the material is plush, there is a built-in squeaker, and the average weight is 80 g. A description image of the knot elephant prints 20 cm by 12 cm. Other shapes do not share that chart.",
+        "cta_label": "Browse the toy names",
+        "note": "Specifications are provided by the manufacturer. The 20 cm by 12 cm lines are on the knot-elephant image only.",
+        "product_image_index": 0,
+        "image_alt": "Corgi holding a teal corduroy elephant plush with large ears",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "stat", "settings": {"value": "52", "label": "named options"}},
+        {"type": "stat", "settings": {"value": "1 toy", "label": "in the packing list"}},
+        {"type": "stat", "settings": {"value": "80 g", "label": "listed average weight"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "accent-2",
+        "image_position": "right",
+        "eyebrow": "Shapes in the photos",
+        "heading": "Corduroy animals, mop dogs, and a knotted elephant.",
+        "text": "Photos show a teal corduroy elephant, a group of corduroy animals on a chair, and yellow and blue shaggy mop dogs. A diagram labels the knot elephant at 20 cm tall and 12 cm wide, with yellow rope arms. The option names also include ducks, a goose, fish, mice, frisbees, rope balls, beer-bottle toys, a slipper, an octopus, and a chicken leg. Each name is its own choice.",
+        "cta_label": "See the option list",
+        "product_image_index": 1,
+        "image_alt": "Four corduroy plush animals sitting on a white chair: a pink-eared figure, a yellow figure, a green figure, and a brown dog with white paws",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "bullet", "settings": {"text": "You select one name, not a bundle"}},
+        {"type": "bullet", "settings": {"text": "Knot elephant photo: 20 cm by 12 cm"}},
+        {"type": "bullet", "settings": {"text": "Mop dog photo mentions a sound"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "inverse",
+        "specs_heading": "Groups on the option list",
+        "footnote": "Names below are the variant titles. Photos do not measure every shape.",
+        "notes_heading": "Not a teeth claim",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "spec", "settings": {"label": "Material", "value": "Plush"}},
+        {"type": "spec", "settings": {"label": "Sound", "value": "Listing says a built-in squeaker"}},
+        {"type": "spec", "settings": {"label": "Weight", "value": "80 g average, per the listing"}},
+        {"type": "spec", "settings": {"label": "Pack", "value": "Plush toy × 1"}},
+        {"type": "spec", "settings": {"label": "Birds and ducks", "value": "Small, medium, and large duck; goose; red and blue bird; duck frisbee"}},
+        {"type": "spec", "settings": {"label": "Animals", "value": "Donkey, goat, brown dog, two mop dogs, elephants, frog, mice, octopus"}},
+        {"type": "spec", "settings": {"label": "Other names", "value": "Bighead and mint fish, rope balls, frisbees, peanut, corn, chicken leg, slipper, cat scratchers, beer-bottle toys, plain red green or gray plush"}},
+        {"type": "note", "settings": {"text": "The description calls the toy a teething aid, and a mop-dog photo mentions teeth cleaning. Those lines are not repeated as a health effect. The 80 g figure is labeled an average, not a weight for every shape."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "scheme-15ab6c1a-5144-4b7d-a402-482fa31b8c04",
+        "faq_heading": "Toy questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "Pick one of the 52 names.",
+        "cta_text": "The box list is a single plush toy. Sizes are not one shared chart.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Choose a toy",
+        "padding_top": 56,
+        "padding_bottom": 68
+      },
+      "blocks": [
+        {"type": "faq", "settings": {"question": "Do I get every shape?", "answer": "<p>No. There are 52 options, and the packing list is one plush toy.</p>"}},
+        {"type": "faq", "settings": {"question": "What size is it?", "answer": "<p>The listing says small, medium, and large are available, and that the average weight is 80 g. The only printed measurements found are on the knot elephant image: 20 cm by 12 cm. Other shapes are not given those numbers.</p>"}},
+        {"type": "faq", "settings": {"question": "Do they all squeak?", "answer": "<p>The listing calls them sound-making toys with a built-in squeaker. A mop-dog photo mentions a growl. The page does not claim every shape makes the same sound.</p>"}},
+        {"type": "faq", "settings": {"question": "Which animals are named?", "answer": "<p>Ducks, a goose, a donkey, a goat, dogs, elephants, a frog, mice, fish, birds, an octopus, plus balls, frisbees, a slipper, a chicken leg, peanut and corn shapes, and bottle toys. Read the option you select; the photos mix several of these.</p>"}},
+        {"type": "policies", "settings": {"question": "How do shipping and returns work?", "answer": "For the full details, see our {shipping_policy} and {refund_policy}.", "shipping_label": "shipping policy", "refund_label": "refund policy"}}
+      ]
+    },
+    {"from_default": "related-products"}
+  ]
+}

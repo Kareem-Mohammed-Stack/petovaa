@@ -1,0 +1,118 @@
+{
+  "handle": "inflatable-rubber-tennis-ball-for-pets-and-sports",
+  "suffix": "lp-inflatable-rubber-tennis-ball-for-pets-and-sports",
+  "badge": "Rubber · Ships deflated",
+  "benefits": [
+    ["ball", "Inflatable yellow rubber ball"],
+    ["ruler", "8.5 in or 9.5 in options"],
+    ["weight", "270 g or 290 g listed"],
+    ["wind", "Ships deflated, add air"],
+    ["pin", "Needle or pump on some kits"],
+    ["paw", "Listed for pets and outdoor play"]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "background-2",
+        "eyebrow": "Inflatable ball",
+        "heading": "A big yellow ball that ships flat.",
+        "text": "The listing is a rubber inflatable tennis ball. The options you can buy are 8.5 in (21.5 cm, 270 g) and 9.5 in (24 cm, 290 g). Kits are the deflated ball alone, the ball plus an air needle, or the ball plus a needle pump. A photo shows a golden retriever on grass next to the yellow ball. The write-up also names 7 in and 8 in sizes that are not options here.",
+        "cta_label": "Compare the kits",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 0,
+        "image_alt": "Golden retriever on grass beside a large yellow tennis ball with a white curved seam",
+        "padding_top": 64,
+        "padding_bottom": 56
+      },
+      "blocks": [
+        {"type": "stat", "settings": {"value": "8.5 / 9.5 in", "label": "options for sale"}},
+        {"type": "stat", "settings": {"value": "Rubber", "label": "listed material"}},
+        {"type": "stat", "settings": {"value": "Deflated", "label": "how it ships"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "accent-2",
+        "image_position": "left",
+        "eyebrow": "The valve",
+        "heading": "A photo labels a gas outlet.",
+        "text": "One close-up marks a small metal valve on the seam as a gas outlet, with a normal-size tennis ball beside the large one for scale. The listing says you inflate it with a pump. An air needle comes only if that kit is selected. A needle pump comes only if the pump kit is selected.",
+        "cta_label": "What is in each kit",
+        "product_image_index": 1,
+        "image_alt": "Large yellow tennis ball with a small valve marked gas outlet, next to a much smaller tennis ball",
+        "padding_top": 56,
+        "padding_bottom": 56
+      },
+      "blocks": [
+        {"type": "bullet", "settings": {"text": "Color listed as yellow"}},
+        {"type": "bullet", "settings": {"text": "Needle kit adds about 8 g"}},
+        {"type": "bullet", "settings": {"text": "Pump kit is listed as about 110 g extra"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-steps",
+      "settings": {
+        "color_scheme": "inverse",
+        "eyebrow": "Setting it up",
+        "heading": "Pick a size and a kit, then add air.",
+        "padding_top": 56,
+        "padding_bottom": 56
+      },
+      "blocks": [
+        {"type": "step", "settings": {"title": "Choose 8.5 or 9.5 inches", "text": "8.5 in is listed at 21.5 cm and 270 g. 9.5 in is listed at 24 cm and 290 g."}},
+        {"type": "step", "settings": {"title": "Choose what is in the box", "text": "Deflated ball only, ball plus air needle, or ball plus needle pump."}},
+        {"type": "step", "settings": {"title": "Inflate it", "text": "The listing says it stores flat and is set up with air. The ball-only kit does not include a needle or a pump."}},
+        {"type": "step", "settings": {"title": "Use it as listed", "text": "Described for pet play and for tennis, badminton, and outdoor recreation. The rubber is called suitable for chewing. Supervise, especially with a valve."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "scheme-c8c05c75-1914-4148-9446-95aa92ade006",
+        "specs_heading": "Specifications",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Good to know",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "spec", "settings": {"label": "Material", "value": "Rubber"}},
+        {"type": "spec", "settings": {"label": "Color", "value": "Yellow"}},
+        {"type": "spec", "settings": {"label": "8.5 in option", "value": "21.5 cm, 270 g"}},
+        {"type": "spec", "settings": {"label": "9.5 in option", "value": "24 cm, 290 g"}},
+        {"type": "spec", "settings": {"label": "Ball only", "value": "Inflatable tennis ball, deflated"}},
+        {"type": "spec", "settings": {"label": "Needle kit", "value": "Ball plus air needle, listed +8 g"}},
+        {"type": "spec", "settings": {"label": "Pump kit", "value": "Ball plus needle pump, listed +110 g"}},
+        {"type": "spec", "settings": {"label": "In the box", "value": "Ball × 1; needle or pump only if that kit is selected"}},
+        {"type": "note", "settings": {"text": "The written sizes also include 7 inch and 8 inch. Those are not options on this product. Only 8.5 in and 9.5 in can be selected."}},
+        {"type": "note", "settings": {"text": "A product photo labels a valve on the seam as a gas outlet. The ball-only kit does not include a way to inflate it."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "background-1",
+        "faq_heading": "Ball questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "8.5 or 9.5 inches. Ball, needle, or pump.",
+        "cta_text": "Yellow rubber ball. It ships deflated.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Choose size and kit",
+        "padding_top": 64,
+        "padding_bottom": 68
+      },
+      "blocks": [
+        {"type": "faq", "settings": {"question": "Which sizes can I buy?", "answer": "<p>8.5 in (21.5 cm, 270 g) and 9.5 in (24 cm, 290 g). The description also names 7 in and 8 in, but those are not variants here.</p>"}},
+        {"type": "faq", "settings": {"question": "Does it come inflated?", "answer": "<p>No. Every kit is described as deflated. You add the air.</p>"}},
+        {"type": "faq", "settings": {"question": "Is a pump included?", "answer": "<p>Only on the needle-pump kit. The needle kit includes an air needle, listed as about 8 g. The ball-only kit is the ball.</p>"}},
+        {"type": "faq", "settings": {"question": "What is it made of?", "answer": "<p>Rubber, color yellow. The listing says it is for pet interaction and chewing, and also for tennis, badminton, and outdoor play.</p>"}},
+        {"type": "faq", "settings": {"question": "Where does the air go in?", "answer": "<p>A photo labels a small valve on the seam as a gas outlet. The written specs do not describe the valve further.</p>"}},
+        {"type": "policies", "settings": {"question": "How do shipping and returns work?", "answer": "For the full details, see our {shipping_policy} and {refund_policy}.", "shipping_label": "shipping policy", "refund_label": "refund policy"}}
+      ]
+    },
+    {"from_default": "related-products"}
+  ]
+}

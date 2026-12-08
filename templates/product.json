@@ -1,0 +1,527 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "title_JizAxD": {
+          "type": "title",
+          "settings": {
+            "title_size": 28,
+            "title_height": 120,
+            "text_transform": "none"
+          }
+        },
+        "feat_guarantee": {
+          "type": "feature",
+          "settings": {
+            "icon_size": 22,
+            "heading": "14-Day Money Back Guarantee",
+            "heading_size": 14,
+            "text": "<p></p>",
+            "text_size": 14,
+            "padding_top": 2,
+            "padding_bottom": 2
+          }
+        },
+        "feat_shipping": {
+          "type": "feature",
+          "settings": {
+            "icon_size": 22,
+            "heading": "Free Tracked Shipping",
+            "heading_size": 14,
+            "text": "<p></p>",
+            "text_size": 14,
+            "padding_top": 2,
+            "padding_bottom": 2
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "price_style": "price",
+            "price_size": 23,
+            "badge_text_1": 13,
+            "price_first": false,
+            "badge_bg_1": "#fb7f20",
+            "badge_price_1": "#ffffff",
+            "price_size_2": 1,
+            "badge_price": "#8b8d8f",
+            "price_bold_2": false,
+            "sale_price_color": "#fb7f20",
+            "regular_price_color": "#212121",
+            "price_bold": true,
+            "badge_hide": false,
+            "taxes_hide": true,
+            "shipping_hide": true,
+            "padding_top": 4,
+            "padding_bottom": 4
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "label_style": "body",
+            "font_size": 14,
+            "font_style": "normal",
+            "swatchType": "variantImage",
+            "optionName": "Color",
+            "swatchStyle": "square-round-corners",
+            "swatchSize": 48,
+            "swatchHeight": 48,
+            "size_trigger": "Size",
+            "chart_id": "Size Chart",
+            "size_page": ""
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_full_button": true,
+            "lm_main_button": "#fb7f20",
+            "lm_main_button_gr": "linear-gradient(108deg, #fb7f20, #e06810 68%)",
+            "lm_main_text": "#ffffff",
+            "lm_button_animation": "glowing",
+            "show_gift_card_recipient": true,
+            "skip_cart": false,
+            "cart_text": ""
+          }
+        },
+        "payment_WzytkV": {
+          "type": "payment",
+          "settings": {
+            "original": "custom",
+            "payment_icon": "visa,master,paypal,apple_pay,shopify-pay,google-pay",
+            "payment_content_alignment": "center"
+          }
+        },
+        "icon_with_text": {
+          "type": "icon-with-text",
+          "settings": {
+            "layout": "horizontal",
+            "color_scheme": "accent-2",
+            "icon_font_size": 11,
+            "icon_1": "box",
+            "heading_1": "<strong>FREE SHIPPING WORLDWIDE</strong>",
+            "icon_2": "return",
+            "heading_2": "<strong>14 DAY RETURNS</strong>",
+            "icon_3": "chat_bubble",
+            "heading_3": "<strong>24/7 SUPPORT</strong>"
+          }
+        },
+        "collapsible_description_J7mCJj": {
+          "type": "collapsible_description",
+          "settings": {
+            "heading": "Description",
+            "icon": "none",
+            "content": "",
+            "page": ""
+          }
+        },
+        "tab_shipping": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Shipping Policy",
+            "icon": "none",
+            "content": "<p>Shipping takes around 14 business days. All orders include tracked shipping.</p>",
+            "page": ""
+          }
+        },
+        "tab_returns": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Return Policy",
+            "icon": "none",
+            "content": "<p>Your satisfaction is our priority. You may return eligible items within 14 days of delivery. Refunds are issued within 14 days after we receive and approve your return.</p>",
+            "page": ""
+          }
+        },
+        "tab_service": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Customer Service",
+            "icon": "none",
+            "content": "<p>Need help? Our friendly team is just an email away.</p><p><a href=\"mailto:petova.global@gmail.com\">petova.global@gmail.com</a></p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "title_JizAxD",
+        "feat_guarantee",
+        "feat_shipping",
+        "price",
+        "variant_picker",
+        "buy_buttons",
+        "payment_WzytkV",
+        "icon_with_text",
+        "collapsible_description_J7mCJj",
+        "tab_shipping",
+        "tab_returns",
+        "tab_service"
+      ],
+      "custom_css": [],
+      "settings": {
+        "enable_sticky_info": true,
+        "show_feature_media": true,
+        "color_scheme": "",
+        "show_container": false,
+        "container_radius": 10,
+        "container_padding": 30,
+        "container_color": "#ffffff",
+        "container_border_color": "#87725d",
+        "container_text": "",
+        "container_text_bg": "#212121",
+        "container_text_txt": "#ffffff",
+        "show_container_mb": false,
+        "container_padding_mb": 20,
+        "container_radius_mb": 8,
+        "container_color_mb": "#ffffff",
+        "container_border_color_mb": "#87725d",
+        "media_size": "medium",
+        "constrain_to_viewport": false,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail",
+        "thumbnail_size": 70,
+        "thumbnail_radius": 4,
+        "media_position": "left",
+        "image_zoom": "none",
+        "mobile_thumbnails": "show",
+        "show_full_image": true,
+        "first_image_size": 100,
+        "second_image_size": 0,
+        "hide_variants": true,
+        "enable_video_looping": true,
+        "padding_top": 8,
+        "padding_bottom": 76,
+        "padding_top_mb": 0,
+        "padding_bottom_mb": 36
+      }
+    },
+    "ss_guarantees_DpiL4h": {
+      "type": "ss-guarantees",
+      "blocks": {
+        "rating_6hMtEk": {
+          "type": "rating",
+          "settings": {
+            "big_rating_text": "<p><strong>Excellent</strong></p>",
+            "rating_custom": false,
+            "rating_font": "josefin_sans_n4",
+            "rating_size": 14,
+            "rating_size_mobile": 12,
+            "rating_height": 150,
+            "stars_count": 5,
+            "stars_size": 24,
+            "stars_size_mobile": 18,
+            "big_rating_color": "#121212",
+            "stars_color": "#ffffff",
+            "stars_bg_color": "#00b67a",
+            "stars_bg_half_color": "#dddddd"
+          }
+        },
+        "verified_jfQh64": {
+          "type": "verified",
+          "settings": {
+            "icon_size": 20,
+            "icon_size_mobile": 20,
+            "icon": "none",
+            "text": "<p><strong>RATED \"EXCELLENT\" 14,000+ 5-STAR REVIEWS</strong></p>",
+            "text_custom": false,
+            "text_font": "josefin_sans_n4",
+            "text_size": 14,
+            "text_size_mobile": 12,
+            "text_height": 150,
+            "icon_color": "#121212",
+            "text_color": "#121212"
+          }
+        },
+        "verified_87igqQ": {
+          "type": "verified",
+          "settings": {
+            "icon_size": 20,
+            "icon_size_mobile": 20,
+            "icon": "none",
+            "text": "<p><strong>200K+ HAPPY CUSTOMERS</strong></p>",
+            "text_custom": false,
+            "text_font": "josefin_sans_n4",
+            "text_size": 14,
+            "text_size_mobile": 12,
+            "text_height": 150,
+            "icon_color": "#121212",
+            "text_color": "#121212"
+          }
+        }
+      },
+      "block_order": [
+        "rating_6hMtEk",
+        "verified_jfQh64",
+        "verified_87igqQ"
+      ],
+      "name": "SS - Guarantees",
+      "settings": {
+        "layout_radius": 100,
+        "layout_radius_mobile": 0,
+        "layout_border_thickness": 1,
+        "layout_bg_color": "#ffffff",
+        "layout_border_color": "#dddddd",
+        "background_style": "solid",
+        "background_color": "#ffffff",
+        "background_gradient": "linear-gradient(180deg, #FFFFFF 0%, #F2F2F2 100%)",
+        "border_color": "#121212",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "margin_horizontal": 0,
+        "margin_horizontal_mobile": 0,
+        "padding_top": 20,
+        "padding_bottom": 16,
+        "padding_horizontal": 5,
+        "padding_horizontal_mobile": 1.5,
+        "width": "page",
+        "content_width": 1200,
+        "border_thickness": 0,
+        "section_radius": 0
+      }
+    },
+    "random_number_yJnLxn": {
+      "type": "random-number",
+      "name": "Fomo Numbers",
+      "settings": {
+        "layout": "full_bleed",
+        "color_scheme": "",
+        "pill_color": "#fb7f20",
+        "fomo_border": 0,
+        "fomo_border_color": "#efefef",
+        "fomo_min": 4,
+        "fomo_max": 8,
+        "fomo_speed": 3,
+        "fomo_text_before": "Hurry Up!",
+        "number_bold": true,
+        "fomo_text_after": "People viewing this product",
+        "text_alignment": "center",
+        "padding_top": 12,
+        "padding_bottom": 12,
+        "margin_top": 36,
+        "margin_bottom": 36
+      }
+    },
+    "pdp_landing_images": {
+      "type": "product-landing-images",
+      "settings": {
+        "full_width": true,
+        "color_scheme": "background-1",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "pdp_testimonials": {
+      "type": "customer-reviews",
+      "blocks": {
+        "rev_1": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "title": "Clean all-in-one charging station",
+            "body": "Charged phone, watch, earbuds on one stand. Clean design and keeps my nightstand clutter-free.",
+            "author": "James L.",
+            "date": "2026-10-14",
+            "verified": true,
+            "verified_label": "Verified Buyer",
+            "helpful_count": 24
+          }
+        },
+        "rev_2": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "title": "Lightweight and supportive for everyday use",
+            "body": "Used it all weekend. Light, breathable, and didn’t hurt my back. Great quality materials.",
+            "author": "Sofia R.",
+            "date": "2026-10-10",
+            "verified": true,
+            "verified_label": "Verified Buyer",
+            "helpful_count": 19
+          }
+        },
+        "rev_3": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "title": "My flight and travel essential",
+            "body": "Heat plus memory foam — slept through an entire red-eye flight. Truly comfortable neck support.",
+            "author": "Maya T.",
+            "date": "2026-10-04",
+            "verified": true,
+            "verified_label": "Verified Buyer",
+            "helpful_count": 31
+          }
+        },
+        "rev_4": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "title": "Even prettier in person",
+            "body": "Even prettier in person. Beautifully packed — felt like a premium gift right out of the box.",
+            "author": "Hana S.",
+            "date": "2026-09-28",
+            "verified": true,
+            "verified_label": "Verified Buyer",
+            "helpful_count": 16
+          }
+        },
+        "rev_5": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "title": "Super soft and durable",
+            "body": "Cat loves the plush bed. Looks great in the living room and holds up well after repeated washing.",
+            "author": "Daniel M.",
+            "date": "2026-09-22",
+            "verified": true,
+            "verified_label": "Verified Buyer",
+            "helpful_count": 12
+          }
+        },
+        "rev_6": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "title": "Hypnotic design piece",
+            "body": "Hypnotic jellyfish lamp. Guests always ask where it’s from. Gorgeous lighting in the evening.",
+            "author": "Noah B.",
+            "date": "2026-09-15",
+            "verified": true,
+            "verified_label": "Verified Buyer",
+            "helpful_count": 27
+          }
+        }
+      },
+      "block_order": [
+        "rev_1",
+        "rev_2",
+        "rev_3",
+        "rev_4",
+        "rev_5",
+        "rev_6"
+      ],
+      "settings": {
+        "badge_text": "Verified Customer Reviews",
+        "heading": "Customer Reviews",
+        "heading_size": "h1",
+        "score_number": "4.9",
+        "write_btn_text": "Write a review",
+        "pct_5": 85,
+        "pct_4": 15,
+        "color_scheme": "background-1",
+        "accent_color": "#fb7f20",
+        "star_color": "#E6A23C",
+        "padding_top": 36,
+        "padding_bottom": 48
+      }
+    },
+    "pdp_faq": {
+      "type": "collapsible-content",
+      "blocks": {
+        "faq1": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How long does shipping take?",
+            "icon": "none",
+            "row_content": "<p>Shipping takes around 14 business days. All orders include tracked shipping.</p>",
+            "page": ""
+          }
+        },
+        "faq2": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What is your return policy?",
+            "icon": "none",
+            "row_content": "<p>If an item isn’t right, you can request a return within 14 days of delivery for unused products in original packaging. Refunds are issued within 14 days after we receive and approve your return. Start a return from your order confirmation email or our <a href=\"/pages/contact\" title=\"Contact\">Contact Page</a>, and we’ll walk you through the next steps.</p>",
+            "page": ""
+          }
+        },
+        "faq4": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Are Petova products authentic?",
+            "icon": "none",
+            "row_content": "<p>Yes. Every item in the Petova shop is sourced and listed by us. We inspect listings for quality, accurate descriptions, and reliable fulfillment so you can shop a general store without guessing.</p>",
+            "page": ""
+          }
+        },
+        "faq5": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How do I get in touch?",
+            "icon": "none",
+            "row_content": "<p>Our support team is here for order questions, product advice, and returns. Email us anytime at <a href=\"mailto:petova.global@gmail.com\">petova.global@gmail.com</a> or reach us through the <a href=\"/pages/contact\" title=\"Contact\">Contact</a> page and we’ll reply as quickly as we can.</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "faq1",
+        "faq2",
+        "faq4",
+        "faq5"
+      ],
+      "settings": {
+        "caption": "Got questions?",
+        "heading": "Frequently asked questions",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "background-1",
+        "container_color_scheme": "accent-2",
+        "open_first_collapsible_row": true,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 56,
+        "padding_bottom": 56
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "heading": "You may also like",
+        "heading_size": "h2",
+        "collection_text_alignment": "left",
+        "products_to_show": 8,
+        "columns_desktop": 4,
+        "color_scheme": "background-1",
+        "image_ratio": "adapt",
+        "image_no_crop": true,
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_quick_desc": false,
+        "quick_desc_legth": 90,
+        "quick_desc_size": 13,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    }
+  },
+  "order": [
+    "main",
+    "ss_guarantees_DpiL4h",
+    "random_number_yJnLxn",
+    "pdp_landing_images",
+    "pdp_testimonials",
+    "pdp_faq",
+    "related-products"
+  ]
+}

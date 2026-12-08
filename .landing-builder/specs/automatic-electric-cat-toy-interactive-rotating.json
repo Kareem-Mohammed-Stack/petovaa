@@ -1,0 +1,372 @@
+{
+  "handle": "automatic-electric-cat-toy-interactive-rotating",
+  "suffix": "lp-automatic-electric-cat-toy-interactive-rotating",
+  "badge": "Pop-up teaser toy · Battery powered · Orange or green",
+  "benefits": [
+    [
+      "target",
+      "6 holes, teasers pop up at random"
+    ],
+    [
+      "paw",
+      "Triggers natural hunting instincts"
+    ],
+    [
+      "home",
+      "Solo play while you are busy or away"
+    ],
+    [
+      "battery",
+      "AA or rechargeable battery set"
+    ],
+    [
+      "shield",
+      "Wide plate that does not tip over"
+    ],
+    [
+      "move",
+      "Light 300 g body, easy to move"
+    ]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "inverse",
+        "eyebrow": "Interactive cat toy",
+        "heading": "Whack-a-mole, for cats.",
+        "text": "Six holes, one hidden teaser at a time. Teasers pop up and retract at random, so your indoor cat gets something to watch, stalk and swat while you are busy.",
+        "cta_label": "Choose your style",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 4,
+        "image_alt": "Orange round cat toy with a white top and colorful teasers sticking out of its holes, on a white background",
+        "padding_top": 72,
+        "padding_bottom": 72
+      },
+      "blocks": [
+        {
+          "type": "stat",
+          "settings": {
+            "value": "6 holes",
+            "label": "random pop-up teasers"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": "300 g",
+            "label": "lightweight body"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": "2 colors",
+            "label": "orange or green"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "scheme-c8c05c75-1914-4148-9446-95aa92ade006",
+        "image_position": "left",
+        "eyebrow": "Made for indoor hunters",
+        "heading": "Never the same move twice",
+        "text": "Cats love prey that is hard to predict. Here the teasers appear and disappear from different holes at random, which keeps your cat guessing and gives them a reason to pounce.",
+        "cta_label": "",
+        "product_image_index": 1,
+        "image_alt": "Orange kitten leaping toward the orange pop-up teaser toy on a beige rug",
+        "padding_top": 72,
+        "padding_bottom": 72
+      },
+      "blocks": [
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Random expansion and contraction from 6 holes"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Colorful teasers to catch your cat’s eye"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Designed for indoor play"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "color_scheme": "accent-2",
+        "heading": "Easy for you, fun for them",
+        "columns": "3",
+        "padding_top": 72,
+        "padding_bottom": 72
+      },
+      "blocks": [
+        {
+          "type": "feature",
+          "settings": {
+            "title": "Plays on its own",
+            "text": "Built for self-entertainment, so your cat has something to do when you are busy or out of the house."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "title": "Switch on and go",
+            "text": "No assembly. Put in the batteries, flip the switch and the teasers start popping up."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "title": "Choose your power",
+            "text": "Pick standard AA batteries or a rechargeable battery set, depending on the option you select."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "title": "Tough plastic",
+            "text": "Made from pet-safe plastic that resists biting and scratching during active play."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "title": "Light and portable",
+            "text": "At about 300 g it is easy to carry from room to room."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "title": "Wide, steady base",
+            "text": "The wider plate is designed to stay put while your cat plays around it."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "background-1",
+        "image_position": "right",
+        "eyebrow": "Room to play",
+        "heading": "A wide plate with 360° of playing space",
+        "text": "Your cat can come at it from any side. The wide, stable plate is built to stay in place while they paw, pounce and circle the teasers.",
+        "cta_label": "",
+        "product_image_index": 2,
+        "image_alt": "Ginger and white cat resting a paw on the wide orange plate of the toy while reaching for the colorful teasers",
+        "padding_top": 72,
+        "padding_bottom": 72
+      },
+      "blocks": [
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Open 360° play area"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Wider plate that is stable and does not tip over"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Compact enough for any living space"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-steps",
+      "settings": {
+        "color_scheme": "inverse",
+        "heading": "Ready in three steps",
+        "padding_top": 72,
+        "padding_bottom": 72
+      },
+      "blocks": [
+        {
+          "type": "step",
+          "settings": {
+            "title": "Add batteries",
+            "text": "Insert the batteries for your option, standard or rechargeable set."
+          }
+        },
+        {
+          "type": "step",
+          "settings": {
+            "title": "Switch it on",
+            "text": "Turn the switch on and the teasers start to pop up from the holes at random."
+          }
+        },
+        {
+          "type": "step",
+          "settings": {
+            "title": "Let your cat play",
+            "text": "Place it on the floor and watch. Put it away when playtime is over."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "background-1",
+        "specs_heading": "Specifications",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Good to know",
+        "padding_top": 72,
+        "padding_bottom": 72
+      },
+      "blocks": [
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Material",
+            "value": "Plastic"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Weight",
+            "value": "300 g (single item) / 270 g net product weight"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Power supply",
+            "value": "Battery-powered: standard AA batteries or rechargeable battery set"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Colors",
+            "value": "Orange, Green"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Options",
+            "value": "6-hole retractable tray in orange or green; also offered with standard or rechargeable battery set"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Use",
+            "value": "Indoor"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "In the box",
+            "value": "Electric cat toy x 1, battery set x 1 (depending on the option selected)"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "This is a play toy, not a chew toy. Supervise play and put it away afterwards."
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Every cat reacts differently. Some pounce right away, others watch for a few sessions first."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "background-1",
+        "faq_heading": "Frequently asked questions",
+        "cta_scheme": "accent-2",
+        "cta_heading": "Give your cat something to hunt.",
+        "cta_text": "Pick orange or green, choose your battery option and bring the pop-up game home.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Choose your style",
+        "padding_top": 72,
+        "padding_bottom": 72
+      },
+      "blocks": [
+        {
+          "type": "faq",
+          "settings": {
+            "question": "How does it work?",
+            "answer": "<p>Six holes in the top have retractable teasers that pop up and pull back at random, which encourages your cat to stalk and swat.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What power does it use?",
+            "answer": "<p>Batteries. You can choose standard AA batteries or a rechargeable battery set, depending on the option you select.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Are batteries included?",
+            "answer": "<p>The packing list includes a battery set depending on the option you choose. Check the option name, which states standard battery or rechargeable battery set.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Is it safe for my cat?",
+            "answer": "<p>It is made from pet-safe plastic that resists biting and scratching. It is a play toy rather than a chew toy, so supervise play.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Can I use it outside?",
+            "answer": "<p>It is designed for indoor use.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Which colors are available?",
+            "answer": "<p>Orange and green.</p>"
+          }
+        },
+        {
+          "type": "policies",
+          "settings": {
+            "question": "How do shipping and returns work?",
+            "answer": "For the full details, see our {shipping_policy} and {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      ]
+    },
+    {
+      "from_default": "related-products"
+    }
+  ]
+}

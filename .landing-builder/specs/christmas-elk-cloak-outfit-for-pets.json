@@ -1,0 +1,117 @@
+{
+  "handle": "christmas-elk-cloak-outfit-for-pets",
+  "suffix": "lp-christmas-elk-cloak-outfit-for-pets",
+  "badge": "Wool · Brown with white dots · Sizes S, M, L",
+  "benefits": [
+    ["gift", "Hooded elk cloak with antlers"],
+    ["layers", "Wool, white dots, white lining"],
+    ["ruler", "Sizes S, M, L by pet weight"],
+    ["paw", "Listed for dogs and cats"],
+    ["heart", "Brown ribbon at the neck"],
+    ["box", "Cloak and hat in the box"]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "inverse",
+        "eyebrow": "Holiday pet outfit",
+        "heading": "A dotted elk cloak with antlers.",
+        "text": "A brown wool cloak with white dots, a hood shaped with antlers and ears, and a brown ribbon at the neck. Sizes S, M, and L are listed by your pet’s weight, for dogs and cats.",
+        "cta_label": "Choose a size",
+        "note": "Specifications are provided by the manufacturer. Size is by weight, not by a chest measurement.",
+        "product_image_index": 0,
+        "image_alt": "Two small fluffy dogs sitting on a tile floor, each wearing a beige spotted hooded cloak with brown antlers and a brown ribbon",
+        "padding_top": 64,
+        "padding_bottom": 64
+      },
+      "blocks": [
+        {"type": "stat", "settings": {"value": "S–L", "label": "three weight-based sizes"}},
+        {"type": "stat", "settings": {"value": "Wool", "label": "listed material"}},
+        {"type": "stat", "settings": {"value": "1.5–7.5 kg", "label": "combined size range"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "background-1",
+        "image_position": "left",
+        "eyebrow": "What you see",
+        "heading": "White lining, antlers, and a ribbon.",
+        "text": "Laid flat, the cloak shows a pale lining, brown antlers on the hood, rounded ears, white dots on the brown pile, and a brown ribbon tied at the front. The packing list also includes a hat.",
+        "cta_label": "Check the weight chart",
+        "product_image_index": 2,
+        "image_alt": "Beige spotted pet cloak laid open, showing a white lining, brown antlers, rounded ears, and a brown satin ribbon",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "bullet", "settings": {"text": "Listed material is wool"}},
+        {"type": "bullet", "settings": {"text": "Color name: Brown Dot Elk Cloak"}},
+        {"type": "bullet", "settings": {"text": "One color, three sizes"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "scheme-15ab6c1a-5144-4b7d-a402-482fa31b8c04",
+        "specs_heading": "Size by weight",
+        "footnote": "Weight ranges are from the manufacturer. They meet at 2.5 kg and 5 kg, so check the nearest size.",
+        "notes_heading": "Good to know",
+        "padding_top": 64,
+        "padding_bottom": 64
+      },
+      "blocks": [
+        {"type": "spec", "settings": {"label": "Color", "value": "Brown dot elk cloak"}},
+        {"type": "spec", "settings": {"label": "Material", "value": "Wool"}},
+        {"type": "spec", "settings": {"label": "Size S", "value": "Pets weighing 1.5–2.5 kg"}},
+        {"type": "spec", "settings": {"label": "Size M", "value": "Pets weighing 2.5–5 kg"}},
+        {"type": "spec", "settings": {"label": "Size L", "value": "Pets weighing 5–7.5 kg"}},
+        {"type": "spec", "settings": {"label": "For", "value": "Dogs and cats (listed as universal)"}},
+        {"type": "spec", "settings": {"label": "In the box", "value": "Pet cloak x 1, hat x 1"}},
+        {"type": "note", "settings": {"text": "Photos show a hooded cloak. The packing list names a cloak and a hat separately. No chest, neck, or back measurements are given."}},
+        {"type": "note", "settings": {"text": "The description says it can be worn year-round, especially during the holidays. It is a costume layer, not a winter coat with a stated temperature rating."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-steps",
+      "settings": {
+        "color_scheme": "accent-2",
+        "eyebrow": "Picking a size",
+        "heading": "Weigh first, then choose S, M, or L.",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "step", "settings": {"title": "Weigh your pet", "text": "The only size guide is body weight. There is no length or chest chart."}},
+        {"type": "step", "settings": {"title": "Match the range", "text": "S is 1.5–2.5 kg, M is 2.5–5 kg, and L is 5–7.5 kg."}},
+        {"type": "step", "settings": {"title": "If you are on a boundary", "text": "2.5 kg is listed in both S and M, and 5 kg is listed in both M and L. Use the size that matches how your pet is built."}},
+        {"type": "step", "settings": {"title": "Hood and ribbon", "text": "Photos show the antler hood over the head and a brown ribbon at the chest."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "background-1",
+        "faq_heading": "Outfit questions",
+        "cta_scheme": "background-2",
+        "cta_heading": "One cloak, three weights.",
+        "cta_text": "Brown dotted wool, sizes S, M, and L. Pick the range that matches your pet.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Choose a size",
+        "padding_top": 64,
+        "padding_bottom": 72
+      },
+      "blocks": [
+        {"type": "faq", "settings": {"question": "What sizes are there?", "answer": "<p>S for 1.5–2.5 kg, M for 2.5–5 kg, and L for 5–7.5 kg. Only weight is listed.</p>"}},
+        {"type": "faq", "settings": {"question": "What is it made of?", "answer": "<p>Wool. Photos show a brown pile with white dots, a white lining, antlers on the hood, and a brown ribbon.</p>"}},
+        {"type": "faq", "settings": {"question": "Is it for cats and dogs?", "answer": "<p>The listing says universal, for dogs and cats, within those weights.</p>"}},
+        {"type": "faq", "settings": {"question": "What is in the box?", "answer": "<p>One pet cloak and one hat.</p>"}},
+        {"type": "faq", "settings": {"question": "Are there other colors?", "answer": "<p>No. The only color option is Brown Dot Elk Cloak.</p>"}},
+        {"type": "policies", "settings": {"question": "How do shipping and returns work?", "answer": "For the full details, see our {shipping_policy} and {refund_policy}.", "shipping_label": "shipping policy", "refund_label": "refund policy"}}
+      ]
+    },
+    {"from_default": "related-products"}
+  ]
+}

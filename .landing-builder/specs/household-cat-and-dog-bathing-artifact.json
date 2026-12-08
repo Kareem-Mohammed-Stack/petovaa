@@ -1,0 +1,118 @@
+{
+  "handle": "household-cat-and-dog-bathing-artifact",
+  "suffix": "lp-household-cat-and-dog-bathing-artifact",
+  "badge": "Folding stand · Two straps",
+  "benefits": [
+    ["wash", "Mesh top with oval openings"],
+    ["layers", "Frame listed as stainless steel"],
+    ["grip", "Two adjustable black straps"],
+    ["move", "Folding stand, fixed height"],
+    ["paw", "Listed for small and medium pets"],
+    ["droplet", "Described as a bathing stand"]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "scheme-15ab6c1a-5144-4b7d-a402-482fa31b8c04",
+        "eyebrow": "Grooming stand",
+        "heading": "A folding stand with a mesh top.",
+        "text": "The listing is a portable pet bathing stand. The written material is stainless steel. Photos show a folding metal frame with white joints and a mesh surface full of oval holes, plus two black straps. Colors are sky blue, deep space gray, and cherry blossom pink. Height is fixed. It is listed for small and medium cats and dogs. The box is one stand and two straps.",
+        "cta_label": "See the colors",
+        "note": "Specifications are provided by the manufacturer. No width, length, or height number is listed.",
+        "product_image_index": 3,
+        "image_alt": "Blue mesh pet stand with oval holes, a folding metal X-frame, white joints, and two black straps",
+        "padding_top": 64,
+        "padding_bottom": 56
+      },
+      "blocks": [
+        {"type": "stat", "settings": {"value": "3", "label": "colors"}},
+        {"type": "stat", "settings": {"value": "2", "label": "black straps"}},
+        {"type": "stat", "settings": {"value": "Fixed", "label": "height"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "inverse",
+        "image_position": "right",
+        "eyebrow": "In a photo",
+        "heading": "A cat on the blue mesh.",
+        "text": "One photo shows a gray tabby sitting on the blue stand while a person works on its back. The top is mesh with oval openings. The legs cross in an X and end in white feet. The description says the surface is textured so pets are less likely to slip, and that the stand folds for storage.",
+        "cta_label": "How it is meant to be used",
+        "product_image_index": 2,
+        "image_alt": "Gray tabby cat sitting on a blue mesh folding stand while a person grooms its back near a window",
+        "padding_top": 56,
+        "padding_bottom": 56
+      },
+      "blocks": [
+        {"type": "bullet", "settings": {"text": "Listed for bathing, drying, nail clipping, and grooming"}},
+        {"type": "bullet", "settings": {"text": "Two adjustable black straps are included"}},
+        {"type": "bullet", "settings": {"text": "Retractable: listed as no"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-steps",
+      "settings": {
+        "color_scheme": "accent-2",
+        "eyebrow": "Using it",
+        "heading": "Open the frame, then use the straps.",
+        "padding_top": 56,
+        "padding_bottom": 56
+      },
+      "blocks": [
+        {"type": "step", "settings": {"title": "Pick a color", "text": "Sky blue, deep space gray, or cherry blossom pink. Each one is the portable pet bathing stand."}},
+        {"type": "step", "settings": {"title": "Unfold the stand", "text": "The structure is a folding stand. Height adjustment is listed as no, and retractability is listed as no."}},
+        {"type": "step", "settings": {"title": "Use the two straps", "text": "Two adjustable black straps are included to hold a cat or small dog during washing or nail trimming."}},
+        {"type": "step", "settings": {"title": "Stay with them", "text": "It is listed for small and medium cats and dogs. No weight limit or platform size is given."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "background-1",
+        "specs_heading": "Specifications",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Good to know",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "spec", "settings": {"label": "Material", "value": "Stainless steel"}},
+        {"type": "spec", "settings": {"label": "Structure", "value": "Foldable stand, fixed height"}},
+        {"type": "spec", "settings": {"label": "Retractable", "value": "No"}},
+        {"type": "spec", "settings": {"label": "Colors", "value": "Sky blue, deep space gray, cherry blossom pink"}},
+        {"type": "spec", "settings": {"label": "Straps", "value": "2 adjustable black straps"}},
+        {"type": "spec", "settings": {"label": "Listed for", "value": "Small and medium cats and dogs"}},
+        {"type": "spec", "settings": {"label": "Listed uses", "value": "Bathing, drying, nail clipping, grooming"}},
+        {"type": "spec", "settings": {"label": "In the box", "value": "Pet grooming stand × 1, adjustable strap × 2"}},
+        {"type": "note", "settings": {"text": "Photos show a mesh top with oval holes on a metal X-frame. The written material line only says stainless steel."}},
+        {"type": "note", "settings": {"text": "It folds, and the spec also says height is fixed and it is not retractable. No dimensions are listed."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "background-1",
+        "faq_heading": "Stand questions",
+        "cta_scheme": "background-2",
+        "cta_heading": "One folding stand and two straps.",
+        "cta_text": "Sky blue, deep space gray, or cherry blossom pink. Height is fixed.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Choose a color",
+        "padding_top": 64,
+        "padding_bottom": 68
+      },
+      "blocks": [
+        {"type": "faq", "settings": {"question": "Does the height adjust?", "answer": "<p>No. Height adjustment is listed as no, and retractability is listed as no. The stand does fold.</p>"}},
+        {"type": "faq", "settings": {"question": "What is it made of?", "answer": "<p>The specification says stainless steel. Photos show a metal folding frame and a mesh top with oval openings.</p>"}},
+        {"type": "faq", "settings": {"question": "What comes in the box?", "answer": "<p>One pet grooming stand and two adjustable straps.</p>"}},
+        {"type": "faq", "settings": {"question": "Which pets is it listed for?", "answer": "<p>Small and medium-sized cats and dogs. The straps are described for holding a cat or small dog. No weight or platform size is given.</p>"}},
+        {"type": "faq", "settings": {"question": "What colors are there?", "answer": "<p>Sky blue, deep space gray, and cherry blossom pink.</p>"}},
+        {"type": "policies", "settings": {"question": "How do shipping and returns work?", "answer": "For the full details, see our {shipping_policy} and {refund_policy}.", "shipping_label": "shipping policy", "refund_label": "refund policy"}}
+      ]
+    },
+    {"from_default": "related-products"}
+  ]
+}

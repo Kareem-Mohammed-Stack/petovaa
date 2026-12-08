@@ -1,0 +1,517 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "title_JizAxD": {
+          "type": "title",
+          "settings": {
+            "title_size": 28,
+            "title_height": 120,
+            "text_transform": "none"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "price_style": "price",
+            "price_size": 23,
+            "badge_text_1": 13,
+            "price_first": false,
+            "badge_bg_1": "#fb7f20",
+            "badge_price_1": "#ffffff",
+            "price_size_2": 1,
+            "badge_price": "#8b8d8f",
+            "price_bold_2": false,
+            "sale_price_color": "#fb7f20",
+            "regular_price_color": "#212121",
+            "price_bold": true,
+            "badge_hide": false,
+            "taxes_hide": true,
+            "shipping_hide": true,
+            "padding_top": 4,
+            "padding_bottom": 4
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "label_style": "body",
+            "font_size": 14,
+            "font_style": "normal",
+            "swatchType": "variantImage",
+            "optionName": "Color",
+            "swatchStyle": "square-round-corners",
+            "swatchSize": 48,
+            "swatchHeight": 48,
+            "size_trigger": "Size",
+            "chart_id": "Size Chart",
+            "size_page": ""
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_full_button": true,
+            "lm_main_button": "#fb7f20",
+            "lm_main_button_gr": "linear-gradient(108deg, #fb7f20, #e06810 68%)",
+            "lm_main_text": "#ffffff",
+            "lm_button_animation": "glowing",
+            "show_gift_card_recipient": true,
+            "skip_cart": false,
+            "cart_text": ""
+          }
+        },
+        "payment_WzytkV": {
+          "type": "payment",
+          "settings": {
+            "original": "custom",
+            "payment_icon": "visa,master,paypal,apple_pay,shopify-pay,google-pay",
+            "payment_content_alignment": "center"
+          }
+        },
+        "icon_with_text": {
+          "type": "icon-with-text",
+          "settings": {
+            "layout": "horizontal",
+            "color_scheme": "accent-2",
+            "icon_font_size": 11,
+            "icon_1": "box",
+            "heading_1": "<strong>FREE SHIPPING WORLDWIDE</strong>",
+            "icon_2": "return",
+            "heading_2": "<strong>14 DAY RETURNS</strong>",
+            "icon_3": "chat_bubble",
+            "heading_3": "<strong>24/7 SUPPORT</strong>"
+          }
+        },
+        "collapsible_description_J7mCJj": {
+          "type": "collapsible_description",
+          "settings": {
+            "heading": "Description",
+            "icon": "none",
+            "content": "",
+            "page": ""
+          }
+        },
+        "tab_shipping": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Shipping Policy",
+            "icon": "none",
+            "content": "<p>Shipping takes around 14 business days. All orders include tracked shipping.</p>",
+            "page": ""
+          }
+        },
+        "tab_returns": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Return Policy",
+            "icon": "none",
+            "content": "<p>Your satisfaction is our priority. You may return eligible items within 14 days of delivery. Refunds are issued within 14 days after we receive and approve your return.</p>",
+            "page": ""
+          }
+        },
+        "tab_service": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Customer Service",
+            "icon": "none",
+            "content": "<p>Need help? Our friendly team is just an email away.</p><p><a href=\"mailto:petova.global@gmail.com\">petova.global@gmail.com</a></p>",
+            "page": ""
+          }
+        },
+        "pl_badge": {
+          "type": "text",
+          "settings": {
+            "text": "Rubber · Ships deflated",
+            "text_style": "body"
+          }
+        },
+        "pl_benefits": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{% render 'petovaa-pl-benefits', items: 'ball|Inflatable yellow rubber ball;;ruler|8.5 in or 9.5 in options;;weight|270 g or 290 g listed;;wind|Ships deflated, add air;;pin|Needle or pump on some kits;;paw|Listed for pets and outdoor play' %}"
+          }
+        }
+      },
+      "block_order": [
+        "title_JizAxD",
+        "pl_badge",
+        "pl_benefits",
+        "price",
+        "variant_picker",
+        "buy_buttons",
+        "payment_WzytkV",
+        "icon_with_text",
+        "collapsible_description_J7mCJj",
+        "tab_shipping",
+        "tab_returns",
+        "tab_service"
+      ],
+      "custom_css": [],
+      "settings": {
+        "enable_sticky_info": true,
+        "show_feature_media": true,
+        "color_scheme": "",
+        "show_container": false,
+        "container_radius": 10,
+        "container_padding": 30,
+        "container_color": "#ffffff",
+        "container_border_color": "#87725d",
+        "container_text": "",
+        "container_text_bg": "#212121",
+        "container_text_txt": "#ffffff",
+        "show_container_mb": false,
+        "container_padding_mb": 20,
+        "container_radius_mb": 8,
+        "container_color_mb": "#ffffff",
+        "container_border_color_mb": "#87725d",
+        "media_size": "medium",
+        "constrain_to_viewport": false,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail",
+        "thumbnail_size": 70,
+        "thumbnail_radius": 4,
+        "media_position": "left",
+        "image_zoom": "none",
+        "mobile_thumbnails": "show",
+        "show_full_image": true,
+        "first_image_size": 100,
+        "second_image_size": 0,
+        "hide_variants": true,
+        "enable_video_looping": true,
+        "padding_top": 8,
+        "padding_bottom": 76,
+        "padding_top_mb": 0,
+        "padding_bottom_mb": 36
+      }
+    },
+    "pl_01_hero": {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "background-2",
+        "eyebrow": "Inflatable ball",
+        "heading": "A big yellow ball that ships flat.",
+        "text": "The listing is a rubber inflatable tennis ball. The options you can buy are 8.5 in (21.5 cm, 270 g) and 9.5 in (24 cm, 290 g). Kits are the deflated ball alone, the ball plus an air needle, or the ball plus a needle pump. A photo shows a golden retriever on grass next to the yellow ball. The write-up also names 7 in and 8 in sizes that are not options here.",
+        "cta_label": "Compare the kits",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 0,
+        "image_alt": "Golden retriever on grass beside a large yellow tennis ball with a white curved seam",
+        "padding_top": 64,
+        "padding_bottom": 56
+      },
+      "blocks": {
+        "stat_1": {
+          "type": "stat",
+          "settings": {
+            "value": "8.5 / 9.5 in",
+            "label": "options for sale"
+          }
+        },
+        "stat_2": {
+          "type": "stat",
+          "settings": {
+            "value": "Rubber",
+            "label": "listed material"
+          }
+        },
+        "stat_3": {
+          "type": "stat",
+          "settings": {
+            "value": "Deflated",
+            "label": "how it ships"
+          }
+        }
+      },
+      "block_order": [
+        "stat_1",
+        "stat_2",
+        "stat_3"
+      ]
+    },
+    "pl_02_image_text": {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "accent-2",
+        "image_position": "left",
+        "eyebrow": "The valve",
+        "heading": "A photo labels a gas outlet.",
+        "text": "One close-up marks a small metal valve on the seam as a gas outlet, with a normal-size tennis ball beside the large one for scale. The listing says you inflate it with a pump. An air needle comes only if that kit is selected. A needle pump comes only if the pump kit is selected.",
+        "cta_label": "What is in each kit",
+        "product_image_index": 1,
+        "image_alt": "Large yellow tennis ball with a small valve marked gas outlet, next to a much smaller tennis ball",
+        "padding_top": 56,
+        "padding_bottom": 56
+      },
+      "blocks": {
+        "bullet_1": {
+          "type": "bullet",
+          "settings": {
+            "text": "Color listed as yellow"
+          }
+        },
+        "bullet_2": {
+          "type": "bullet",
+          "settings": {
+            "text": "Needle kit adds about 8 g"
+          }
+        },
+        "bullet_3": {
+          "type": "bullet",
+          "settings": {
+            "text": "Pump kit is listed as about 110 g extra"
+          }
+        }
+      },
+      "block_order": [
+        "bullet_1",
+        "bullet_2",
+        "bullet_3"
+      ]
+    },
+    "pl_03_steps": {
+      "type": "petovaa-pl-steps",
+      "settings": {
+        "color_scheme": "inverse",
+        "eyebrow": "Setting it up",
+        "heading": "Pick a size and a kit, then add air.",
+        "padding_top": 56,
+        "padding_bottom": 56
+      },
+      "blocks": {
+        "step_1": {
+          "type": "step",
+          "settings": {
+            "title": "Choose 8.5 or 9.5 inches",
+            "text": "8.5 in is listed at 21.5 cm and 270 g. 9.5 in is listed at 24 cm and 290 g."
+          }
+        },
+        "step_2": {
+          "type": "step",
+          "settings": {
+            "title": "Choose what is in the box",
+            "text": "Deflated ball only, ball plus air needle, or ball plus needle pump."
+          }
+        },
+        "step_3": {
+          "type": "step",
+          "settings": {
+            "title": "Inflate it",
+            "text": "The listing says it stores flat and is set up with air. The ball-only kit does not include a needle or a pump."
+          }
+        },
+        "step_4": {
+          "type": "step",
+          "settings": {
+            "title": "Use it as listed",
+            "text": "Described for pet play and for tennis, badminton, and outdoor recreation. The rubber is called suitable for chewing. Supervise, especially with a valve."
+          }
+        }
+      },
+      "block_order": [
+        "step_1",
+        "step_2",
+        "step_3",
+        "step_4"
+      ]
+    },
+    "pl_04_specs": {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "scheme-c8c05c75-1914-4148-9446-95aa92ade006",
+        "specs_heading": "Specifications",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Good to know",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": {
+        "spec_1": {
+          "type": "spec",
+          "settings": {
+            "label": "Material",
+            "value": "Rubber"
+          }
+        },
+        "spec_2": {
+          "type": "spec",
+          "settings": {
+            "label": "Color",
+            "value": "Yellow"
+          }
+        },
+        "spec_3": {
+          "type": "spec",
+          "settings": {
+            "label": "8.5 in option",
+            "value": "21.5 cm, 270 g"
+          }
+        },
+        "spec_4": {
+          "type": "spec",
+          "settings": {
+            "label": "9.5 in option",
+            "value": "24 cm, 290 g"
+          }
+        },
+        "spec_5": {
+          "type": "spec",
+          "settings": {
+            "label": "Ball only",
+            "value": "Inflatable tennis ball, deflated"
+          }
+        },
+        "spec_6": {
+          "type": "spec",
+          "settings": {
+            "label": "Needle kit",
+            "value": "Ball plus air needle, listed +8 g"
+          }
+        },
+        "spec_7": {
+          "type": "spec",
+          "settings": {
+            "label": "Pump kit",
+            "value": "Ball plus needle pump, listed +110 g"
+          }
+        },
+        "spec_8": {
+          "type": "spec",
+          "settings": {
+            "label": "In the box",
+            "value": "Ball × 1; needle or pump only if that kit is selected"
+          }
+        },
+        "note_9": {
+          "type": "note",
+          "settings": {
+            "text": "The written sizes also include 7 inch and 8 inch. Those are not options on this product. Only 8.5 in and 9.5 in can be selected."
+          }
+        },
+        "note_10": {
+          "type": "note",
+          "settings": {
+            "text": "A product photo labels a valve on the seam as a gas outlet. The ball-only kit does not include a way to inflate it."
+          }
+        }
+      },
+      "block_order": [
+        "spec_1",
+        "spec_2",
+        "spec_3",
+        "spec_4",
+        "spec_5",
+        "spec_6",
+        "spec_7",
+        "spec_8",
+        "note_9",
+        "note_10"
+      ]
+    },
+    "pl_05_faq_cta": {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "background-1",
+        "faq_heading": "Ball questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "8.5 or 9.5 inches. Ball, needle, or pump.",
+        "cta_text": "Yellow rubber ball. It ships deflated.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Choose size and kit",
+        "padding_top": 64,
+        "padding_bottom": 68
+      },
+      "blocks": {
+        "faq_1": {
+          "type": "faq",
+          "settings": {
+            "question": "Which sizes can I buy?",
+            "answer": "<p>8.5 in (21.5 cm, 270 g) and 9.5 in (24 cm, 290 g). The description also names 7 in and 8 in, but those are not variants here.</p>"
+          }
+        },
+        "faq_2": {
+          "type": "faq",
+          "settings": {
+            "question": "Does it come inflated?",
+            "answer": "<p>No. Every kit is described as deflated. You add the air.</p>"
+          }
+        },
+        "faq_3": {
+          "type": "faq",
+          "settings": {
+            "question": "Is a pump included?",
+            "answer": "<p>Only on the needle-pump kit. The needle kit includes an air needle, listed as about 8 g. The ball-only kit is the ball.</p>"
+          }
+        },
+        "faq_4": {
+          "type": "faq",
+          "settings": {
+            "question": "What is it made of?",
+            "answer": "<p>Rubber, color yellow. The listing says it is for pet interaction and chewing, and also for tennis, badminton, and outdoor play.</p>"
+          }
+        },
+        "faq_5": {
+          "type": "faq",
+          "settings": {
+            "question": "Where does the air go in?",
+            "answer": "<p>A photo labels a small valve on the seam as a gas outlet. The written specs do not describe the valve further.</p>"
+          }
+        },
+        "policies_6": {
+          "type": "policies",
+          "settings": {
+            "question": "How do shipping and returns work?",
+            "answer": "For the full details, see our {shipping_policy} and {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      },
+      "block_order": [
+        "faq_1",
+        "faq_2",
+        "faq_3",
+        "faq_4",
+        "faq_5",
+        "policies_6"
+      ]
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "heading": "You may also like",
+        "heading_size": "h2",
+        "collection_text_alignment": "left",
+        "products_to_show": 8,
+        "columns_desktop": 4,
+        "color_scheme": "background-1",
+        "image_ratio": "adapt",
+        "image_no_crop": true,
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_quick_desc": false,
+        "quick_desc_legth": 90,
+        "quick_desc_size": 13,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    }
+  },
+  "order": [
+    "main",
+    "pl_01_hero",
+    "pl_02_image_text",
+    "pl_03_steps",
+    "pl_04_specs",
+    "pl_05_faq_cta",
+    "related-products"
+  ]
+}

@@ -1,0 +1,692 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "title_JizAxD": {
+          "type": "title",
+          "settings": {
+            "title_size": 28,
+            "title_height": 120,
+            "text_transform": "none"
+          }
+        },
+        "feat_waterproof": {
+          "type": "feature",
+          "settings": {
+            "icon_size": 22,
+            "heading": "Waterproof & Transfer-Resistant",
+            "heading_size": 14,
+            "text": "<p></p>",
+            "text_size": 14,
+            "padding_top": 2,
+            "padding_bottom": 2
+          }
+        },
+        "feat_buildable": {
+          "type": "feature",
+          "settings": {
+            "icon_size": 22,
+            "heading": "Buildable, Natural-Looking Coverage",
+            "heading_size": 14,
+            "text": "<p></p>",
+            "text_size": 14,
+            "padding_top": 2,
+            "padding_bottom": 2
+          }
+        },
+        "feat_guarantee": {
+          "type": "feature",
+          "settings": {
+            "icon_size": 22,
+            "heading": "14-Day Money Back Guarantee",
+            "heading_size": 14,
+            "text": "<p></p>",
+            "text_size": 14,
+            "padding_top": 2,
+            "padding_bottom": 2
+          }
+        },
+        "feat_shipping": {
+          "type": "feature",
+          "settings": {
+            "icon_size": 22,
+            "heading": "Free Tracked Shipping",
+            "heading_size": 14,
+            "text": "<p></p>",
+            "text_size": 14,
+            "padding_top": 2,
+            "padding_bottom": 2
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "price_style": "price",
+            "price_size": 23,
+            "badge_text_1": 13,
+            "price_first": false,
+            "badge_bg_1": "#fb7f20",
+            "badge_price_1": "#ffffff",
+            "price_size_2": 1,
+            "badge_price": "#8b8d8f",
+            "price_bold_2": false,
+            "sale_price_color": "#fb7f20",
+            "regular_price_color": "#212121",
+            "price_bold": true,
+            "badge_hide": false,
+            "taxes_hide": true,
+            "shipping_hide": true,
+            "padding_top": 4,
+            "padding_bottom": 4
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "label_style": "body",
+            "font_size": 14,
+            "font_style": "normal",
+            "swatchType": "variantImage",
+            "optionName": "Color",
+            "swatchStyle": "square-round-corners",
+            "swatchSize": 48,
+            "swatchHeight": 48,
+            "size_trigger": "Size",
+            "chart_id": "Size Chart",
+            "size_page": ""
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_full_button": true,
+            "lm_main_button": "#fb7f20",
+            "lm_main_button_gr": "linear-gradient(108deg, #fb7f20, #e06810 68%)",
+            "lm_main_text": "#ffffff",
+            "lm_button_animation": "glowing",
+            "show_gift_card_recipient": true,
+            "skip_cart": false,
+            "cart_text": ""
+          }
+        },
+        "payment_WzytkV": {
+          "type": "payment",
+          "settings": {
+            "original": "custom",
+            "payment_icon": "visa,master,paypal,apple_pay,shopify-pay,google-pay",
+            "payment_content_alignment": "center"
+          }
+        },
+        "icon_with_text": {
+          "type": "icon-with-text",
+          "settings": {
+            "layout": "horizontal",
+            "color_scheme": "accent-2",
+            "icon_font_size": 11,
+            "icon_1": "box",
+            "heading_1": "<strong>FREE SHIPPING WORLDWIDE</strong>",
+            "icon_2": "return",
+            "heading_2": "<strong>14 DAY RETURNS</strong>",
+            "icon_3": "chat_bubble",
+            "heading_3": "<strong>24/7 SUPPORT</strong>"
+          }
+        },
+        "collapsible_description_J7mCJj": {
+          "type": "collapsible_description",
+          "settings": {
+            "heading": "Description",
+            "icon": "none",
+            "content": "",
+            "page": ""
+          }
+        },
+        "tab_howto": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "How to Use",
+            "icon": "none",
+            "content": "<ol><li><strong>Clean &amp; dry skin</strong> — Make sure skin is clean, dry and free from oils or lotions.</li><li><strong>Apply a small amount</strong> — Squeeze a small amount onto your hand, brush or sponge.</li><li><strong>Blend evenly</strong> — Blend gently using upward, outward motions until fully even. Add a second layer for extra coverage.</li><li><strong>Let it set</strong> — Allow a few minutes for the formula to set and lock in.</li><li><strong>Enjoy all-day coverage</strong> — Remove at the end of the day with an oil-based cleanser or makeup remover.</li></ol>",
+            "page": ""
+          }
+        },
+        "tab_shades": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Shade Guide",
+            "icon": "none",
+            "content": "<p>Choose the shade closest to your natural skin tone. Between two shades? Go one lighter for the most natural finish, or one deeper for a sun-kissed glow.</p><ul><li><strong>Light Radiance</strong> — Fair to light skin tones</li><li><strong>Warm Radiance</strong> — Light to medium with warm undertones</li><li><strong>Golden Radiance</strong> — Medium to tan skin tones</li><li><strong>Bronze Radiance</strong> — Tan to deep skin tones</li><li><strong>Deep Radiance</strong> — Deep to rich skin tones</li></ul>",
+            "page": ""
+          }
+        },
+        "tab_shipping": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Shipping Policy",
+            "icon": "none",
+            "content": "<p>Shipping takes around 14 business days. All orders include tracked shipping.</p>",
+            "page": ""
+          }
+        },
+        "tab_returns": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Return Policy",
+            "icon": "none",
+            "content": "<p>Your satisfaction is our priority. You may return eligible items within 14 days of delivery. Refunds are issued within 14 days after we receive and approve your return.</p>",
+            "page": ""
+          }
+        },
+        "tab_service": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Customer Service",
+            "icon": "none",
+            "content": "<p>Need help? Our friendly team is just an email away.</p><p><a href=\"mailto:petova.global@gmail.com\">petova.global@gmail.com</a></p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "title_JizAxD",
+        "feat_waterproof",
+        "feat_buildable",
+        "feat_guarantee",
+        "feat_shipping",
+        "price",
+        "variant_picker",
+        "buy_buttons",
+        "payment_WzytkV",
+        "icon_with_text",
+        "collapsible_description_J7mCJj",
+        "tab_howto",
+        "tab_shades",
+        "tab_shipping",
+        "tab_returns",
+        "tab_service"
+      ],
+      "custom_css": [],
+      "settings": {
+        "enable_sticky_info": true,
+        "show_feature_media": true,
+        "color_scheme": "",
+        "show_container": false,
+        "container_radius": 10,
+        "container_padding": 30,
+        "container_color": "#ffffff",
+        "container_border_color": "#87725d",
+        "container_text": "",
+        "container_text_bg": "#212121",
+        "container_text_txt": "#ffffff",
+        "show_container_mb": false,
+        "container_padding_mb": 20,
+        "container_radius_mb": 8,
+        "container_color_mb": "#ffffff",
+        "container_border_color_mb": "#87725d",
+        "media_size": "medium",
+        "constrain_to_viewport": false,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail",
+        "thumbnail_size": 70,
+        "thumbnail_radius": 4,
+        "media_position": "left",
+        "image_zoom": "none",
+        "mobile_thumbnails": "show",
+        "show_full_image": true,
+        "first_image_size": 100,
+        "second_image_size": 0,
+        "hide_variants": true,
+        "enable_video_looping": true,
+        "padding_top": 8,
+        "padding_bottom": 76,
+        "padding_top_mb": 0,
+        "padding_bottom_mb": 36
+      }
+    },
+    "ss_guarantees_DpiL4h": {
+      "type": "ss-guarantees",
+      "blocks": {
+        "rating_6hMtEk": {
+          "type": "rating",
+          "settings": {
+            "big_rating_text": "<p><strong>Excellent</strong></p>",
+            "rating_custom": false,
+            "rating_font": "josefin_sans_n4",
+            "rating_size": 14,
+            "rating_size_mobile": 12,
+            "rating_height": 150,
+            "stars_count": 5,
+            "stars_size": 24,
+            "stars_size_mobile": 18,
+            "big_rating_color": "#121212",
+            "stars_color": "#ffffff",
+            "stars_bg_color": "#00b67a",
+            "stars_bg_half_color": "#dddddd"
+          }
+        },
+        "verified_jfQh64": {
+          "type": "verified",
+          "settings": {
+            "icon_size": 20,
+            "icon_size_mobile": 20,
+            "icon": "none",
+            "text": "<p><strong>RATED \"EXCELLENT\" 14,000+ 5-STAR REVIEWS</strong></p>",
+            "text_custom": false,
+            "text_font": "josefin_sans_n4",
+            "text_size": 14,
+            "text_size_mobile": 12,
+            "text_height": 150,
+            "icon_color": "#121212",
+            "text_color": "#121212"
+          }
+        },
+        "verified_87igqQ": {
+          "type": "verified",
+          "settings": {
+            "icon_size": 20,
+            "icon_size_mobile": 20,
+            "icon": "none",
+            "text": "<p><strong>200K+ HAPPY CUSTOMERS</strong></p>",
+            "text_custom": false,
+            "text_font": "josefin_sans_n4",
+            "text_size": 14,
+            "text_size_mobile": 12,
+            "text_height": 150,
+            "icon_color": "#121212",
+            "text_color": "#121212"
+          }
+        }
+      },
+      "block_order": [
+        "rating_6hMtEk",
+        "verified_jfQh64",
+        "verified_87igqQ"
+      ],
+      "name": "SS - Guarantees",
+      "settings": {
+        "layout_radius": 100,
+        "layout_radius_mobile": 0,
+        "layout_border_thickness": 1,
+        "layout_bg_color": "#ffffff",
+        "layout_border_color": "#dddddd",
+        "background_style": "solid",
+        "background_color": "#ffffff",
+        "background_gradient": "linear-gradient(180deg, #FFFFFF 0%, #F2F2F2 100%)",
+        "border_color": "#121212",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "margin_horizontal": 0,
+        "margin_horizontal_mobile": 0,
+        "padding_top": 20,
+        "padding_bottom": 16,
+        "padding_horizontal": 5,
+        "padding_horizontal_mobile": 1.5,
+        "width": "page",
+        "content_width": 1200,
+        "border_thickness": 0,
+        "section_radius": 0
+      }
+    },
+    "random_number_yJnLxn": {
+      "type": "random-number",
+      "name": "Fomo Numbers",
+      "settings": {
+        "layout": "full_bleed",
+        "color_scheme": "",
+        "pill_color": "#fb7f20",
+        "fomo_border": 0,
+        "fomo_border_color": "#efefef",
+        "fomo_min": 4,
+        "fomo_max": 8,
+        "fomo_speed": 3,
+        "fomo_text_before": "Hurry Up!",
+        "number_bold": true,
+        "fomo_text_after": "People viewing this product",
+        "text_alignment": "center",
+        "padding_top": 12,
+        "padding_bottom": 12,
+        "margin_top": 36,
+        "margin_bottom": 36
+      }
+    },
+    "westmore_landing": {
+      "type": "westmore-landing",
+      "settings": {
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "westmore_compare": {
+      "type": "comparison-table",
+      "blocks": {
+        "r1": {
+          "type": "row",
+          "settings": {
+            "benefit": "Waterproof & sweat-resistant formula",
+            "us": true,
+            "others": false
+          }
+        },
+        "r2": {
+          "type": "row",
+          "settings": {
+            "benefit": "Transfer resistant — won't rub off on clothes",
+            "us": true,
+            "others": false
+          }
+        },
+        "r3": {
+          "type": "row",
+          "settings": {
+            "benefit": "Buildable coverage for tattoos, scars, veins & bruises",
+            "us": true,
+            "others": false
+          }
+        },
+        "r4": {
+          "type": "row",
+          "settings": {
+            "benefit": "Natural, radiant finish that never looks cakey",
+            "us": true,
+            "others": false
+          }
+        },
+        "r5": {
+          "type": "row",
+          "settings": {
+            "benefit": "Infused with hyaluronic acid, niacinamide & vitamin E",
+            "us": true,
+            "others": false
+          }
+        },
+        "r6": {
+          "type": "row",
+          "settings": {
+            "benefit": "Five buildable Radiance shades for every skin tone",
+            "us": true,
+            "others": false
+          }
+        },
+        "r7": {
+          "type": "row",
+          "settings": {
+            "benefit": "Long-lasting, all-day wear",
+            "us": true,
+            "others": false
+          }
+        }
+      },
+      "block_order": [
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5",
+        "r6",
+        "r7"
+      ],
+      "settings": {
+        "title": "Why it outperforms ordinary body makeup",
+        "heading_size": "h1",
+        "text": "<p>Most body makeup sits on the surface, transfers onto clothes and fades by lunchtime. Body Coverage Perfector is built to stay put through water, sweat and long days — while looking like your own skin, only smoother.</p>",
+        "button_label": "",
+        "link": "",
+        "button_style_secondary": false,
+        "layout": "table_second",
+        "color_scheme": "background-1",
+        "logo_width": 90,
+        "mobile_logo_width": 60,
+        "us_label": "Westmore",
+        "others_label": "Others",
+        "benefit_color_scheme": "background-1",
+        "checkmark_color": "#fb7f20",
+        "icon_cells_color_scheme": "background-1",
+        "table_corner_radius": 12,
+        "table_shadow_opacity": 15,
+        "table_shadow_horizontal_offset": 0,
+        "table_shadow_vertical_offset": 4,
+        "table_shadow_blur": 10,
+        "table_border_thickness": 1,
+        "padding_top": 56,
+        "padding_bottom": 56
+      }
+    },
+    "pdp_testimonials": {
+      "type": "testimonials-marquee",
+      "blocks": {
+        "t1": {
+          "type": "testimonial",
+          "settings": {
+            "quote": "I covered a tattoo on my arm before a wedding and nobody could tell. It stayed put through dancing and humidity.",
+            "author": "Amira K.",
+            "location": "Dubai",
+            "verified": true
+          }
+        },
+        "t2": {
+          "type": "testimonial",
+          "settings": {
+            "quote": "My spider veins on my calves basically disappeared. Lightweight, not cakey, and it didn't transfer onto my dress.",
+            "author": "James L.",
+            "location": "London",
+            "verified": true
+          }
+        },
+        "t3": {
+          "type": "testimonial",
+          "settings": {
+            "quote": "Stretch marks after pregnancy used to make me skip shorts. One layer of this and I actually wanted to go out.",
+            "author": "Sofia R.",
+            "location": "New York",
+            "verified": true
+          }
+        },
+        "t4": {
+          "type": "testimonial",
+          "settings": {
+            "quote": "Buildable enough for a dark bruise and sheer enough for everyday evenness. This is the body makeup I keep reordering.",
+            "author": "Daniel M.",
+            "location": "Toronto",
+            "verified": true
+          }
+        },
+        "t5": {
+          "type": "testimonial",
+          "settings": {
+            "quote": "Golden Radiance matched my tan perfectly. Set in a few minutes and survived the beach.",
+            "author": "Hana S.",
+            "location": "Singapore",
+            "verified": true
+          }
+        },
+        "t6": {
+          "type": "testimonial",
+          "settings": {
+            "quote": "Finally a formula that doesn't rub off on white sheets. Waterproof claim is real.",
+            "author": "Luca P.",
+            "location": "Milan",
+            "verified": true
+          }
+        },
+        "t7": {
+          "type": "testimonial",
+          "settings": {
+            "quote": "I use it on my hands for age spots before events. Looks like my skin, just more even.",
+            "author": "Maya T.",
+            "location": "Los Angeles",
+            "verified": true
+          }
+        },
+        "t8": {
+          "type": "testimonial",
+          "settings": {
+            "quote": "The shade guide was spot on. Warm Radiance melted in and lasted through a full workday.",
+            "author": "Noah B.",
+            "location": "Austin",
+            "verified": true
+          }
+        }
+      },
+      "block_order": [
+        "t1",
+        "t2",
+        "t3",
+        "t4",
+        "t5",
+        "t6",
+        "t7",
+        "t8"
+      ],
+      "settings": {
+        "kicker": "Loved worldwide",
+        "heading": "What our customers are saying",
+        "heading_size": "h1",
+        "subheading": "Real reviews from people who use Westmore Beauty Body Coverage for tattoos, veins, scars, and everyday evenness.",
+        "color_scheme": "scheme-15ab6c1a-5144-4b7d-a402-482fa31b8c04",
+        "star_color": "#c9a227",
+        "speed": 40,
+        "card_width": 340,
+        "card_gap": 16,
+        "fade_edges": true,
+        "padding_top": 56,
+        "padding_bottom": 56
+      }
+    },
+    "pdp_faq": {
+      "type": "collapsible-content",
+      "blocks": {
+        "faq1": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Will it rub off on my clothes?",
+            "icon": "none",
+            "row_content": "<p>Once the formula has set for a few minutes it is transfer resistant, so it won't rub off on clothing, fabrics or bedding during normal wear.</p>",
+            "page": ""
+          }
+        },
+        "faq2": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Is it really waterproof?",
+            "icon": "none",
+            "row_content": "<p>Yes. Body Coverage Perfector is designed to stay put through water, sweat and humidity — whether you're at the beach, the gym or out all night.</p>",
+            "page": ""
+          }
+        },
+        "faq3": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Does it cover tattoos and scars?",
+            "icon": "none",
+            "row_content": "<p>Absolutely. The formula is fully buildable — apply a light layer for veins, bruises or dark spots, and layer up for scars, stretch marks and even dark tattoos.</p>",
+            "page": ""
+          }
+        },
+        "faq4": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Which shade should I choose?",
+            "icon": "none",
+            "row_content": "<p>Pick the shade closest to your natural skin tone. Light Radiance suits fair to light skin, Warm and Golden Radiance suit light to tan skin, and Bronze and Deep Radiance suit tan to deep skin tones. If you're between two shades, go one lighter for the most natural result.</p>",
+            "page": ""
+          }
+        },
+        "faq5": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How do I remove it?",
+            "icon": "none",
+            "row_content": "<p>Because it is waterproof, use an oil-based cleanser, cleansing balm or makeup remover, then rinse with your regular body wash.</p>",
+            "page": ""
+          }
+        },
+        "faq6": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Is it suitable for sensitive skin?",
+            "icon": "none",
+            "row_content": "<p>The formula is lightweight and enriched with hyaluronic acid, niacinamide and vitamin E. As with any cosmetic, we recommend a small patch test before first use if you have very sensitive skin.</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "faq1",
+        "faq2",
+        "faq3",
+        "faq4",
+        "faq5",
+        "faq6"
+      ],
+      "settings": {
+        "caption": "Got questions?",
+        "heading": "Frequently asked questions",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "background-1",
+        "container_color_scheme": "accent-2",
+        "open_first_collapsible_row": true,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 56,
+        "padding_bottom": 56
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "heading": "You may also like",
+        "heading_size": "h2",
+        "collection_text_alignment": "left",
+        "products_to_show": 8,
+        "columns_desktop": 4,
+        "color_scheme": "background-1",
+        "image_ratio": "adapt",
+        "image_no_crop": true,
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_quick_desc": false,
+        "quick_desc_legth": 90,
+        "quick_desc_size": 13,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    },
+    "17896480227fbc581d": {
+      "type": "apps",
+      "settings": {
+        "include_margins": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "ss_guarantees_DpiL4h",
+    "random_number_yJnLxn",
+    "westmore_landing",
+    "westmore_compare",
+    "pdp_testimonials",
+    "pdp_faq",
+    "related-products",
+    "17896480227fbc581d"
+  ]
+}

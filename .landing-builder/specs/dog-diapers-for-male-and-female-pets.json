@@ -1,0 +1,122 @@
+{
+  "handle": "dog-diapers-for-male-and-female-pets",
+  "suffix": "lp-dog-diapers-for-male-and-female-pets",
+  "badge": "Male or female · Non-woven · Pack size is in the option",
+  "benefits": [
+    ["paw", "Female sizes listed by weight"],
+    ["ruler", "Male sizes listed by waist"],
+    ["layers", "Non-woven, with magic tape"],
+    ["droplet", "Urine-color option on some"],
+    ["grip", "Anti-slip option, XS to L"],
+    ["box", "Piece count is in the option"]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "background-2",
+        "eyebrow": "Dog diapers",
+        "heading": "Female by weight. Male by waist.",
+        "text": "Non-woven dog diapers in female weight sizes and male waist sizes. The description mentions double-locked edges, a U-shaped tail hole, and magic tape. Some male options add a color-changing urine indicator or an anti-slip fit. A diaper catches a mess. It does not treat a medical condition. Check with your vet if accidents are new.",
+        "cta_label": "Match a size",
+        "note": "Specifications are provided by the manufacturer. Pack counts below are the numbers in each option name.",
+        "product_image_index": 1,
+        "image_alt": "Small white dog sitting against a white background, wearing a white diaper printed with blue bones",
+        "padding_top": 64,
+        "padding_bottom": 64
+      },
+      "blocks": [
+        {"type": "stat", "settings": {"value": "8 female", "label": "weight sizes, Mini to XXL"}},
+        {"type": "stat", "settings": {"value": "4 male", "label": "waist sizes, XS to L"}},
+        {"type": "stat", "settings": {"value": "Non-woven", "label": "listed material"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "accent-2",
+        "specs_heading": "Female packs, by weight",
+        "footnote": "Ranges overlap. Read the option name for both the weight and the piece count. The packing-list line only says one dog diaper.",
+        "notes_heading": "Male packs",
+        "padding_top": 64,
+        "padding_bottom": 64
+      },
+      "blocks": [
+        {"type": "spec", "settings": {"label": "Mini", "value": "0.5–1.5 kg, 22 pcs"}},
+        {"type": "spec", "settings": {"label": "XXS", "value": "1–2 kg, 20 pcs"}},
+        {"type": "spec", "settings": {"label": "XS", "value": "2–3 kg, 18 pcs"}},
+        {"type": "spec", "settings": {"label": "S", "value": "3–5 kg, 16 pcs"}},
+        {"type": "spec", "settings": {"label": "M", "value": "5–8 kg, 14 pcs"}},
+        {"type": "spec", "settings": {"label": "L", "value": "7–10 kg, 12 pcs"}},
+        {"type": "spec", "settings": {"label": "XL", "value": "10–15 kg, 10 pcs"}},
+        {"type": "spec", "settings": {"label": "XXL", "value": "12–25 kg, 8 pcs"}},
+        {"type": "spec", "settings": {"label": "Male XS", "value": "Waist 15–33 cm, 14 pcs"}},
+        {"type": "spec", "settings": {"label": "Male S", "value": "Waist 30–48 cm, 12 pcs"}},
+        {"type": "spec", "settings": {"label": "Male M", "value": "Waist 45–64 cm, 10 pcs"}},
+        {"type": "spec", "settings": {"label": "Male L", "value": "Waist 63–82 cm, 8 pcs"}},
+        {"type": "note", "settings": {"text": "Male waist bands overlap. XS runs to 33 cm and S starts at 30 cm. M and L overlap the same way."}},
+        {"type": "note", "settings": {"text": "Color + urine display and anti-slip are extra male options in XS, S, M, and L. Those option names do not repeat the waist measurement."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "scheme-c8c05c75-1914-4148-9446-95aa92ade006",
+        "image_position": "left",
+        "eyebrow": "What the listing says it does",
+        "heading": "Tape, a tail hole, and a leak edge.",
+        "text": "The description says the edges are double-locked against side leaks, the tape is adjustable, and a U-shaped opening leaves room for the tail. A color-changing moisture indicator is listed only on select models. An anti-slip version is listed separately.",
+        "cta_label": "See female and male sizes",
+        "product_image_index": 1,
+        "image_alt": "Small fluffy white dog wearing a white diaper with a blue bone print, sitting on a white background",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "bullet", "settings": {"text": "Material listed as non-woven fabric"}},
+        {"type": "bullet", "settings": {"text": "Magic tape is for fastening, not a claim the diaper is washable"}},
+        {"type": "bullet", "settings": {"text": "Bamboo charcoal is mentioned, but not a current option"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-steps",
+      "settings": {
+        "color_scheme": "inverse",
+        "eyebrow": "Choosing",
+        "heading": "Pick male or female first.",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "step", "settings": {"title": "Female: use weight", "text": "Mini through XXL are labeled in kilograms, from 0.5 kg up to 25 kg, with overlapping bands."}},
+        {"type": "step", "settings": {"title": "Male: use waist", "text": "Plain male options list waist in centimeters, from 15 cm up to 82 cm."}},
+        {"type": "step", "settings": {"title": "Then the extra male styles", "text": "Color + urine display, or anti-slip, each in XS, S, M, and L."}},
+        {"type": "step", "settings": {"title": "Read the piece count", "text": "It is in the option name, from 22 pieces down to 8. The packing-list line only says dog diaper x 1."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "background-1",
+        "faq_heading": "Diaper questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "Match the body, then the pack.",
+        "cta_text": "Female options are by weight. Male options are by waist, with indicator and anti-slip styles on some sizes.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Choose a pack",
+        "padding_top": 64,
+        "padding_bottom": 72
+      },
+      "blocks": [
+        {"type": "faq", "settings": {"question": "How many diapers are in the pack?", "answer": "<p>Use the number in the option name. Female packs run from 22 pieces (Mini) down to 8 (XXL). Male packs run from 14 pieces (XS) down to 8 (L). The packing-list line only says one dog diaper.</p>"}},
+        {"type": "faq", "settings": {"question": "Are they washable?", "answer": "<p>The listing describes magic tape for fastening and gives multi-piece pack counts. It does not say the diaper is washable.</p>"}},
+        {"type": "faq", "settings": {"question": "Which ones have a urine indicator?", "answer": "<p>The options named Color + urine display, in XS, S, M, and L. The description says the color change is on select models only.</p>"}},
+        {"type": "faq", "settings": {"question": "Is there a bamboo charcoal version?", "answer": "<p>The description mentions a bamboo charcoal edition. It is not one of the 20 options currently listed.</p>"}},
+        {"type": "faq", "settings": {"question": "Will this treat incontinence?", "answer": "<p>No. These are diapers for catching a mess. If accidents are new or sudden, check with your vet.</p>"}},
+        {"type": "policies", "settings": {"question": "How do shipping and returns work?", "answer": "For the full details, see our {shipping_policy} and {refund_policy}.", "shipping_label": "shipping policy", "refund_label": "refund policy"}}
+      ]
+    },
+    {"from_default": "related-products"}
+  ]
+}

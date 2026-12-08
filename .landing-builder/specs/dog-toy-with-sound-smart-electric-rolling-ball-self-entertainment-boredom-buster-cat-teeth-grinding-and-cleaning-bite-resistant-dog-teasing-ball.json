@@ -1,0 +1,139 @@
+{
+  "handle": "dog-toy-with-sound-smart-electric-rolling-ball-self-entertainment-boredom-buster-cat-teeth-grinding-and-cleaning-bite-resistant-dog-teasing-ball",
+  "suffix": "lp-dog-toy-with-sound-smart-electric-rolling-ball-self-enter",
+  "badge": "ABS body · Sound or silent options",
+  "benefits": [
+    ["ball", "Electric ball rolls on its own"],
+    ["volume", "Bird chirp on sound models"],
+    ["tooth", "Bumpy surface for chewing"],
+    ["bone", "Knotted rope on the ball"],
+    ["battery", "300 mAh on powered models"],
+    ["layers", "ABS body, listed at 203 g"]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "scheme-15ab6c1a-5144-4b7d-a402-482fa31b8c04",
+        "eyebrow": "Knot toy",
+        "heading": "A rolling ball with a knotted rope.",
+        "text": "The listing describes an ABS knot toy that rolls on its own. Blue and orange options are named as sound balls. Red and green are named as silent rolling balls. A fifth option is the chew-knot ball. Photos show a ribbed ball with a knotted rope, and a small white dog pulling the rope on a tile floor.",
+        "cta_label": "See the options",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 4,
+        "image_alt": "Orange and blue ribbed plastic balls, each with a matching knotted rope, side by side on a white background",
+        "padding_top": 64,
+        "padding_bottom": 64
+      },
+      "blocks": [
+        {"type": "stat", "settings": {"value": "203 g", "label": "listed weight"}},
+        {"type": "stat", "settings": {"value": "300 mAh", "label": "powered models"}},
+        {"type": "stat", "settings": {"value": "ABS", "label": "listed material"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "color_scheme": "background-1",
+        "eyebrow": "What the listing says",
+        "heading": "Roll, chirp, or stay quiet.",
+        "text": "Not every option does the same thing. The names on the product options split sound balls from silent rolling balls.",
+        "columns": "3",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "feature", "settings": {"icon": "ball", "title": "Self-moving roll", "text": "The description says an electric rolling mechanism starts chase and play."}},
+        {"type": "feature", "settings": {"icon": "volume", "title": "Chirp on some models", "text": "Interactive sound is listed as bird chirping. Blue and orange options are the sound balls."}},
+        {"type": "feature", "settings": {"icon": "tooth", "title": "Bumpy chew surface", "text": "The listing says the texture helps clean teeth and massage gums during a bite."}},
+        {"type": "feature", "settings": {"icon": "bone", "title": "Knotted rope", "text": "Photos show a knotted rope on the ball. A replacement rope is listed if that option is selected."}},
+        {"type": "feature", "settings": {"icon": "battery", "title": "300 mAh battery", "text": "Battery capacity is listed as 300 mAh for the models that use it."}},
+        {"type": "feature", "settings": {"icon": "layers", "title": "ABS, about 203 g", "text": "Material is ABS. Weight is listed as 203 g. The category is knot toys."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "inverse",
+        "image_position": "left",
+        "eyebrow": "In the photos",
+        "heading": "A rope to pull, a ball that sits on the floor.",
+        "text": "Photos show a small white dog on gray tile, holding the orange rope while an orange ball and a blue ball sit nearby. The balls are ribbed plastic with a clear band and a knotted rope. The description also names strawberry and ice cream models; those shapes are not what these photos show.",
+        "cta_label": "Read the specs",
+        "product_image_index": 3,
+        "image_alt": "Small white dog on a gray tile floor, mouth open, holding the rope of an orange ribbed ball, with a blue ball behind",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "bullet", "settings": {"text": "Tagged for cats and dogs; the write-up talks about dogs"}},
+        {"type": "bullet", "settings": {"text": "Bite-resistant material is listed as a way to last through chewing"}},
+        {"type": "bullet", "settings": {"text": "One photo labels a woven rope ball as 6 cm across"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-steps",
+      "settings": {
+        "color_scheme": "background-2",
+        "eyebrow": "Using it",
+        "heading": "Pick the model, then set it down.",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "step", "settings": {"title": "Choose the option", "text": "Blue and orange are sound toy balls. Red and green are silent rolling balls. The chew-knot ball is a separate option."}},
+        {"type": "step", "settings": {"title": "Charge the powered ones", "text": "The packing list includes a USB cable. Battery capacity is 300 mAh on the models that use a battery."}},
+        {"type": "step", "settings": {"title": "Put it on the floor", "text": "The listing says the electric ball rolls on its own to start play. Sound models add a chirp."}},
+        {"type": "step", "settings": {"title": "Stay with them", "text": "It is a chew toy. The surface is described as bite-resistant, and the rope is meant to be pulled. Supervise play."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "accent-2",
+        "specs_heading": "Specifications",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Good to know",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "spec", "settings": {"label": "Material", "value": "ABS"}},
+        {"type": "spec", "settings": {"label": "Category", "value": "Knot toys"}},
+        {"type": "spec", "settings": {"label": "Weight", "value": "203 g"}},
+        {"type": "spec", "settings": {"label": "Battery", "value": "300 mAh on relevant models"}},
+        {"type": "spec", "settings": {"label": "Sound options", "value": "Blue and orange sound toy ball chew knots"}},
+        {"type": "spec", "settings": {"label": "Silent options", "value": "Red and green silent rolling ball chew knots"}},
+        {"type": "spec", "settings": {"label": "Other option", "value": "Chew knot ball"}},
+        {"type": "spec", "settings": {"label": "Named models", "value": "Strawberry, ice cream, 008, and P06 (chirp on 008 and P06)"}},
+        {"type": "spec", "settings": {"label": "In the box", "value": "Rolling toy, USB cable, manual, replacement rope if selected"}},
+        {"type": "note", "settings": {"text": "Sound is not on every option. Red and green are named silent. The 300 mAh figure is only for models that use a battery."}},
+        {"type": "note", "settings": {"text": "A product photo labels a woven rope ball “Colorful chew rope ball size S” and “6 cm in diameter.” That number is not in the written specifications, so it may apply only to that rope ball."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "background-1",
+        "faq_heading": "Ball questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "Sound ball, silent ball, or the rope ball.",
+        "cta_text": "ABS, listed at 203 g. A USB cable is in the packing list.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Choose a ball",
+        "padding_top": 64,
+        "padding_bottom": 72
+      },
+      "blocks": [
+        {"type": "faq", "settings": {"question": "Do all the colors make a sound?", "answer": "<p>No. Blue and orange are named sound toy balls. Red and green are named silent rolling balls. The description says bird chirping on models 008 and P06.</p>"}},
+        {"type": "faq", "settings": {"question": "What is in the box?", "answer": "<p>An intelligent rolling toy, a USB cable, and a manual. A replacement rope is included only if that option is selected.</p>"}},
+        {"type": "faq", "settings": {"question": "What is it made of, and how heavy is it?", "answer": "<p>ABS, listed at 203 g. The category is knot toys.</p>"}},
+        {"type": "faq", "settings": {"question": "Does it need a battery?", "answer": "<p>Battery capacity is listed as 300 mAh for the models that use one. The packing list includes a USB cable. The chew-knot ball is a separate option.</p>"}},
+        {"type": "faq", "settings": {"question": "Is the 6 cm size for every ball?", "answer": "<p>Only one photo states it, on a woven rope ball labeled 6 cm in diameter. The written specifications do not repeat that measurement.</p>"}},
+        {"type": "policies", "settings": {"question": "How do shipping and returns work?", "answer": "For the full details, see our {shipping_policy} and {refund_policy}.", "shipping_label": "shipping policy", "refund_label": "refund policy"}}
+      ]
+    },
+    {"from_default": "related-products"}
+  ]
+}

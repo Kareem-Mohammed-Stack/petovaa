@@ -1,0 +1,68 @@
+{
+  "handle": "wooden-wall-mounted-cat-bed-window-sill-hammock-for-indoor-pets-space-saving-pet-nest",
+  "suffix": "lp-wooden-wall-mounted-cat-bed-window-sill-hammock-for-indoo",
+  "url": "http://127.0.0.1:9292/products/wooden-wall-mounted-cat-bed-window-sill-hammock-for-indoor-pets-space-saving-pet-nest?view=lp-wooden-wall-mounted-cat-bed-window-sill-hammock-for-indoo",
+  "at": "2026-11-29T10:15:00.974Z",
+  "pass": false,
+  "issues": [
+    "desktop: JS errors: Failed to load resource: net::ERR_FAILED",
+    "mobile: JS errors: Failed to load resource: net::ERR_FAILED"
+  ],
+  "viewports": {
+    "desktop": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "Wooden Wall Mounted Cat Bed Window Sill Hammock for Indoor Pets Space Saving Pet Nest",
+      "h1": 1,
+      "plSections": 5,
+      "benefits": 6,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 2,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": [
+        "Failed to load resource: net::ERR_FAILED"
+      ]
+    },
+    "mobile": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "Wooden Wall Mounted Cat Bed Window Sill Hammock for Indoor Pets Space Saving Pet Nest",
+      "h1": 1,
+      "plSections": 5,
+      "benefits": 6,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 2,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": [
+        "Failed to load resource: net::ERR_FAILED"
+      ]
+    }
+  },
+  "ctaScroll": true,
+  "variantSwitch": {
+    "before": "57023245418868",
+    "after": "57023245451636",
+    "changed": true
+  },
+  "atc": "sold out - button disabled (expected for unavailable variant)"
+}

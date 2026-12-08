@@ -1,0 +1,526 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "title_JizAxD": {
+          "type": "title",
+          "settings": {
+            "title_size": 28,
+            "title_height": 120,
+            "text_transform": "none"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "price_style": "price",
+            "price_size": 23,
+            "badge_text_1": 13,
+            "price_first": false,
+            "badge_bg_1": "#fb7f20",
+            "badge_price_1": "#ffffff",
+            "price_size_2": 1,
+            "badge_price": "#8b8d8f",
+            "price_bold_2": false,
+            "sale_price_color": "#fb7f20",
+            "regular_price_color": "#212121",
+            "price_bold": true,
+            "badge_hide": false,
+            "taxes_hide": true,
+            "shipping_hide": true,
+            "padding_top": 4,
+            "padding_bottom": 4
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "label_style": "body",
+            "font_size": 14,
+            "font_style": "normal",
+            "swatchType": "variantImage",
+            "optionName": "Color",
+            "swatchStyle": "square-round-corners",
+            "swatchSize": 48,
+            "swatchHeight": 48,
+            "size_trigger": "none",
+            "chart_id": "Size Chart",
+            "size_page": ""
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_full_button": true,
+            "lm_main_button": "#fb7f20",
+            "lm_main_button_gr": "linear-gradient(108deg, #fb7f20, #e06810 68%)",
+            "lm_main_text": "#ffffff",
+            "lm_button_animation": "glowing",
+            "show_gift_card_recipient": true,
+            "skip_cart": false,
+            "cart_text": ""
+          }
+        },
+        "payment_WzytkV": {
+          "type": "payment",
+          "settings": {
+            "original": "custom",
+            "payment_icon": "visa,master,paypal,apple_pay,shopify-pay,google-pay",
+            "payment_content_alignment": "center"
+          }
+        },
+        "icon_with_text": {
+          "type": "icon-with-text",
+          "settings": {
+            "layout": "horizontal",
+            "color_scheme": "accent-2",
+            "icon_font_size": 11,
+            "icon_1": "box",
+            "heading_1": "<strong>FREE SHIPPING WORLDWIDE</strong>",
+            "icon_2": "return",
+            "heading_2": "<strong>14 DAY RETURNS</strong>",
+            "icon_3": "chat_bubble",
+            "heading_3": "<strong>24/7 SUPPORT</strong>"
+          }
+        },
+        "collapsible_description_J7mCJj": {
+          "type": "collapsible_description",
+          "settings": {
+            "heading": "Description",
+            "icon": "none",
+            "content": "",
+            "page": ""
+          }
+        },
+        "tab_shipping": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Shipping Policy",
+            "icon": "none",
+            "content": "<p>Shipping takes around 14 business days. All orders include tracked shipping.</p>",
+            "page": ""
+          }
+        },
+        "tab_returns": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Return Policy",
+            "icon": "none",
+            "content": "<p>Your satisfaction is our priority. You may return eligible items within 14 days of delivery. Refunds are issued within 14 days after we receive and approve your return.</p>",
+            "page": ""
+          }
+        },
+        "tab_service": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Customer Service",
+            "icon": "none",
+            "content": "<p>Need help? Our friendly team is just an email away.</p><p><a href=\"mailto:petova.global@gmail.com\">petova.global@gmail.com</a></p>",
+            "page": ""
+          }
+        },
+        "pl_badge": {
+          "type": "text",
+          "settings": {
+            "text": "Microfiber · Four sizes · One towel",
+            "text_style": "body"
+          }
+        },
+        "pl_benefits": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{% render 'petovaa-pl-benefits', items: 'layers|Polyester microfiber;;ruler|Sizes from 35x75 to 70x140;;paw|Single or double paw stitch;;droplet|Listed absorption 26-30 s;;wash|No antibacterial treatment;;box|One towel in the pack' %}"
+          }
+        }
+      },
+      "block_order": [
+        "title_JizAxD",
+        "pl_badge",
+        "pl_benefits",
+        "price",
+        "variant_picker",
+        "buy_buttons",
+        "payment_WzytkV",
+        "icon_with_text",
+        "collapsible_description_J7mCJj",
+        "tab_shipping",
+        "tab_returns",
+        "tab_service"
+      ],
+      "custom_css": [],
+      "settings": {
+        "enable_sticky_info": true,
+        "show_feature_media": true,
+        "color_scheme": "",
+        "show_container": false,
+        "container_radius": 10,
+        "container_padding": 30,
+        "container_color": "#ffffff",
+        "container_border_color": "#87725d",
+        "container_text": "",
+        "container_text_bg": "#212121",
+        "container_text_txt": "#ffffff",
+        "show_container_mb": false,
+        "container_padding_mb": 20,
+        "container_radius_mb": 8,
+        "container_color_mb": "#ffffff",
+        "container_border_color_mb": "#87725d",
+        "media_size": "medium",
+        "constrain_to_viewport": false,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail",
+        "thumbnail_size": 70,
+        "thumbnail_radius": 4,
+        "media_position": "left",
+        "image_zoom": "none",
+        "mobile_thumbnails": "show",
+        "show_full_image": true,
+        "first_image_size": 100,
+        "second_image_size": 0,
+        "hide_variants": true,
+        "enable_video_looping": true,
+        "padding_top": 8,
+        "padding_bottom": 76,
+        "padding_top_mb": 0,
+        "padding_bottom_mb": 36
+      }
+    },
+    "pl_01_hero": {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "inverse",
+        "eyebrow": "Bath towel",
+        "heading": "Plain-weave microfiber in four sizes.",
+        "text": "One polyester microfiber towel per order. The listing gives a plain weave, a gram weight of 170–200 g, and a water-absorption figure of 26–30 seconds. Colors include solid paw prints and double-paw prints. Antibacterial treatment is listed as no.",
+        "cta_label": "Choose color and size",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 2,
+        "image_alt": "Folded stack of pink, blue, and gray microfiber towels, with two brown embroidered paw prints on the pink towel",
+        "padding_top": 64,
+        "padding_bottom": 64
+      },
+      "blocks": {
+        "stat_1": {
+          "type": "stat",
+          "settings": {
+            "value": "4 sizes",
+            "label": "35x75 up to 70x140 cm"
+          }
+        },
+        "stat_2": {
+          "type": "stat",
+          "settings": {
+            "value": "8 colors",
+            "label": "including double paw"
+          }
+        },
+        "stat_3": {
+          "type": "stat",
+          "settings": {
+            "value": "1 towel",
+            "label": "in the pack"
+          }
+        }
+      },
+      "block_order": [
+        "stat_1",
+        "stat_2",
+        "stat_3"
+      ]
+    },
+    "pl_02_image_text": {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "background-1",
+        "image_position": "right",
+        "eyebrow": "The stitch",
+        "heading": "Some towels have one paw. Some have two.",
+        "text": "A stack photo shows pink, blue, turquoise, and brown towels, each with one large embroidered paw. Another photo shows a pink towel with two smaller brown paws, which matches the double-paw color names: pink, light blue, and gray. Light gray is also listed.",
+        "cta_label": "See the size list",
+        "product_image_index": 0,
+        "image_alt": "Stack of four folded towels in mauve, blue, turquoise, and brown, each with one large embroidered paw print",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": {
+        "bullet_1": {
+          "type": "bullet",
+          "settings": {
+            "text": "Solid colors with one paw print"
+          }
+        },
+        "bullet_2": {
+          "type": "bullet",
+          "settings": {
+            "text": "Double-paw options in three colors"
+          }
+        },
+        "bullet_3": {
+          "type": "bullet",
+          "settings": {
+            "text": "Embroidery is called out in the listing"
+          }
+        }
+      },
+      "block_order": [
+        "bullet_1",
+        "bullet_2",
+        "bullet_3"
+      ]
+    },
+    "pl_03_specs": {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "scheme-15ab6c1a-5144-4b7d-a402-482fa31b8c04",
+        "specs_heading": "Fabric and sizes",
+        "footnote": "Specifications are provided by the manufacturer. Sizes are length by width in centimeters.",
+        "notes_heading": "What is not listed",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": {
+        "spec_1": {
+          "type": "spec",
+          "settings": {
+            "label": "Material",
+            "value": "Polyester microfiber"
+          }
+        },
+        "spec_2": {
+          "type": "spec",
+          "settings": {
+            "label": "Weave",
+            "value": "Plain weave"
+          }
+        },
+        "spec_3": {
+          "type": "spec",
+          "settings": {
+            "label": "Gram weight",
+            "value": "170–200 g"
+          }
+        },
+        "spec_4": {
+          "type": "spec",
+          "settings": {
+            "label": "Thickness",
+            "value": "Medium"
+          }
+        },
+        "spec_5": {
+          "type": "spec",
+          "settings": {
+            "label": "Absorption figure",
+            "value": "26–30 seconds"
+          }
+        },
+        "spec_6": {
+          "type": "spec",
+          "settings": {
+            "label": "Antibacterial",
+            "value": "No"
+          }
+        },
+        "spec_7": {
+          "type": "spec",
+          "settings": {
+            "label": "35 × 75 cm",
+            "value": "Smallest size"
+          }
+        },
+        "spec_8": {
+          "type": "spec",
+          "settings": {
+            "label": "40 × 80 cm",
+            "value": "Second size"
+          }
+        },
+        "spec_9": {
+          "type": "spec",
+          "settings": {
+            "label": "50 × 100 cm",
+            "value": "Third size"
+          }
+        },
+        "spec_10": {
+          "type": "spec",
+          "settings": {
+            "label": "70 × 140 cm",
+            "value": "Largest size"
+          }
+        },
+        "note_11": {
+          "type": "note",
+          "settings": {
+            "text": "The listing does not include wash instructions. Not every color is offered in every size; the store lists 26 combinations."
+          }
+        }
+      },
+      "block_order": [
+        "spec_1",
+        "spec_2",
+        "spec_3",
+        "spec_4",
+        "spec_5",
+        "spec_6",
+        "spec_7",
+        "spec_8",
+        "spec_9",
+        "spec_10",
+        "note_11"
+      ]
+    },
+    "pl_04_steps": {
+      "type": "petovaa-pl-steps",
+      "settings": {
+        "color_scheme": "background-2",
+        "eyebrow": "After a bath",
+        "heading": "Pick the cut, then the paw print.",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": {
+        "step_1": {
+          "type": "step",
+          "settings": {
+            "title": "Match the pet",
+            "text": "Four cuts run from 35×75 cm to 70×140 cm. The listing calls the range face-towel size through a large wrap."
+          }
+        },
+        "step_2": {
+          "type": "step",
+          "settings": {
+            "title": "Choose the print",
+            "text": "Pink, dark brown, blue, turquoise, or light gray, plus double-paw pink, light blue, or gray."
+          }
+        },
+        "step_3": {
+          "type": "step",
+          "settings": {
+            "title": "One towel",
+            "text": "The packing list is a single pet towel."
+          }
+        },
+        "step_4": {
+          "type": "step",
+          "settings": {
+            "title": "Use it to dry",
+            "text": "The description says the plain weave is meant to take up water and dry faster than a towel left damp. It does not claim an antibacterial finish."
+          }
+        }
+      },
+      "block_order": [
+        "step_1",
+        "step_2",
+        "step_3",
+        "step_4"
+      ]
+    },
+    "pl_05_faq_cta": {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "accent-2",
+        "faq_heading": "Towel questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "One towel. Four sizes.",
+        "cta_text": "Polyester microfiber, with a single paw or a double paw.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Choose a towel",
+        "padding_top": 64,
+        "padding_bottom": 72
+      },
+      "blocks": {
+        "faq_1": {
+          "type": "faq",
+          "settings": {
+            "question": "What sizes can I order?",
+            "answer": "<p>35×75 cm, 40×80 cm, 50×100 cm, and 70×140 cm.</p>"
+          }
+        },
+        "faq_2": {
+          "type": "faq",
+          "settings": {
+            "question": "What is the double-paw option?",
+            "answer": "<p>Three color names include double paw: pink, light blue, and gray. Photos of that style show two embroidered paws. The other colors show one larger paw.</p>"
+          }
+        },
+        "faq_3": {
+          "type": "faq",
+          "settings": {
+            "question": "Is it treated to resist bacteria?",
+            "answer": "<p>No. The specifications list antibacterial treatment as no.</p>"
+          }
+        },
+        "faq_4": {
+          "type": "faq",
+          "settings": {
+            "question": "What is it made of?",
+            "answer": "<p>Polyester microfiber, plain weave, listed at 170–200 g, medium thickness. The absorption figure is 26–30 seconds.</p>"
+          }
+        },
+        "faq_5": {
+          "type": "faq",
+          "settings": {
+            "question": "How many towels are in the order?",
+            "answer": "<p>One. The packing list says pet towel × 1.</p>"
+          }
+        },
+        "policies_6": {
+          "type": "policies",
+          "settings": {
+            "question": "How do shipping and returns work?",
+            "answer": "For the full details, see our {shipping_policy} and {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      },
+      "block_order": [
+        "faq_1",
+        "faq_2",
+        "faq_3",
+        "faq_4",
+        "faq_5",
+        "policies_6"
+      ]
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "heading": "You may also like",
+        "heading_size": "h2",
+        "collection_text_alignment": "left",
+        "products_to_show": 8,
+        "columns_desktop": 4,
+        "color_scheme": "background-1",
+        "image_ratio": "adapt",
+        "image_no_crop": true,
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_quick_desc": false,
+        "quick_desc_legth": 90,
+        "quick_desc_size": 13,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    }
+  },
+  "order": [
+    "main",
+    "pl_01_hero",
+    "pl_02_image_text",
+    "pl_03_specs",
+    "pl_04_steps",
+    "pl_05_faq_cta",
+    "related-products"
+  ]
+}

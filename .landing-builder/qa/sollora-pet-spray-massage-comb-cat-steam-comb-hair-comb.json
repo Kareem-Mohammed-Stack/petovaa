@@ -1,0 +1,64 @@
+{
+  "handle": "sollora-pet-spray-massage-comb-cat-steam-comb-hair-comb",
+  "suffix": "lp-sollora-pet-spray-massage-comb-cat-steam-comb-hair-comb",
+  "url": "http://127.0.0.1:9292/products/sollora-pet-spray-massage-comb-cat-steam-comb-hair-comb?view=lp-sollora-pet-spray-massage-comb-cat-steam-comb-hair-comb",
+  "at": "2026-11-29T08:34:12.231Z",
+  "pass": true,
+  "issues": [],
+  "viewports": {
+    "desktop": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "petovaa Pet Spray Massage Comb Cat Steam Comb Hair Comb",
+      "h1": 1,
+      "plSections": 5,
+      "benefits": 6,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 2,
+      "atcPresent": true,
+      "atcDisabled": false,
+      "atcText": "Add to cart",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    },
+    "mobile": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "petovaa Pet Spray Massage Comb Cat Steam Comb Hair Comb",
+      "h1": 1,
+      "plSections": 5,
+      "benefits": 6,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 2,
+      "atcPresent": true,
+      "atcDisabled": false,
+      "atcText": "Add to cart",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    }
+  },
+  "ctaScroll": true,
+  "variantSwitch": {
+    "before": "56487395459444",
+    "after": "56487395492212",
+    "changed": true
+  },
+  "atc": {
+    "count": 1,
+    "drawer": true
+  }
+}

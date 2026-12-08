@@ -1,0 +1,205 @@
+{%- if section.blocks.size > 0 -%}
+  {{ 'petovaa-pl.css' | asset_url | stylesheet_tag }}
+  <div
+    id="pl-videos-{{ section.id }}"
+    class="pl pl-videos-sec gradient color-{{ section.settings.color_scheme }}"
+    style="--pl-pt: {{ section.settings.padding_top }}px; --pl-pb: {{ section.settings.padding_bottom }}px;"
+  >
+    <div class="pl-wrap">
+      {%- if section.settings.heading != blank -%}
+        <div class="pl-head pl-reveal">
+          {%- if section.settings.eyebrow != blank -%}
+            <p class="pl-eyebrow">{{ section.settings.eyebrow | escape }}</p>
+          {%- endif -%}
+          <h2 class="pl-h2">{{ section.settings.heading | escape }}</h2>
+        </div>
+      {%- endif -%}
+      <div class="pl-videos{% if section.settings.vertical %} pl-videos--vertical{% elsif section.blocks.size > 1 %} pl-videos--2{% endif %}">
+        {%- for block in section.blocks -%}
+          {%- liquid
+            assign v_title = block.settings.title
+            assign v_url = block.settings.video_url
+            assign v_file = block.settings.video
+            assign v_embed = blank
+            assign v_thumb = blank
+            assign v_tiktok = blank
+            assign v_cover = block.settings.cover
+            if block.settings.tiktok_url contains '/video/'
+              assign v_tiktok_id = block.settings.tiktok_url | split: '/video/' | last | split: '?' | first | split: '/' | first
+              if v_tiktok_id != blank
+                assign v_tiktok = block.settings.tiktok_url | split: '?' | first
+                assign v_embed = 'https://www.tiktok.com/player/v1/' | append: v_tiktok_id | append: '?music_info=0&description=0&rel=0'
+              endif
+            endif
+            if v_tiktok != blank
+            elsif v_url != blank
+              if v_url.type == 'youtube'
+                assign v_embed = 'https://www.youtube-nocookie.com/embed/' | append: v_url.id | append: '?autoplay=1&rel=0'
+                assign v_thumb = 'https://i.ytimg.com/vi/' | append: v_url.id | append: '/hq720.jpg'
+              elsif v_url.type == 'vimeo'
+                assign v_embed = 'https://player.vimeo.com/video/' | append: v_url.id | append: '?autoplay=1'
+              endif
+            endif
+            assign v_caption = block.settings.caption
+            if v_caption == blank
+              assign v_caption = v_title
+              if block.settings.source != blank
+                assign v_caption = v_title | append: ' — ' | append: block.settings.source
+              endif
+            endif
+          -%}
+          {%- if v_embed != blank or v_file != blank -%}
+            <figure class="pl-video pl-reveal" {{ block.shopify_attributes }}>
+              <div class="pl-video__frame">
+                {%- if v_tiktok != blank -%}
+                  {%- comment -%} TikTok's player shows the video's own cover + play control; lazy so it loads only near the viewport. {%- endcomment -%}
+                  <iframe
+                    src="{{ v_embed | escape }}"
+                    title="{{ v_title | escape }}"
+                    loading="lazy"
+                    allow="encrypted-media; fullscreen; picture-in-picture"
+                    allowfullscreen
+                  ></iframe>
+                {%- elsif v_cover != blank -%}
+                  {{ v_cover | image_url: width: 1280 | image_tag: loading: 'lazy', widths: '640, 960, 1280', sizes: '(min-width: 750px) 560px, 100vw', alt: '' }}
+                {%- elsif v_thumb != blank -%}
+                  <img src="{{ v_thumb }}" width="1280" height="720" loading="lazy" alt="" onerror="this.onerror=null;this.src=this.src.replace('/hq720.jpg','/hqdefault.jpg');">
+                {%- elsif v_file != blank and v_file.preview_image != blank -%}
+                  {{ v_file.preview_image | image_url: width: 1280 | image_tag: loading: 'lazy', widths: '640, 960, 1280', sizes: '(min-width: 750px) 560px, 100vw', alt: '' }}
+                {%- endif -%}
+                {%- if v_tiktok == blank -%}
+                <button
+                  type="button"
+                  class="pl-video__btn"
+                  data-pl-video
+                  {% if v_embed != blank %}data-embed="{{ v_embed | escape }}"{% endif %}
+                  data-title="{{ v_title | escape }}"
+                  aria-label="Play video: {{ v_title | escape }}"
+                >
+                  <span class="pl-video__play" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor" focusable="false"><path d="M8 5v14l11-7z"/></svg>
+                  </span>
+                </button>
+                {%- endif -%}
+                {%- if v_embed == blank and v_file != blank -%}
+                  <template>{{ v_file | video_tag: image_size: '1280x', controls: true, autoplay: false, loop: false, muted: false, preload: 'none' }}</template>
+                {%- endif -%}
+              </div>
+              {%- if v_caption != blank -%}
+                <figcaption>{{ v_caption | escape }}</figcaption>
+              {%- endif -%}
+            </figure>
+          {%- endif -%}
+        {%- endfor -%}
+      </div>
+    </div>
+  </div>
+
+  {%- liquid
+    assign ld_count = 0
+    capture ld_items
+      for block in section.blocks
+        assign l_url = block.settings.video_url
+        assign l_file = block.settings.video
+        assign l_thumb = ''
+        assign l_embed = ''
+        assign l_content = ''
+        if block.settings.cover != blank
+          assign l_thumb = block.settings.cover | image_url: width: 1280
+        elsif l_url != blank and l_url.type == 'youtube'
+          assign l_thumb = 'https://i.ytimg.com/vi/' | append: l_url.id | append: '/hqdefault.jpg'
+        elsif l_file != blank and l_file.preview_image != blank
+          assign l_thumb = l_file.preview_image | image_url: width: 1280
+        endif
+        assign l_thumb_head = l_thumb | slice: 0, 2
+        if l_thumb_head == '//'
+          assign l_thumb = l_thumb | prepend: 'https:'
+        endif
+        if l_url != blank
+          if l_url.type == 'youtube'
+            assign l_embed = 'https://www.youtube.com/embed/' | append: l_url.id
+          elsif l_url.type == 'vimeo'
+            assign l_embed = 'https://player.vimeo.com/video/' | append: l_url.id
+          endif
+        elsif l_file != blank
+          assign l_content = l_file.sources.first.url
+        endif
+        assign l_desc = block.settings.caption | default: block.settings.title
+        assign l_ok = false
+        if block.settings.title != blank and l_thumb != '' and block.settings.upload_date != blank
+          if l_embed != '' or l_content != ''
+            assign l_ok = true
+          endif
+        endif
+        if l_ok
+          if ld_count > 0
+            echo ','
+          endif
+          assign ld_count = ld_count | plus: 1
+          echo '{"@context":"https://schema.org","@type":"VideoObject","name":'
+          echo block.settings.title | json
+          echo ',"description":'
+          echo l_desc | json
+          echo ',"thumbnailUrl":'
+          echo l_thumb | json
+          echo ',"uploadDate":'
+          echo block.settings.upload_date | json
+          if l_embed != ''
+            echo ',"embedUrl":'
+            echo l_embed | json
+          endif
+          if l_content != ''
+            echo ',"contentUrl":'
+            echo l_content | json
+          endif
+          echo '}'
+        endif
+      endfor
+    endcapture
+  -%}
+  {%- if ld_count > 0 -%}
+    <script type="application/ld+json">[{{ ld_items }}]</script>
+  {%- endif -%}
+
+  <script src="{{ 'petovaa-pl.js' | asset_url }}" defer="defer"></script>
+{%- elsif request.design_mode -%}
+  {{ 'petovaa-pl.css' | asset_url | stylesheet_tag }}
+  <div class="pl-hint">Video gallery: add a video block to show this section. It outputs nothing on the storefront while empty.</div>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "PL: Video gallery",
+  "tag": "section",
+  "class": "section",
+  "enabled_on": { "templates": ["product"] },
+  "max_blocks": 6,
+  "settings": [
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "background-1" },
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "See it in action" },
+    { "type": "checkbox", "id": "vertical", "label": "Vertical cards (best for TikTok / Shorts)", "default": false },
+    { "type": "range", "id": "padding_top", "min": 0, "max": 140, "step": 4, "unit": "px", "label": "Top padding", "default": 72 },
+    { "type": "range", "id": "padding_bottom", "min": 0, "max": 140, "step": 4, "unit": "px", "label": "Bottom padding", "default": 72 }
+  ],
+  "blocks": [
+    {
+      "type": "video",
+      "name": "Video",
+      "settings": [
+        { "type": "text", "id": "title", "label": "Title", "default": "Video title" },
+        { "type": "text", "id": "source", "label": "Source (for the caption)" },
+        { "type": "text", "id": "caption", "label": "Caption (overrides \"Title — Source\")" },
+        { "type": "video_url", "id": "video_url", "accept": ["youtube", "vimeo"], "label": "YouTube or Vimeo URL" },
+        { "type": "text", "id": "tiktok_url", "label": "TikTok video URL", "info": "e.g. https://www.tiktok.com/@user/video/123. Used instead of the YouTube/Vimeo URL." },
+        { "type": "video", "id": "video", "label": "Shopify-hosted video (used when no URL is set)" },
+        { "type": "image_picker", "id": "cover", "label": "Cover image (optional, required for Vimeo thumbnails)" },
+        { "type": "text", "id": "upload_date", "label": "Upload date, YYYY-MM-DD (needed for video structured data)" }
+      ]
+    }
+  ],
+  "presets": [
+    { "name": "PL: Video gallery" }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,98 @@
+{
+  "handle": "reflective-nylon-dog-leash-for-medium-large-pets",
+  "suffix": "lp-reflective-nylon-dog-leash-for-medium-large-pets",
+  "badge": "Nylon · 150 × 1.2 cm",
+  "benefits": [
+    ["moon", "Photo: reflective thread"],
+    ["ruler", "Listed size: 150 × 1.2 cm"],
+    ["hand", "Photo: soft sponge grip"],
+    ["refresh", "Photo: 360° swivel buckle"],
+    ["layers", "Listing material: nylon"],
+    ["paw", "Title: medium to large pets"]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "scheme-15ab6c1a-5144-4b7d-a402-482fa31b8c04",
+        "eyebrow": "Round leash",
+        "heading": "Black nylon leash, 150 cm by 1.2 cm.",
+        "text": "The only option for sale is Black, 150 × 1.2 cm. The listing calls the material nylon and says the leash is for medium to large dogs. A product photo labels reflective thread, a soft sponge grip, a zinc-alloy snap, and a 360° zinc-alloy swivel. The pack lists one dog leash.",
+        "cta_label": "See the leash",
+        "note": "Specifications are provided by the manufacturer. Hardware names come from labels printed on a product photo.",
+        "product_image_index": 2,
+        "image_alt": "Coiled black and white braided leash with a padded black handle, a black clip near the handle, and a metal snap hook",
+        "padding_top": 48,
+        "padding_bottom": 48
+      },
+      "blocks": [
+        {"type": "stat", "settings": {"value": "150 cm", "label": "listed length"}},
+        {"type": "stat", "settings": {"value": "1.2 cm", "label": "listed width"}},
+        {"type": "stat", "settings": {"value": "Black", "label": "only color for sale"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "background-1",
+        "image_position": "left",
+        "eyebrow": "On the photo labels",
+        "heading": "Reflective weave, sponge handle, metal clips.",
+        "text": "One product photo points to five parts: a zinc-alloy snap fastener, a 360° zinc-alloy swivel buckle, ABS at reinforced points, reflective thread for nighttime visibility, and a soft sponge grip. A close photo shows black nylon woven with white squares. The listing also says the construction is thickened and anti-burst, and the handle is meant to be comfortable.",
+        "cta_label": "Check the listed size",
+        "product_image_index": 1,
+        "image_alt": "Labeled diagram of a black braided leash calling out a snap hook, swivel buckle, ABS points, reflective thread, and sponge grip",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "bullet", "settings": {"text": "White squares woven into black nylon"}},
+        {"type": "bullet", "settings": {"text": "Padded loop handle"}},
+        {"type": "bullet", "settings": {"text": "One leash in the packing list"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "accent-2",
+        "specs_heading": "What the listing states",
+        "footnote": "The description mentions other customizable colors. Checkout offers only Black, 150 × 1.2 cm.",
+        "notes_heading": "How the photos describe it",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "spec", "settings": {"label": "Material", "value": "Nylon"}},
+        {"type": "spec", "settings": {"label": "Length", "value": "150 cm"}},
+        {"type": "spec", "settings": {"label": "Width", "value": "1.2 cm"}},
+        {"type": "spec", "settings": {"label": "Color for sale", "value": "Black"}},
+        {"type": "spec", "settings": {"label": "Type", "value": "Dog leash"}},
+        {"type": "spec", "settings": {"label": "Packing list", "value": "Dog leash × 1"}},
+        {"type": "note", "settings": {"text": "The title says medium to large pets. Tags also include cats. No weight limit is printed. A description image uses the words shock-absorbing bungee and climbing rope. Those words are not in the specification list above."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "inverse",
+        "faq_heading": "Leash questions",
+        "cta_scheme": "background-2",
+        "cta_heading": "One black leash, 150 cm long.",
+        "cta_text": "The listed width is 1.2 cm. The pack is a single dog leash.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "View the option",
+        "padding_top": 56,
+        "padding_bottom": 64
+      },
+      "blocks": [
+        {"type": "faq", "settings": {"question": "What size is listed?", "answer": "<p>150 cm long and 1.2 cm wide. The only variant is Black in that size.</p>"}},
+        {"type": "faq", "settings": {"question": "What do the photos label on the hardware?", "answer": "<p>A product photo labels a zinc-alloy snap, a 360° zinc-alloy swivel, ABS at reinforced points, reflective thread, and a soft sponge grip.</p>"}},
+        {"type": "faq", "settings": {"question": "Are other colors for sale?", "answer": "<p>The description mentions other customizable colors. The store option is Black only.</p>"}},
+        {"type": "faq", "settings": {"question": "Who is it described for?", "answer": "<p>The title says medium to large pets, and the overview says medium to large dogs. No weight rating is given.</p>"}},
+        {"type": "policies", "settings": {"question": "How do shipping and returns work?", "answer": "For the full details, see our {shipping_policy} and {refund_policy}.", "shipping_label": "shipping policy", "refund_label": "refund policy"}}
+      ]
+    },
+    {"from_default": "related-products"}
+  ]
+}

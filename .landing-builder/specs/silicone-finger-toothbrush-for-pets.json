@@ -1,0 +1,97 @@
+{
+  "handle": "silicone-finger-toothbrush-for-pets",
+  "suffix": "lp-silicone-finger-toothbrush-for-pets",
+  "badge": "Silicone · one finger brush",
+  "benefits": [
+    ["tooth", "Silicone finger sleeve"],
+    ["hand", "Photo: bends on a finger"],
+    ["ruler", "Photo labels 10.8 × 3 cm"],
+    ["paw", "Listing: cats and dogs"],
+    ["box", "Photo: single random pack"],
+    ["layers", "Photo: one-piece molding"]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "scheme-c8c05c75-1914-4148-9446-95aa92ade006",
+        "eyebrow": "Finger brush",
+        "heading": "A silicone sleeve with a paw-shaped brushing end.",
+        "text": "The listing calls this a silicone finger toothbrush for cats and dogs. The only option name is Default. Photos show pink, lavender, and beige brushes, and one photo captions the pack as a single random color. A photo labels the brush 10.8 cm long and 3 cm across the paw end. The packing list is one silicone finger toothbrush.",
+        "cta_label": "See the brush",
+        "note": "The listing uses the words plaque, tartar, and periodontal care. Those are supplier lines, not a measured result. Check with your vet before a dental routine.",
+        "product_image_index": 4,
+        "image_alt": "Pink silicone finger toothbrush with a paw-shaped nubby end, a smooth handle, and a hole at the tip, on a white background",
+        "padding_top": 48,
+        "padding_bottom": 48
+      },
+      "blocks": [
+        {"type": "stat", "settings": {"value": "1 brush", "label": "in the packing list"}},
+        {"type": "stat", "settings": {"value": "10.8 cm", "label": "length on a photo"}},
+        {"type": "stat", "settings": {"value": "3 colors", "label": "shown, pack says random"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "accent-2",
+        "image_position": "left",
+        "eyebrow": "How the photos show it",
+        "heading": "The sleeve bends, and the paw end is covered in nubs.",
+        "text": "One photo bends a lavender sleeve between two hands and says it is a finger cot that stays on. Another shows the brush on a finger against a dog’s teeth. A third photo calls the material food-grade silicone and lines up pink, beige, and lavender pieces. The written specification only says silicone. A hanging hole is visible at the end of the handle.",
+        "cta_label": "Read the pack note",
+        "product_image_index": 1,
+        "image_alt": "Two hands bending a lavender silicone finger sleeve that has small nubs on the brushing end",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "bullet", "settings": {"text": "Paw-shaped end with soft nubs"}},
+        {"type": "bullet", "settings": {"text": "Photo says one-piece molding"}},
+        {"type": "bullet", "settings": {"text": "No separate size option"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "background-1",
+        "specs_heading": "What the listing states",
+        "footnote": "10.8 cm and 3 cm appear on a product photo, not in the written specification list.",
+        "notes_heading": "Care note",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "spec", "settings": {"label": "Type", "value": "Pet toothbrush"}},
+        {"type": "spec", "settings": {"label": "Material", "value": "Silicone"}},
+        {"type": "spec", "settings": {"label": "Fit named", "value": "Cats and dogs"}},
+        {"type": "spec", "settings": {"label": "Option", "value": "Default"}},
+        {"type": "spec", "settings": {"label": "Packing list", "value": "One finger toothbrush"}},
+        {"type": "note", "settings": {"text": "The overview says the brush removes plaque and tartar and names the function as periodontal care. This page does not treat that as a proven result. Check with your vet. A photo says the single pack is a random color among the brushes shown."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "inverse",
+        "faq_heading": "Brush questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "One silicone finger brush.",
+        "cta_text": "The photo says the color in a single pack is random. The written list does not name a size chart.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "View the brush",
+        "padding_top": 56,
+        "padding_bottom": 64
+      },
+      "blocks": [
+        {"type": "faq", "settings": {"question": "What is in the pack?", "answer": "<p>One silicone finger toothbrush. A product photo captions it as a single random pack and shows pink, lavender, and beige.</p>"}},
+        {"type": "faq", "settings": {"question": "What size is printed?", "answer": "<p>A photo labels the brush 10.8 cm long and 3 cm across the paw end. The written specifications do not repeat those numbers, and checkout has no size menu.</p>"}},
+        {"type": "faq", "settings": {"question": "Who is it listed for?", "answer": "<p>The listing says cats and dogs, with no weight or age limit.</p>"}},
+        {"type": "faq", "settings": {"question": "Does the listing prove a dental result?", "answer": "<p>It uses the words plaque, tartar, and periodontal care. Those lines are not a measured result here. Check with your vet.</p>"}},
+        {"type": "policies", "settings": {"question": "How do shipping and returns work?", "answer": "For the full details, see our {shipping_policy} and {refund_policy}.", "shipping_label": "shipping policy", "refund_label": "refund policy"}}
+      ]
+    },
+    {"from_default": "related-products"}
+  ]
+}

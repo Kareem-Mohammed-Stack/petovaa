@@ -1,0 +1,63 @@
+{
+  "handle": "reflective-nylon-dog-leash-for-medium-large-pets",
+  "suffix": "lp-reflective-nylon-dog-leash-for-medium-large-pets",
+  "url": "http://127.0.0.1:9292/products/reflective-nylon-dog-leash-for-medium-large-pets?view=lp-reflective-nylon-dog-leash-for-medium-large-pets",
+  "at": "2026-11-29T10:00:37.801Z",
+  "pass": true,
+  "issues": [
+    "note: variant id unchanged after clicking last option (may be same variant or unavailable combo)"
+  ],
+  "viewports": {
+    "desktop": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "Reflective Nylon Dog Leash for Medium Large Pets",
+      "h1": 1,
+      "plSections": 5,
+      "benefits": 6,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 2,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    },
+    "mobile": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "Reflective Nylon Dog Leash for Medium Large Pets",
+      "h1": 1,
+      "plSections": 5,
+      "benefits": 6,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 2,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    }
+  },
+  "ctaScroll": true,
+  "variantSwitch": {
+    "before": "57022640718196",
+    "after": "57022640718196",
+    "changed": false
+  },
+  "atc": "sold out - button disabled (expected for unavailable variant)"
+}

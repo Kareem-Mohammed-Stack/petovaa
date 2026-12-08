@@ -1,0 +1,98 @@
+{
+  "handle": "static-hair-removal-gloves-for-pets",
+  "suffix": "lp-static-hair-removal-gloves-for-pets",
+  "badge": "Hair mitt · 1, 2, or 3",
+  "benefits": [
+    ["hand", "Listing: curved handle"],
+    ["layers", "Listing: medium sticky"],
+    ["paw", "Listing: cats and dogs"],
+    ["box", "Packs of 1, 2, or 3"],
+    ["wash", "Listing says washable"],
+    ["home", "Listing: clothes and carpets"]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "scheme-15ab6c1a-5144-4b7d-a402-482fa31b8c04",
+        "eyebrow": "Hair mitt",
+        "heading": "A black mitt sold in packs of one, two, or three.",
+        "text": "The listing calls these static hair-removal gloves with a curved handle and medium stickiness. It says they are for cat and dog hair on furniture, clothing, and carpets, and that they are reusable and washable. Photos show a black mesh mitt with a yellow tab, held on a hand. A photo prints the words two-way bristles. The 99% line in the overview is the supplier’s wording, with no test attached.",
+        "cta_label": "Choose a pack",
+        "note": "Specifications are provided by the manufacturer. The listing says the material is non-irritating and free from harmful chemicals. That is the supplier’s statement.",
+        "product_image_index": 4,
+        "image_alt": "A hand holding a black mesh mitt with a yellow tab beside a fluffy white and gray cat",
+        "padding_top": 48,
+        "padding_bottom": 48
+      },
+      "blocks": [
+        {"type": "stat", "settings": {"value": "1, 2, or 3", "label": "pieces in the options"}},
+        {"type": "stat", "settings": {"value": "Medium", "label": "listed stickiness"}},
+        {"type": "stat", "settings": {"value": "Curved", "label": "listed grip shape"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "background-1",
+        "specs_heading": "What the listing states",
+        "footnote": "No width, length, or wash method is printed.",
+        "notes_heading": "What the photos add",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "spec", "settings": {"label": "Grip", "value": "Curved handle"}},
+        {"type": "spec", "settings": {"label": "Stickiness", "value": "Medium"}},
+        {"type": "spec", "settings": {"label": "Pets named", "value": "Cats, dogs, and other pets"}},
+        {"type": "spec", "settings": {"label": "Packs", "value": "1, 2, or 3"}},
+        {"type": "spec", "settings": {"label": "Packing list", "value": "Gloves matching the pack"}},
+        {"type": "spec", "settings": {"label": "Care line", "value": "Reusable and washable"}},
+        {"type": "note", "settings": {"text": "Photos show a black mitt with a mesh face and a yellow tab. One photo says two-way bristles and that it does not hurt the skin. Another set of photos is labeled before and after on clothing and a sofa. Those labels are on the images, not a measured test."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "accent-2",
+        "image_position": "right",
+        "eyebrow": "On the product photo",
+        "heading": "The mitt is black, with a yellow tab on the strap.",
+        "text": "The clearest product photos put the mitt on a hand next to a cat. A wider photo prints two-way brushing and lists hair removal, soft material, and a line that it does not hurt the skin. The listing separately says the tool uses static electricity and is medium sticky. No size chart is included.",
+        "cta_label": "Compare the three packs",
+        "product_image_index": 0,
+        "image_alt": "Black oval mitt with a mesh face and a yellow label, shown on a stone surface with a small cat at the edge",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "bullet", "settings": {"text": "Mesh face visible on the mitt"}},
+        {"type": "bullet", "settings": {"text": "Yellow tab on the strap"}},
+        {"type": "bullet", "settings": {"text": "Pack count is the only option"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "inverse",
+        "faq_heading": "Mitt questions",
+        "cta_scheme": "background-2",
+        "cta_heading": "One mitt, or a pack of two or three.",
+        "cta_text": "The listing names a curved handle and medium stickiness. Photos show the black mitt and yellow tab.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Choose a pack",
+        "padding_top": 56,
+        "padding_bottom": 64
+      },
+      "blocks": [
+        {"type": "faq", "settings": {"question": "How many are in each option?", "answer": "<p>The options are 1 piece, 2 pieces, and 3 pieces. The packing list matches that count.</p>"}},
+        {"type": "faq", "settings": {"question": "What does the listing say it does?", "answer": "<p>It says static electricity collects pet hair, with medium stickiness, and that it is for furniture, clothing, and carpets. It also says 99% effective. No test is attached to that figure.</p>"}},
+        {"type": "faq", "settings": {"question": "What do the photos show?", "answer": "<p>A black mesh mitt with a yellow tab, held on a hand. A photo says two-way bristles. Other photos are labeled before and after on clothes and a sofa.</p>"}},
+        {"type": "faq", "settings": {"question": "Can it be washed?", "answer": "<p>The listing says it is reusable and washable and that it keeps its stickiness. It does not give a wash method.</p>"}},
+        {"type": "policies", "settings": {"question": "How do shipping and returns work?", "answer": "For the full details, see our {shipping_policy} and {refund_policy}.", "shipping_label": "shipping policy", "refund_label": "refund policy"}}
+      ]
+    },
+    {"from_default": "related-products"}
+  ]
+}

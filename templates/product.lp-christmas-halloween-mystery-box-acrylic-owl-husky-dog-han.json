@@ -1,0 +1,547 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "title_JizAxD": {
+          "type": "title",
+          "settings": {
+            "title_size": 28,
+            "title_height": 120,
+            "text_transform": "none"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "price_style": "price",
+            "price_size": 23,
+            "badge_text_1": 13,
+            "price_first": false,
+            "badge_bg_1": "#fb7f20",
+            "badge_price_1": "#ffffff",
+            "price_size_2": 1,
+            "badge_price": "#8b8d8f",
+            "price_bold_2": false,
+            "sale_price_color": "#fb7f20",
+            "regular_price_color": "#212121",
+            "price_bold": true,
+            "badge_hide": false,
+            "taxes_hide": true,
+            "shipping_hide": true,
+            "padding_top": 4,
+            "padding_bottom": 4
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "label_style": "body",
+            "font_size": 14,
+            "font_style": "normal",
+            "swatchType": "variantImage",
+            "optionName": "Color",
+            "swatchStyle": "square-round-corners",
+            "swatchSize": 48,
+            "swatchHeight": 48,
+            "size_trigger": "none",
+            "chart_id": "Size Chart",
+            "size_page": ""
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_full_button": true,
+            "lm_main_button": "#fb7f20",
+            "lm_main_button_gr": "linear-gradient(108deg, #fb7f20, #e06810 68%)",
+            "lm_main_text": "#ffffff",
+            "lm_button_animation": "glowing",
+            "show_gift_card_recipient": true,
+            "skip_cart": false,
+            "cart_text": ""
+          }
+        },
+        "payment_WzytkV": {
+          "type": "payment",
+          "settings": {
+            "original": "custom",
+            "payment_icon": "visa,master,paypal,apple_pay,shopify-pay,google-pay",
+            "payment_content_alignment": "center"
+          }
+        },
+        "icon_with_text": {
+          "type": "icon-with-text",
+          "settings": {
+            "layout": "horizontal",
+            "color_scheme": "accent-2",
+            "icon_font_size": 11,
+            "icon_1": "box",
+            "heading_1": "<strong>FREE SHIPPING WORLDWIDE</strong>",
+            "icon_2": "return",
+            "heading_2": "<strong>14 DAY RETURNS</strong>",
+            "icon_3": "chat_bubble",
+            "heading_3": "<strong>24/7 SUPPORT</strong>"
+          }
+        },
+        "collapsible_description_J7mCJj": {
+          "type": "collapsible_description",
+          "settings": {
+            "heading": "Description",
+            "icon": "none",
+            "content": "",
+            "page": ""
+          }
+        },
+        "tab_shipping": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Shipping Policy",
+            "icon": "none",
+            "content": "<p>Shipping takes around 14 business days. All orders include tracked shipping.</p>",
+            "page": ""
+          }
+        },
+        "tab_returns": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Return Policy",
+            "icon": "none",
+            "content": "<p>Your satisfaction is our priority. You may return eligible items within 14 days of delivery. Refunds are issued within 14 days after we receive and approve your return.</p>",
+            "page": ""
+          }
+        },
+        "tab_service": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Customer Service",
+            "icon": "none",
+            "content": "<p>Need help? Our friendly team is just an email away.</p><p><a href=\"mailto:petova.global@gmail.com\">petova.global@gmail.com</a></p>",
+            "page": ""
+          }
+        },
+        "pl_badge": {
+          "type": "text",
+          "settings": {
+            "text": "Mystery pick · One acrylic ornament · Flat style",
+            "text_style": "body"
+          }
+        },
+        "pl_benefits": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{% render 'petovaa-pl-benefits', items: 'gift|One acrylic ornament, mystery design;;layers|Flat acrylic, injection molded;;paw|Owl and husky motifs listed;;moon|Christmas and Halloween themes;;pin|Hangs on a tree, bag, or mirror;;puzzle|106 designs, you receive one' %}"
+          }
+        }
+      },
+      "block_order": [
+        "title_JizAxD",
+        "pl_badge",
+        "pl_benefits",
+        "price",
+        "variant_picker",
+        "buy_buttons",
+        "payment_WzytkV",
+        "icon_with_text",
+        "collapsible_description_J7mCJj",
+        "tab_shipping",
+        "tab_returns",
+        "tab_service"
+      ],
+      "custom_css": [],
+      "settings": {
+        "enable_sticky_info": true,
+        "show_feature_media": true,
+        "color_scheme": "",
+        "show_container": false,
+        "container_radius": 10,
+        "container_padding": 30,
+        "container_color": "#ffffff",
+        "container_border_color": "#87725d",
+        "container_text": "",
+        "container_text_bg": "#212121",
+        "container_text_txt": "#ffffff",
+        "show_container_mb": false,
+        "container_padding_mb": 20,
+        "container_radius_mb": 8,
+        "container_color_mb": "#ffffff",
+        "container_border_color_mb": "#87725d",
+        "media_size": "medium",
+        "constrain_to_viewport": false,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail",
+        "thumbnail_size": 70,
+        "thumbnail_radius": 4,
+        "media_position": "left",
+        "image_zoom": "none",
+        "mobile_thumbnails": "show",
+        "show_full_image": true,
+        "first_image_size": 100,
+        "second_image_size": 0,
+        "hide_variants": true,
+        "enable_video_looping": true,
+        "padding_top": 8,
+        "padding_bottom": 76,
+        "padding_top_mb": 0,
+        "padding_bottom_mb": 36
+      }
+    },
+    "pl_01_hero": {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "background-2",
+        "eyebrow": "Hanging ornament",
+        "heading": "One flat ornament, design not chosen.",
+        "text": "The listing is a mystery hanging piece: one acrylic ornament, described as a 2D flat owl or husky, from 106 designs. You do not pick the figure. The packing list is a single ornament. The only variant is labeled Flat / 36, and the listing does not say what 36 means.",
+        "cta_label": "See what is included",
+        "note": "Specifications are provided by the manufacturer. Photos on this page show illustrated dog calendar boxes, not a single acrylic owl.",
+        "product_image_index": 1,
+        "image_alt": "Blue box labeled advent calendar with a husky in a scarf, beside many illustrated husky figures in winter clothes on snow",
+        "padding_top": 64,
+        "padding_bottom": 64
+      },
+      "blocks": {
+        "stat_1": {
+          "type": "stat",
+          "settings": {
+            "value": "1 piece",
+            "label": "listed in the box"
+          }
+        },
+        "stat_2": {
+          "type": "stat",
+          "settings": {
+            "value": "106",
+            "label": "designs in the series"
+          }
+        },
+        "stat_3": {
+          "type": "stat",
+          "settings": {
+            "value": "Acrylic",
+            "label": "listed material"
+          }
+        }
+      },
+      "block_order": [
+        "stat_1",
+        "stat_2",
+        "stat_3"
+      ]
+    },
+    "pl_02_image_text": {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "scheme-c8c05c75-1914-4148-9446-95aa92ade006",
+        "image_position": "right",
+        "eyebrow": "About the photos",
+        "heading": "The pictures are not the packing list.",
+        "text": "Gallery photos show boxed advent-calendar art with many dressed dogs, including Pomeranians and huskies. The written listing instead says you receive one flat acrylic hanging ornament, with owl and husky motifs. Treat the photos as series artwork, not as a count of what arrives.",
+        "cta_label": "Read the packing list",
+        "product_image_index": 0,
+        "image_alt": "Illustrated box with a Pomeranian in a blue scarf and rows of small dressed Pomeranian figures beside it",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": {
+        "bullet_1": {
+          "type": "bullet",
+          "settings": {
+            "text": "Packing list: acrylic ornament x 1"
+          }
+        },
+        "bullet_2": {
+          "type": "bullet",
+          "settings": {
+            "text": "Style listed as 2D flat"
+          }
+        },
+        "bullet_3": {
+          "type": "bullet",
+          "settings": {
+            "text": "No owl is visible in these photos"
+          }
+        }
+      },
+      "block_order": [
+        "bullet_1",
+        "bullet_2",
+        "bullet_3"
+      ]
+    },
+    "pl_03_specs": {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "accent-2",
+        "specs_heading": "What the listing specifies",
+        "footnote": "Specifications are provided by the manufacturer. The number 36 appears only as the variant name.",
+        "notes_heading": "Before you order",
+        "padding_top": 64,
+        "padding_bottom": 64
+      },
+      "blocks": {
+        "spec_1": {
+          "type": "spec",
+          "settings": {
+            "label": "Material",
+            "value": "Acrylic"
+          }
+        },
+        "spec_2": {
+          "type": "spec",
+          "settings": {
+            "label": "Style",
+            "value": "2D flat"
+          }
+        },
+        "spec_3": {
+          "type": "spec",
+          "settings": {
+            "label": "Themes",
+            "value": "Christmas and Halloween"
+          }
+        },
+        "spec_4": {
+          "type": "spec",
+          "settings": {
+            "label": "Motifs",
+            "value": "Owl, husky dog"
+          }
+        },
+        "spec_5": {
+          "type": "spec",
+          "settings": {
+            "label": "Designs",
+            "value": "106 distinct designs; the specific one is a surprise"
+          }
+        },
+        "spec_6": {
+          "type": "spec",
+          "settings": {
+            "label": "How it is made",
+            "value": "Injection molding, described as semi-handmade and semi-mechanical"
+          }
+        },
+        "spec_7": {
+          "type": "spec",
+          "settings": {
+            "label": "Use",
+            "value": "Hanging ornament or gift; trees, car mirrors, backpacks, or home decor"
+          }
+        },
+        "spec_8": {
+          "type": "spec",
+          "settings": {
+            "label": "Variant",
+            "value": "Flat / 36"
+          }
+        },
+        "spec_9": {
+          "type": "spec",
+          "settings": {
+            "label": "In the box",
+            "value": "Acrylic ornament x 1"
+          }
+        },
+        "note_10": {
+          "type": "note",
+          "settings": {
+            "text": "You cannot choose owl versus husky, or a specific design. The listing calls that the mystery."
+          }
+        },
+        "note_11": {
+          "type": "note",
+          "settings": {
+            "text": "No size in millimeters, piece count beyond the single ornament, or hanging-hole detail is given. The variant label 36 is not explained."
+          }
+        }
+      },
+      "block_order": [
+        "spec_1",
+        "spec_2",
+        "spec_3",
+        "spec_4",
+        "spec_5",
+        "spec_6",
+        "spec_7",
+        "spec_8",
+        "spec_9",
+        "note_10",
+        "note_11"
+      ]
+    },
+    "pl_04_features": {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "color_scheme": "background-1",
+        "heading": "From the product description",
+        "columns": "3",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": {
+        "feature_1": {
+          "type": "feature",
+          "settings": {
+            "icon": "puzzle",
+            "title": "A surprise figure",
+            "text": "106 designs are listed. Checkout does not let you pick which one you get."
+          }
+        },
+        "feature_2": {
+          "type": "feature",
+          "settings": {
+            "icon": "layers",
+            "title": "Flat acrylic",
+            "text": "Described as lightweight acrylic that can hang without bending. No thickness is given."
+          }
+        },
+        "feature_3": {
+          "type": "feature",
+          "settings": {
+            "icon": "moon",
+            "title": "Two holidays",
+            "text": "The description names Christmas and Halloween motifs on the same series."
+          }
+        },
+        "feature_4": {
+          "type": "feature",
+          "settings": {
+            "icon": "paw",
+            "title": "Owl and husky",
+            "text": "Those are the motifs named in the text. The photos emphasize dressed dogs instead."
+          }
+        },
+        "feature_5": {
+          "type": "feature",
+          "settings": {
+            "icon": "pin",
+            "title": "Somewhere to hang it",
+            "text": "Listed for a tree, a car mirror, a backpack, or seasonal decor."
+          }
+        },
+        "feature_6": {
+          "type": "feature",
+          "settings": {
+            "icon": "box",
+            "title": "One in the box",
+            "text": "The packing list is a single acrylic ornament, not the full set shown in photos."
+          }
+        }
+      },
+      "block_order": [
+        "feature_1",
+        "feature_2",
+        "feature_3",
+        "feature_4",
+        "feature_5",
+        "feature_6"
+      ]
+    },
+    "pl_05_faq_cta": {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "background-1",
+        "faq_heading": "Before you order a mystery piece",
+        "cta_scheme": "inverse",
+        "cta_heading": "You get one ornament.",
+        "cta_text": "Acrylic, flat, and a surprise from the 106 designs named in the listing.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Add the mystery ornament",
+        "padding_top": 64,
+        "padding_bottom": 72
+      },
+      "blocks": {
+        "faq_1": {
+          "type": "faq",
+          "settings": {
+            "question": "Do I receive every figure in the photos?",
+            "answer": "<p>No. The packing list is one acrylic ornament. The photos show many illustrated dogs and calendar boxes.</p>"
+          }
+        },
+        "faq_2": {
+          "type": "faq",
+          "settings": {
+            "question": "Can I choose an owl or a husky?",
+            "answer": "<p>No. The listing calls it a mystery box. Motifs named in the text are owl and husky, across 106 designs.</p>"
+          }
+        },
+        "faq_3": {
+          "type": "faq",
+          "settings": {
+            "question": "What does the size 36 mean?",
+            "answer": "<p>The only variant is named Flat / 36. The description does not explain that number.</p>"
+          }
+        },
+        "faq_4": {
+          "type": "faq",
+          "settings": {
+            "question": "What is it made of?",
+            "answer": "<p>Acrylic, listed as a 2D flat design, made by injection molding.</p>"
+          }
+        },
+        "faq_5": {
+          "type": "faq",
+          "settings": {
+            "question": "Where can I hang it?",
+            "answer": "<p>The description mentions Christmas trees, car mirrors, backpacks, and seasonal home decor.</p>"
+          }
+        },
+        "policies_6": {
+          "type": "policies",
+          "settings": {
+            "question": "How do shipping and returns work?",
+            "answer": "For the full details, see our {shipping_policy} and {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      },
+      "block_order": [
+        "faq_1",
+        "faq_2",
+        "faq_3",
+        "faq_4",
+        "faq_5",
+        "policies_6"
+      ]
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "heading": "You may also like",
+        "heading_size": "h2",
+        "collection_text_alignment": "left",
+        "products_to_show": 8,
+        "columns_desktop": 4,
+        "color_scheme": "background-1",
+        "image_ratio": "adapt",
+        "image_no_crop": true,
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_quick_desc": false,
+        "quick_desc_legth": 90,
+        "quick_desc_size": 13,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    }
+  },
+  "order": [
+    "main",
+    "pl_01_hero",
+    "pl_02_image_text",
+    "pl_03_specs",
+    "pl_04_features",
+    "pl_05_faq_cta",
+    "related-products"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "handle": "nylon-small-dog-leash-with-integrated-umbrella-for-teddy-pets-waterproof-walking-gear",
+  "suffix": "lp-nylon-small-dog-leash-with-integrated-umbrella-for-teddy",
+  "url": "http://127.0.0.1:9292/products/nylon-small-dog-leash-with-integrated-umbrella-for-teddy-pets-waterproof-walking-gear?view=lp-nylon-small-dog-leash-with-integrated-umbrella-for-teddy",
+  "at": "2026-11-29T08:07:02.580Z",
+  "pass": true,
+  "issues": [
+    "note: variant id unchanged after clicking last option (may be same variant or unavailable combo)"
+  ],
+  "viewports": {
+    "desktop": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "Nylon Small Dog Leash with Integrated Umbrella for Teddy Pets Waterproof Walking Gear",
+      "h1": 1,
+      "plSections": 7,
+      "benefits": 6,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 2,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    },
+    "mobile": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "Nylon Small Dog Leash with Integrated Umbrella for Teddy Pets Waterproof Walking Gear",
+      "h1": 1,
+      "plSections": 7,
+      "benefits": 6,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 2,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    }
+  },
+  "ctaScroll": true,
+  "variantSwitch": {
+    "before": "57025326743924",
+    "after": "57025326743924",
+    "changed": false
+  },
+  "atc": "sold out - button disabled (expected for unavailable variant)"
+}

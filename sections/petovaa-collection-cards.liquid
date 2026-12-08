@@ -1,0 +1,208 @@
+{{ 'petovaa-collection-cards.css' | asset_url | stylesheet_tag }}
+
+{%- style -%}
+  .pcc-{{ section.id }} {
+    --pcc-primary: {{ section.settings.primary_color }};
+    --pcc-secondary: {{ section.settings.secondary_color }};
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round }}px;
+  }
+  @media screen and (min-width: 750px) {
+    .pcc-{{ section.id }} {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+{%- endstyle -%}
+
+{%- comment -%}
+  Scene posters are the first frame of each 3D scene, so the server HTML already
+  shows the final design while the scene loads. They are painted in the default
+  colors; with custom colors the card keeps its color background until 3D is ready.
+  Regenerate the petovaa-scene-*.webp assets if the scenes or default colors change.
+{%- endcomment -%}
+{%- liquid
+  assign primary_hex = section.settings.primary_color | append: '' | downcase
+  assign secondary_hex = section.settings.secondary_color | append: '' | downcase
+  assign show_posters = false
+  if primary_hex == '#03265c' and secondary_hex == '#fb7f20'
+    assign show_posters = true
+  endif
+-%}
+
+<div class="pcc-{{ section.id }} color-{{ section.settings.color_scheme }} gradient">
+  <petovaa-collection-cards
+    class="pcc page-width{% if show_posters %} pcc--posters{% endif %}"
+    data-primary="{{ section.settings.primary_color }}"
+    data-secondary="{{ section.settings.secondary_color }}"
+  >
+    <div class="pcc__header">
+      {%- if section.settings.kicker != blank -%}
+        <p class="pcc__kicker">{{ section.settings.kicker | escape }}</p>
+      {%- endif -%}
+      {%- if section.settings.heading != blank -%}
+        {%- liquid
+          assign heading_tag = 'h2'
+          if request.page_type == 'list-collections'
+            assign heading_tag = 'h1'
+          endif
+        -%}
+        <{{ heading_tag }} class="pcc__heading {{ section.settings.heading_size }}">{{ section.settings.heading | escape }}</{{ heading_tag }}>
+      {%- endif -%}
+      {%- if section.settings.subheading != blank -%}
+        <p class="pcc__sub">{{ section.settings.subheading | escape }}</p>
+      {%- endif -%}
+    </div>
+
+    <ul class="pcc__grid" role="list">
+      {%- for block in section.blocks -%}
+        {%- liquid
+          assign card_collection = block.settings.collection
+          assign card_title = block.settings.title | default: card_collection.title | default: 'Collection'
+          assign card_link = card_collection.url | default: block.settings.link | default: routes.all_products_collection_url
+          assign poster = 'petovaa-scene-' | append: block.settings.scene
+          assign poster_mobile = poster | append: '-mobile.webp' | asset_url
+          assign poster_tablet = poster | append: '-tablet.webp' | asset_url
+          assign poster_desktop = poster | append: '-desktop.webp' | asset_url
+          assign poster_width = 600
+          assign poster_height = 801
+          if block.settings.size == 'wide'
+            assign poster_width = 1200
+            assign poster_height = 824
+          endif
+        -%}
+        <li class="pcc__item{% if block.settings.size == 'wide' %} pcc__item--wide{% endif %}" {{ block.shopify_attributes }}>
+          <a class="pcc-card" href="{{ card_link }}" data-scene="{{ block.settings.scene }}" data-size="{{ block.settings.size }}">
+            {%- if show_posters -%}
+              <picture>
+                <source media="(min-width: 990px)" srcset="{{ poster_desktop }}">
+                <source media="(min-width: 750px)" srcset="{{ poster_tablet }}">
+                <img
+                  class="pcc-card__still"
+                  src="{{ poster_mobile }}"
+                  width="{{ poster_width }}"
+                  height="{{ poster_height }}"
+                  alt=""
+                  onerror="this.style.visibility='hidden'"
+                >
+              </picture>
+            {%- endif -%}
+            <canvas class="pcc-card__canvas" aria-hidden="true"></canvas>
+            <span class="pcc-card__finish" aria-hidden="true"></span>
+            <span class="pcc-card__copy">
+              <span class="pcc-card__text">
+                <span class="pcc-card__title">{{ card_title | escape }}</span>
+                {%- if section.settings.show_count and card_collection != blank -%}
+                  <span class="pcc-card__count">
+                    {{- card_collection.all_products_count }}
+                    {% if card_collection.all_products_count == 1 %}product{% else %}products{% endif -%}
+                  </span>
+                {%- endif -%}
+              </span>
+              <span class="pcc-card__arrow" aria-hidden="true">
+                <svg viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </span>
+          </a>
+        </li>
+      {%- endfor -%}
+    </ul>
+
+    {%- if section.settings.show_view_all -%}
+      <div class="pcc__footer">
+        <a href="{{ routes.collections_url }}" class="pcc__all">
+          {{ section.settings.view_all_label | escape }}
+          <span aria-hidden="true">→</span>
+        </a>
+      </div>
+    {%- endif -%}
+  </petovaa-collection-cards>
+</div>
+
+<script type="module" src="{{ 'petovaa-collection-cards.js' | asset_url }}"></script>
+
+{% schema %}
+{
+  "name": "Animated collections",
+  "tag": "section",
+  "class": "section",
+  "disabled_on": {
+    "groups": ["header", "footer", "custom.popup"]
+  },
+  "max_blocks": 6,
+  "settings": [
+    { "type": "text", "id": "kicker", "label": "Kicker", "default": "Shop by category" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Explore the store" },
+    {
+      "type": "select",
+      "id": "heading_size",
+      "label": "Heading size",
+      "options": [
+        { "value": "h2", "label": "Small" },
+        { "value": "h1", "label": "Medium" },
+        { "value": "h0", "label": "Large" }
+      ],
+      "default": "h1"
+    },
+    { "type": "text", "id": "subheading", "label": "Subheading" },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "background-1" },
+    { "type": "color", "id": "primary_color", "label": "Primary color", "default": "#03265c" },
+    { "type": "color", "id": "secondary_color", "label": "Secondary color", "default": "#fb7f20" },
+    { "type": "checkbox", "id": "show_count", "label": "Show product count", "default": true },
+    { "type": "checkbox", "id": "show_view_all", "label": "Show view all link", "default": true },
+    { "type": "text", "id": "view_all_label", "label": "View all label", "default": "View All Collections" },
+    { "type": "header", "content": "Padding" },
+    { "type": "range", "id": "padding_top", "label": "Top padding", "min": 0, "max": 100, "step": 4, "unit": "px", "default": 56 },
+    { "type": "range", "id": "padding_bottom", "label": "Bottom padding", "min": 0, "max": 100, "step": 4, "unit": "px", "default": 56 }
+  ],
+  "blocks": [
+    {
+      "type": "card",
+      "name": "Collection card",
+      "settings": [
+        { "type": "collection", "id": "collection", "label": "Collection" },
+        { "type": "text", "id": "title", "label": "Title override" },
+        {
+          "type": "select",
+          "id": "scene",
+          "label": "3D scene",
+          "options": [
+            { "value": "toys", "label": "Toys" },
+            { "value": "grooming", "label": "Grooming and health" },
+            { "value": "feeding", "label": "Feeding" },
+            { "value": "beds", "label": "Beds and accessories" },
+            { "value": "bestsellers", "label": "Best sellers" },
+            { "value": "new", "label": "New arrivals" }
+          ],
+          "default": "toys"
+        },
+        {
+          "type": "select",
+          "id": "size",
+          "label": "Card size",
+          "options": [
+            { "value": "standard", "label": "Standard" },
+            { "value": "wide", "label": "Wide" }
+          ],
+          "default": "standard"
+        },
+        { "type": "image_picker", "id": "image", "label": "Still image", "info": "Not shown on the storefront. A preview of the 3D scene is used while it loads, so visitors never see a different design." },
+        { "type": "url", "id": "link", "label": "Custom link", "info": "Used if no collection is selected." }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Animated collections",
+      "blocks": [
+        { "type": "card", "settings": { "scene": "toys" } },
+        { "type": "card", "settings": { "scene": "grooming" } },
+        { "type": "card", "settings": { "scene": "feeding" } },
+        { "type": "card", "settings": { "scene": "beds" } },
+        { "type": "card", "settings": { "scene": "bestsellers", "size": "wide" } },
+        { "type": "card", "settings": { "scene": "new", "size": "wide" } }
+      ]
+    }
+  ]
+}
+{% endschema %}

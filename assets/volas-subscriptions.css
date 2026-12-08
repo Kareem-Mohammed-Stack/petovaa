@@ -1,0 +1,179 @@
+.shopify_subscriptions_app_container {
+  --volas-purple: #fb7f20;
+  --volas-cyan: #03265c;
+  --volas-ink: #03265c;
+  --volas-muted: #5c5c6b;
+  --volas-line: #fed7aa;
+  --volas-wash: linear-gradient(108deg, rgba(251, 127, 32, 0.08), rgba(3, 38, 92, 0.05));
+  width: 100%;
+  margin: 0.4rem 0 1.6rem;
+  font-family: inherit;
+}
+
+.shopify_subscriptions_app_container .shopify_subscriptions_fieldset {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+
+.shopify_subscriptions_app_container .plan_card {
+  border: 0 !important;
+  background: transparent !important;
+  border-radius: 0 !important;
+  color: var(--volas-ink) !important;
+  overflow: visible;
+}
+
+.shopify_subscriptions_app_container .subscription_group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  margin: 0 0 0.8rem !important;
+  padding: 1.4rem 1.5rem !important;
+  border: 1.5px solid var(--volas-line) !important;
+  border-radius: 14px !important;
+  background: #fff;
+  color: var(--volas-ink);
+  cursor: pointer;
+  transition: border-color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.shopify_subscriptions_app_container .subscription_group:last-child {
+  margin-bottom: 0 !important;
+}
+
+.shopify_subscriptions_app_container .subscription_group:hover {
+  border-color: #c9b4de !important;
+}
+
+.shopify_subscriptions_app_container .subscription_group:not(.is-selected):not(:has(input:checked)) {
+  border-color: var(--volas-line) !important;
+  background: #fff;
+  box-shadow: none;
+}
+
+.shopify_subscriptions_app_container .subscription_group:has(input:checked),
+.shopify_subscriptions_app_container .subscription_group.is-selected {
+  border: 1.5px solid var(--volas-purple) !important;
+  background: var(--volas-wash);
+  box-shadow: 0 0 0 1px var(--volas-purple);
+}
+
+.shopify_subscriptions_app_container .title_and_price_wrapper {
+  align-items: center;
+}
+
+.shopify_subscriptions_app_container .group_name,
+.shopify_subscriptions_app_container .group_name_with_radio_button .group_name {
+  margin: 0 0 0.2rem;
+  color: var(--volas-purple);
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  pointer-events: none;
+}
+
+.shopify_subscriptions_app_container .one_time_purchase_option_app_block span,
+.shopify_subscriptions_app_container .group_list_item span {
+  color: var(--volas-ink);
+  font-size: 1.5rem;
+  font-weight: 650;
+  line-height: 1.35;
+}
+
+.shopify_subscriptions_app_container .group_list {
+  margin: 0;
+  padding: 0;
+}
+
+.shopify_subscriptions_app_container .group_list_item {
+  align-items: center;
+  margin: 0;
+  cursor: pointer;
+}
+
+.shopify_subscriptions_app_container .custom_radio_button {
+  position: relative;
+  cursor: pointer;
+}
+
+.shopify_subscriptions_app_container .custom_radio_button::before {
+  width: 1.8rem !important;
+  height: 1.8rem !important;
+  margin-right: 1rem !important;
+  margin-top: 0 !important;
+  border: 2px solid #c9b4de !important;
+  border-radius: 50% !important;
+  background: #fff !important;
+  box-shadow: none !important;
+  flex-shrink: 0;
+}
+
+.shopify_subscriptions_app_container .custom_radio_button:has(input:checked)::before,
+.shopify_subscriptions_app_container .subscription_group.is-selected .custom_radio_button::before {
+  border-color: var(--volas-purple) !important;
+  background: linear-gradient(108deg, var(--volas-cyan), var(--volas-purple) 68%) padding-box,
+    linear-gradient(108deg, var(--volas-cyan), var(--volas-purple) 68%) border-box !important;
+  box-shadow: inset 0 0 0 3px #fff !important;
+}
+
+.shopify_subscriptions_app_container input[type='radio'] {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 1.8rem;
+  height: 1.8rem;
+  margin: 0 1rem 0 0;
+  flex-shrink: 0;
+  border: 2px solid #c9b4de;
+  border-radius: 50%;
+  background: #fff;
+  accent-color: var(--volas-purple);
+  cursor: pointer;
+  position: relative;
+}
+
+.shopify_subscriptions_app_container .custom_radio_button input[type='radio'] {
+  pointer-events: none;
+}
+
+.shopify_subscriptions_app_container input[type='radio']:checked {
+  border-color: var(--volas-purple);
+  background: #fff;
+}
+
+.shopify_subscriptions_app_container input[type='radio']:checked::after {
+  content: '';
+  position: absolute;
+  inset: 3px;
+  border-radius: 50%;
+  background: linear-gradient(108deg, var(--volas-cyan), var(--volas-purple) 68%);
+}
+
+.shopify_subscriptions_app_container input[type='radio']:focus-visible {
+  outline: 2px solid var(--volas-cyan);
+  outline-offset: 3px;
+}
+
+.shopify_subscriptions_app_container .group_dropdown {
+  border: 1px solid var(--volas-line);
+  border-radius: 10px;
+  background-color: #fff;
+  color: var(--volas-ink);
+  font-size: 1.4rem;
+}
+
+.shopify_subscriptions_app_container .shopify_subscriptions_app_policy {
+  margin: 1rem 0 0;
+  color: var(--volas-muted);
+  font-size: 1.3rem;
+  line-height: 1.5;
+}
+
+.shopify_subscriptions_app_container .shopify_subscriptions_app_policy a,
+.shopify_subscriptions_app_container #shopify-subscription-policy-button {
+  color: var(--volas-purple);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}

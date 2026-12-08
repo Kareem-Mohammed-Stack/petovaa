@@ -1,0 +1,33 @@
+
+## petovaa-pl-faq-cta  (max_blocks: -)
+  settings: faq_scheme:color_scheme, faq_heading:text, cta_scheme:color_scheme, cta_heading:text, cta_text:textarea, show_price:checkbox, price_prefix:text, cta_label:text, padding_top:range[0-140/4], padding_bottom:range[0-140/4]
+  block "faq": question:text, answer:richtext
+  block "policies": question:text, answer:textarea, shipping_label:text, refund_label:text
+
+## petovaa-pl-features  (max_blocks: -)
+  settings: color_scheme:color_scheme, eyebrow:text, heading:text, text:textarea, columns:select[2|3|4], padding_top:range[0-140/4], padding_bottom:range[0-140/4]
+  block "feature": icon:text, title:text, text:textarea
+
+## petovaa-pl-hero  (max_blocks: 4)
+  settings: color_scheme:color_scheme, eyebrow:text, heading:text, text:textarea, cta_label:text, note:text, product_image_index:number, image:image_picker, image_alt:text, padding_top:range[0-140/4], padding_bottom:range[0-140/4]
+  block "stat": value:text, label:text
+
+## petovaa-pl-image-text  (max_blocks: -)
+  settings: color_scheme:color_scheme, image_position:select[left|right], eyebrow:text, heading:text, text:textarea, cta_label:text, product_image_index:number, image:image_picker, image_alt:text, padding_top:range[0-140/4], padding_bottom:range[0-140/4]
+  block "bullet": text:text
+
+## petovaa-pl-specs  (max_blocks: -)
+  settings: color_scheme:color_scheme, specs_heading:text, footnote:text, notes_heading:text, padding_top:range[0-140/4], padding_bottom:range[0-140/4]
+  block "spec": label:text, value:text
+  block "note": text:textarea
+
+## petovaa-pl-steps  (max_blocks: 4)
+  settings: color_scheme:color_scheme, eyebrow:text, heading:text, padding_top:range[0-140/4], padding_bottom:range[0-140/4]
+  block "step": title:text, text:textarea
+
+## petovaa-pl-videos  (max_blocks: 6)
+  settings: color_scheme:color_scheme, eyebrow:text, heading:text, vertical:checkbox, padding_top:range[0-140/4], padding_bottom:range[0-140/4]
+  block "video": title:text, source:text, caption:text, video_url:video_url, tiktok_url:text, video:video, cover:image_picker, upload_date:text
+
+color schemes: background-1, background-2, inverse, accent-1, accent-2, scheme-15ab6c1a-5144-4b7d-a402-482fa31b8c04, scheme-64a2b88c-c634-4339-8359-e0e748086a7e, scheme-ad51283d-6044-441e-b8ec-b4441c2da21b, scheme-a5804aff-65ef-4d98-9b3d-fee032a22621, scheme-c8c05c75-1914-4148-9446-95aa92ade006
+icons: battery zap remote target paw heart leaf droplet wind sun moon snowflake thermometer ruler weight clock refresh hand sparkles feather bowl bed scissors brush light pin bell gift volume layers check recycle box smile eye umbrella move shield wash home travel bone ball tooth puzzle grip

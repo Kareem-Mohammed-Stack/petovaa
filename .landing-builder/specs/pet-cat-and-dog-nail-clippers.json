@@ -1,0 +1,116 @@
+{
+  "handle": "pet-cat-and-dog-nail-clippers",
+  "suffix": "lp-pet-cat-and-dog-nail-clippers",
+  "badge": "Blue or pink · Small or large",
+  "benefits": [
+    ["scissors", "Stainless blade, ABS handles"],
+    ["ruler", "Small 14 cm or large 17 cm"],
+    ["layers", "Blue or pink handles"],
+    ["box", "Box set or blister pack"],
+    ["paw", "Listed for cats and dogs"],
+    ["grip", "File shown with the clipper"]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "scheme-c8c05c75-1914-4148-9446-95aa92ade006",
+        "eyebrow": "Nail clippers",
+        "heading": "Small or large, blue or pink.",
+        "text": "A stainless blade on an ABS handle, in blue or pink. Small is listed for cats and small dogs. Large is listed for medium and large dogs. Each option is a box set or a blister pack. Photos also show a separate nail file.",
+        "cta_label": "Choose size and color",
+        "note": "Specifications are provided by the manufacturer. Lengths below are printed on the size-chart photos.",
+        "product_image_index": 1,
+        "image_alt": "Close-up of blue and pink pet nail clippers with steel blades and a coiled spring, next to a long-haired gray cat",
+        "padding_top": 64,
+        "padding_bottom": 64
+      },
+      "blocks": [
+        {"type": "stat", "settings": {"value": "2 sizes", "label": "14 cm and 17 cm"}},
+        {"type": "stat", "settings": {"value": "2 colors", "label": "blue or pink"}},
+        {"type": "stat", "settings": {"value": "1 clipper", "label": "in the packing list"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "accent-2",
+        "specs_heading": "Sizes on the chart photos",
+        "footnote": "Lengths and the 4 kg lines are printed on the product size charts. The description’s size guide is listed beside them.",
+        "notes_heading": "Packaging",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "spec", "settings": {"label": "Small", "value": "14 cm long, 6.5 cm wide on the chart"}},
+        {"type": "spec", "settings": {"label": "Small pets", "value": "Listing: cats and small dogs. Chart: about 4 kg."}},
+        {"type": "spec", "settings": {"label": "Large", "value": "17 cm long, 6.5 cm wide on the chart"}},
+        {"type": "spec", "settings": {"label": "Large pets", "value": "Listing: medium and large dogs. Chart: above 4 kg."}},
+        {"type": "spec", "settings": {"label": "Colors", "value": "Blue, pink"}},
+        {"type": "spec", "settings": {"label": "Pack", "value": "Box set or blister, by option"}},
+        {"type": "spec", "settings": {"label": "Materials", "value": "Stainless steel blade, ABS handle"}},
+        {"type": "spec", "settings": {"label": "In the list", "value": "1 pet nail clipper"}},
+        {"type": "note", "settings": {"text": "The description calls the file built-in. The size-chart photos show a separate file next to the clipper and say a file is included."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "background-1",
+        "image_position": "left",
+        "eyebrow": "The large chart",
+        "heading": "The large clipper is marked 17 cm.",
+        "text": "The blue large chart prints 17 cm for the length and 6.5 cm across the handle, with a line about pets above 4 kg. A pink file is drawn beside the clipper. The small charts use the same layout at 14 cm.",
+        "cta_label": "Compare small and large",
+        "product_image_index": 6,
+        "image_alt": "Blue and white nail clipper marked 17 cm by 6.5 cm, with a blue nail file beside it on a size chart",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "bullet", "settings": {"text": "Large chart: 17 cm by 6.5 cm"}},
+        {"type": "bullet", "settings": {"text": "Small chart: 14 cm by 6.5 cm"}},
+        {"type": "bullet", "settings": {"text": "File pictured next to the clipper"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-steps",
+      "settings": {
+        "color_scheme": "inverse",
+        "eyebrow": "Before a trim",
+        "heading": "Match the size, then clip a little.",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "step", "settings": {"title": "Pick small or large", "text": "Small is listed for cats and small dogs. Large is listed for medium and large dogs."}},
+        {"type": "step", "settings": {"title": "Pick the pack", "text": "Each color and size comes as a set or a blister pack."}},
+        {"type": "step", "settings": {"title": "Use the curved blade", "text": "The listing describes curved blades and an ABS handle. Photos show a spring between the handles."}},
+        {"type": "step", "settings": {"title": "Finish with the file", "text": "The description says the file is for smoothing the nail after the cut. If you are unsure where to cut, ask a groomer or vet."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "background-1",
+        "faq_heading": "Clipper questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "Eight ways to order the same clipper.",
+        "cta_text": "Blue or pink, small or large, box set or blister.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Choose a clipper",
+        "padding_top": 64,
+        "padding_bottom": 72
+      },
+      "blocks": [
+        {"type": "faq", "settings": {"question": "What is the difference between small and large?", "answer": "<p>The charts mark small at 14 cm and large at 17 cm. Both are 6.5 cm wide. The description assigns small to cats and small dogs, and large to medium and large dogs.</p>"}},
+        {"type": "faq", "settings": {"question": "What do set and blister mean?", "answer": "<p>Each color and size is offered as a set or a blister pack. The packing list for the product is one nail clipper. Photos also show a nail file.</p>"}},
+        {"type": "faq", "settings": {"question": "What is it made of?", "answer": "<p>The listing says a stainless steel blade and an ABS plastic handle.</p>"}},
+        {"type": "faq", "settings": {"question": "Which pets are listed?", "answer": "<p>Cats and dogs in the size guide. The overview also mentions rabbits and other small animals.</p>"}},
+        {"type": "policies", "settings": {"question": "How do shipping and returns work?", "answer": "For the full details, see our {shipping_policy} and {refund_policy}.", "shipping_label": "shipping policy", "refund_label": "refund policy"}}
+      ]
+    },
+    {"from_default": "related-products"}
+  ]
+}

@@ -1,0 +1,109 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "petovaa-collection-cards",
+      "blocks": {
+        "cat_pet_toys": {
+          "type": "card",
+          "settings": {
+            "collection": "pet-toys",
+            "title": "",
+            "scene": "toys",
+            "size": "standard",
+            "image": "shopify://shop_images/75ac5265-c0ea-404d-90ab-e5e61741fbc7.jpg",
+            "link": ""
+          }
+        },
+        "cat_grooming_health": {
+          "type": "card",
+          "settings": {
+            "collection": "grooming-health",
+            "title": "",
+            "scene": "grooming",
+            "size": "standard",
+            "image": "shopify://shop_images/15f1232a-d990-49fb-be17-46f21ea13a7b.webp",
+            "link": ""
+          }
+        },
+        "cat_feeding_supplies": {
+          "type": "card",
+          "settings": {
+            "collection": "feeding-supplies",
+            "title": "",
+            "scene": "feeding",
+            "size": "standard",
+            "image": "shopify://shop_images/77b8de66-deff-499a-bb1a-b58236b1c459.jpg",
+            "link": ""
+          }
+        },
+        "cat_beds_accessories": {
+          "type": "card",
+          "settings": {
+            "collection": "beds-accessories",
+            "title": "",
+            "scene": "beds",
+            "size": "standard",
+            "image": "shopify://shop_images/85be0e95-43d7-487f-bb46-f6014d3ac33e.jpg",
+            "link": ""
+          }
+        },
+        "cat_bestsellers": {
+          "type": "card",
+          "settings": {
+            "collection": "best-sellers",
+            "title": "",
+            "scene": "bestsellers",
+            "size": "wide",
+            "image": "shopify://shop_images/ab3a0ffa-404f-42df-86d8-82ea0e8aee36.png",
+            "link": ""
+          }
+        },
+        "cat_new": {
+          "type": "card",
+          "settings": {
+            "collection": "new-arrivals",
+            "title": "",
+            "scene": "new",
+            "size": "wide",
+            "image": "shopify://shop_images/e70143c1-a746-41d4-96af-e0061c0be0ec.jpg",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "cat_pet_toys",
+        "cat_grooming_health",
+        "cat_feeding_supplies",
+        "cat_beds_accessories",
+        "cat_bestsellers",
+        "cat_new"
+      ],
+      "settings": {
+        "kicker": "Shop by category",
+        "heading": "Collections",
+        "heading_size": "h1",
+        "subheading": "Toys, grooming, feeding, and comfort essentials for your pets.",
+        "color_scheme": "background-1",
+        "primary_color": "#03265c",
+        "secondary_color": "#fb7f20",
+        "show_count": true,
+        "show_view_all": false,
+        "view_all_label": "View All Collections",
+        "padding_top": 56,
+        "padding_bottom": 56
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

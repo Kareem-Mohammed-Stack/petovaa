@@ -1,0 +1,99 @@
+{
+  "handle": "sollora-silicone-pet-licking-slow-feeder-pad",
+  "suffix": "lp-sollora-silicone-pet-licking-slow-feeder-pad",
+  "badge": "Silicone pad · Suction base",
+  "benefits": [
+    ["bowl", "Square silicone lick pad"],
+    ["layers", "Honeycomb, bones, waves, scales"],
+    ["grip", "Listing says suction base"],
+    ["wash", "Photo says rinse with water"],
+    ["bone", "One zone of bone-shaped nubs"],
+    ["droplet", "Listing: food-grade silicone"]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "accent-2",
+        "eyebrow": "Lick pad",
+        "heading": "A square pad split into textured zones.",
+        "text": "The listing calls this a reusable food-grade silicone lick pad with a suction base, for treats or a meal. The product photo is light blue and shows four patterned areas: honeycomb, bone shapes, small scales, and waves. A caption on another photo says three compartments. Checkout is a single variant, with no color menu, even though a collage shows purple, gray, orange, and green pads.",
+        "cta_label": "See the pad",
+        "note": "Specifications are provided by the manufacturer. Food in the photos is not listed as included.",
+        "product_image_index": 0,
+        "image_alt": "Light blue square silicone pad with honeycomb, bone, scale, and wave textures, standing on an orange platform",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "stat", "settings": {"value": "4 zones", "label": "patterns on the blue pad"}},
+        {"type": "stat", "settings": {"value": "1 variant", "label": "no color menu"}},
+        {"type": "stat", "settings": {"value": "Suction", "label": "listed on the base"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "background-1",
+        "image_position": "left",
+        "eyebrow": "On the collage",
+        "heading": "Suction cups on the back, food in the wells.",
+        "text": "One photo shows round suction cups on the underside while water runs over an orange pad. The same collage puts a white spread in two areas of a blue pad and kibble in the other areas. Those foods are pictured only. The listing says the pad is for treats and mealtime and that it rinses clean.",
+        "cta_label": "Look at the textures",
+        "product_image_index": 0,
+        "image_alt": "Light blue square lick pad with a raised rim and four different surface patterns",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "bullet", "settings": {"text": "Suction cups shown on the back"}},
+        {"type": "bullet", "settings": {"text": "Photo: rinse with clean water"}},
+        {"type": "bullet", "settings": {"text": "Extra colors are not options"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "scheme-c8c05c75-1914-4148-9446-95aa92ade006",
+        "specs_heading": "What the listing states",
+        "footnote": "No length, width, or milliliter capacity is given.",
+        "notes_heading": "Caption versus the pad",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "spec", "settings": {"label": "Material", "value": "Food-grade silicone, per the listing"}},
+        {"type": "spec", "settings": {"label": "Base", "value": "Suction; cups visible in a photo"}},
+        {"type": "spec", "settings": {"label": "Use listed", "value": "Treats and mealtime"}},
+        {"type": "spec", "settings": {"label": "Care", "value": "Listing says easy to clean and reusable"}},
+        {"type": "spec", "settings": {"label": "Patterns shown", "value": "Honeycomb, bones, scales, waves"}},
+        {"type": "spec", "settings": {"label": "Options", "value": "One variant"}},
+        {"type": "note", "settings": {"text": "A photo headline says three compartments and “better nutrition.” The blue pad in that photo is divided into four patterned areas. Nutrition claims are not repeated here."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "inverse",
+        "faq_heading": "Pad questions",
+        "cta_scheme": "background-2",
+        "cta_heading": "One silicone lick pad.",
+        "cta_text": "Four textures on the blue pad in the main photo. No color or size to choose.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "View the pad",
+        "padding_top": 56,
+        "padding_bottom": 68
+      },
+      "blocks": [
+        {"type": "faq", "settings": {"question": "Can I pick a color?", "answer": "<p>No. There is one variant. A collage shows purple, gray, orange, green, and blue pads. Those colors are not separate options.</p>"}},
+        {"type": "faq", "settings": {"question": "What textures are on the pad?", "answer": "<p>The blue product photo shows honeycomb, bone-shaped nubs, small scales, and waves. A caption says three compartments.</p>"}},
+        {"type": "faq", "settings": {"question": "How does the photo say to clean it?", "answer": "<p>Rinse with clean water. The listing says it is easy to clean and reusable. No dishwasher line is written.</p>"}},
+        {"type": "faq", "settings": {"question": "Does food come with it?", "answer": "<p>No packing list includes food. Photos show a spread and kibble sitting in the wells.</p>"}},
+        {"type": "policies", "settings": {"question": "How do shipping and returns work?", "answer": "For the full details, see our {shipping_policy} and {refund_policy}.", "shipping_label": "shipping policy", "refund_label": "refund policy"}}
+      ]
+    },
+    {"from_default": "product-landing-images"},
+    {"from_default": "related-products"}
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "handle": "sollora-pet-dog-rear-leg-injury-recovery-support-harness",
+  "suffix": "lp-sollora-pet-dog-rear-leg-injury-recovery-support-harness",
+  "badge": "Rear sling · Handle on top",
+  "benefits": [
+    ["hand", "Handle above the rear sling"],
+    ["layers", "Photo prints 0.6 inch pad"],
+    ["shield", "Reflective strip on a photo"],
+    ["grip", "Listing says adjustable fit"],
+    ["box", "Photo shows a storage bag"],
+    ["paw", "Listing: denim and webbing"]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "inverse",
+        "eyebrow": "Rear support sling",
+        "heading": "A belly sling with a handle you hold.",
+        "text": "Photos show a black sling under a dog’s belly, with two straps rising to a handle. The listing says the materials are denim and elastic webbing, and that the fit is adjustable. It also uses the words recovery and mobility support. This page describes the sling. It does not claim the product treats an injury. Ask your vet before you use a support sling.",
+        "cta_label": "See the sling",
+        "note": "Specifications are provided by the manufacturer. Check with your vet before using a mobility sling.",
+        "product_image_index": 0,
+        "image_alt": "Golden retriever standing with a black belly sling and two straps meeting in a handle above its back",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "stat", "settings": {"value": "0.6 in", "label": "pad thickness on a photo"}},
+        {"type": "stat", "settings": {"value": "1 size", "label": "no chart at checkout"}},
+        {"type": "stat", "settings": {"value": "Handle", "label": "straps meet above"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "background-1",
+        "image_position": "left",
+        "eyebrow": "Printed on a photo",
+        "heading": "Padding, a buffer handle, and a reflective strip.",
+        "text": "A close-up photo prints 0.6 inch thick padded, buffer handle, and reflective safety strip. Another photo shows a black drawstring bag and a person holding the handle while the dog stands. Orange arrows on one image point up along the straps and up under the sling.",
+        "cta_label": "Look at the straps",
+        "product_image_index": 1,
+        "image_alt": "Side view of a golden retriever in a black sling, with orange arrows pointing up along the straps",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "bullet", "settings": {"text": "Photo: 0.6 inch thick padding"}},
+        {"type": "bullet", "settings": {"text": "Photo: reflective safety strip"}},
+        {"type": "bullet", "settings": {"text": "A drawstring bag is pictured"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "accent-2",
+        "specs_heading": "What the listing states",
+        "footnote": "The 0.6 inch figure is printed on a product photo, not in the written specs.",
+        "notes_heading": "Ask a vet first",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "spec", "settings": {"label": "Listing materials", "value": "Denim and elastic webbing"}},
+        {"type": "spec", "settings": {"label": "Fit", "value": "Listing says adjustable for various sizes"}},
+        {"type": "spec", "settings": {"label": "Checkout", "value": "One variant, no size menu"}},
+        {"type": "spec", "settings": {"label": "Photo pad", "value": "0.6 inch thick"}},
+        {"type": "spec", "settings": {"label": "Photo details", "value": "Buffer handle, reflective strip"}},
+        {"type": "spec", "settings": {"label": "Shown with", "value": "A storage bag in one photo"}},
+        {"type": "note", "settings": {"text": "A photo labels uses such as local injury, amputation, elderly assistance, and joint inflammation. Those are captions, not evidence of treatment. Check with your vet before using this sling for a dog that is injured, older, or recovering."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-steps",
+      "settings": {
+        "color_scheme": "background-2",
+        "eyebrow": "How the photos show it",
+        "heading": "Sling under the belly, handle in your hand.",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "step", "settings": {"title": "Ask your vet first", "text": "The title says injury recovery. A vet should say whether a sling is appropriate."}},
+        {"type": "step", "settings": {"title": "Set the sling under the belly", "text": "Photos place the padded band behind the ribs and in front of the hind legs."}},
+        {"type": "step", "settings": {"title": "Hold the upper handle", "text": "The two straps meet in a handle. A photo shows a person walking beside the dog."}},
+        {"type": "step", "settings": {"title": "There is no size chart", "text": "The listing says the fit is adjustable. It does not give chest, weight, or length ranges."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "scheme-15ab6c1a-5144-4b7d-a402-482fa31b8c04",
+        "faq_heading": "Sling questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "One rear support sling.",
+        "cta_text": "A handle, a padded band, and no size chart. Check with your vet before use.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "View the sling",
+        "padding_top": 56,
+        "padding_bottom": 68
+      },
+      "blocks": [
+        {"type": "faq", "settings": {"question": "What is it made of, according to the listing?", "answer": "<p>Denim and elastic webbing. Photos show a black band with light stitching and a pale inner edge. A photo prints 0.6 inch thick padded.</p>"}},
+        {"type": "faq", "settings": {"question": "Does it come in sizes?", "answer": "<p>There is one variant. The listing says the fit is adjustable for various dog sizes and does not publish a weight or measurement chart.</p>"}},
+        {"type": "faq", "settings": {"question": "What else is in the photos?", "answer": "<p>A buffer handle, a reflective strip, metal rings, and a black drawstring bag. The description does not repeat a packing list.</p>"}},
+        {"type": "faq", "settings": {"question": "Will it treat an injury?", "answer": "<p>No treatment is claimed here. The listing uses the words recovery and mobility support, and a photo names injury and joint inflammation. Ask your vet whether a sling is suitable.</p>"}},
+        {"type": "policies", "settings": {"question": "How do shipping and returns work?", "answer": "For the full details, see our {shipping_policy} and {refund_policy}.", "shipping_label": "shipping policy", "refund_label": "refund policy"}}
+      ]
+    },
+    {"from_default": "product-landing-images"},
+    {"from_default": "related-products"}
+  ]
+}

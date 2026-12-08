@@ -1,0 +1,89 @@
+{{ 'petovaa-pl.css' | asset_url | stylesheet_tag }}
+<div
+  id="pl-specs-{{ section.id }}"
+  class="pl pl-specs gradient color-{{ section.settings.color_scheme }}"
+  style="--pl-pt: {{ section.settings.padding_top }}px; --pl-pb: {{ section.settings.padding_bottom }}px;"
+>
+  <div class="pl-wrap">
+    <div class="pl-sg">
+      <div class="pl-sg__specs pl-reveal">
+        {%- if section.settings.specs_heading != blank -%}
+          <h2 class="pl-h2">{{ section.settings.specs_heading | escape }}</h2>
+        {%- endif -%}
+        <dl class="pl-dl">
+          {%- for block in section.blocks -%}
+            {%- if block.type == 'spec' -%}
+              <div class="pl-dl__row" {{ block.shopify_attributes }}>
+                <dt>{{ block.settings.label | escape }}</dt>
+                <dd>{{ block.settings.value | escape }}</dd>
+              </div>
+            {%- endif -%}
+          {%- endfor -%}
+        </dl>
+        {%- if section.settings.footnote != blank -%}
+          <p class="pl-note">{{ section.settings.footnote | escape }}</p>
+        {%- endif -%}
+      </div>
+      {%- assign note_count = 0 -%}
+      {%- for block in section.blocks -%}
+        {%- if block.type == 'note' -%}{%- assign note_count = note_count | plus: 1 -%}{%- endif -%}
+      {%- endfor -%}
+      {%- if note_count > 0 or section.settings.notes_heading != blank -%}
+        <div class="pl-gk pl-reveal">
+          {%- if section.settings.notes_heading != blank -%}
+            <h2 class="pl-h3 pl-gk__h">{{ section.settings.notes_heading | escape }}</h2>
+          {%- endif -%}
+          <ul class="pl-list">
+            {%- for block in section.blocks -%}
+              {%- if block.type == 'note' -%}
+                <li {{ block.shopify_attributes }}>{{ block.settings.text | escape }}</li>
+              {%- endif -%}
+            {%- endfor -%}
+          </ul>
+        </div>
+      {%- endif -%}
+    </div>
+  </div>
+</div>
+
+<script src="{{ 'petovaa-pl.js' | asset_url }}" defer="defer"></script>
+
+{% schema %}
+{
+  "name": "PL: Specs & good to know",
+  "tag": "section",
+  "class": "section",
+  "enabled_on": { "templates": ["product"] },
+  "settings": [
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "background-1" },
+    { "type": "text", "id": "specs_heading", "label": "Specifications heading", "default": "Specifications" },
+    { "type": "text", "id": "footnote", "label": "Specifications footnote" },
+    { "type": "text", "id": "notes_heading", "label": "Good to know heading", "default": "Good to know" },
+    { "type": "range", "id": "padding_top", "min": 0, "max": 140, "step": 4, "unit": "px", "label": "Top padding", "default": 72 },
+    { "type": "range", "id": "padding_bottom", "min": 0, "max": 140, "step": 4, "unit": "px", "label": "Bottom padding", "default": 72 }
+  ],
+  "blocks": [
+    {
+      "type": "spec",
+      "name": "Spec row",
+      "settings": [
+        { "type": "text", "id": "label", "label": "Label", "default": "Label" },
+        { "type": "text", "id": "value", "label": "Value", "default": "Value" }
+      ]
+    },
+    {
+      "type": "note",
+      "name": "Good to know item",
+      "settings": [
+        { "type": "textarea", "id": "text", "label": "Text", "default": "Write an honest expectation or tip." }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "PL: Specs & good to know",
+      "blocks": [{ "type": "spec" }, { "type": "spec" }, { "type": "note" }]
+    }
+  ]
+}
+{% endschema %}

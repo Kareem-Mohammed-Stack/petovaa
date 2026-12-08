@@ -1,0 +1,98 @@
+{
+  "handle": "pvc-water-spray-play-mat-for-pets-and-kids",
+  "suffix": "lp-pvc-water-spray-play-mat-for-pets-and-kids",
+  "badge": "PVC pad · 65 cm or 100 cm",
+  "benefits": [
+    ["droplet", "Photos show jets from the rim"],
+    ["ruler", "Options: 65 cm or 100 cm"],
+    ["layers", "Listing says thickened PVC"],
+    ["paw", "Title names pets and kids"],
+    ["box", "Packing list: one mat"],
+    ["sun", "Photo says trim nails first"]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "background-1",
+        "eyebrow": "Spray mat",
+        "heading": "A round PVC pad with water jets around the rim.",
+        "text": "The listing calls this a thickened PVC water-spray mat. Options are Pet spray mat 100 cm, Dolphin model 65 cm, and Blue 100 cm. Photos show a round blue pad with a darker floor and streams rising from the edge. A yellow fitting sits on the rim in some photos. The pack is one mat in an OPP bag. A photo says to trim pets’ nails before play.",
+        "cta_label": "Choose a mat",
+        "note": "Specifications are provided by the manufacturer. Sizes are the option names, not a separate chart.",
+        "product_image_index": 2,
+        "image_alt": "Round blue splash pad with a dark center, water jets rising from the rim, a dog jumping in the middle, and a small yellow fitting on the edge",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "stat", "settings": {"value": "100 cm", "label": "two of the options"}},
+        {"type": "stat", "settings": {"value": "65 cm", "label": "dolphin model"}},
+        {"type": "stat", "settings": {"value": "1 mat", "label": "in the packing list"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "accent-2",
+        "image_position": "right",
+        "eyebrow": "What the photos show",
+        "heading": "Jets rise from the blue ring.",
+        "text": "Several photos place dogs inside a round pad while water arcs up from the rim. One photo includes a child at the edge. Another small image shows a blue circle printed with sea animals. The listing says the mat is for indoor or outdoor use and is light to set up. It does not say a hose is in the bag.",
+        "cta_label": "Compare the three options",
+        "product_image_index": 3,
+        "image_alt": "Three dogs standing in a round blue splash pad while water sprays up from the rim",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "bullet", "settings": {"text": "Round pad, blue rim, dark center"}},
+        {"type": "bullet", "settings": {"text": "Yellow fitting visible on the rim"}},
+        {"type": "bullet", "settings": {"text": "Hose is not on the packing list"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "scheme-c8c05c75-1914-4148-9446-95aa92ade006",
+        "specs_heading": "Listed options",
+        "footnote": "The listing does not give a water pressure, jet count, or hose length.",
+        "notes_heading": "Before it is used",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "spec", "settings": {"label": "Material", "value": "Thickened PVC"}},
+        {"type": "spec", "settings": {"label": "Function", "value": "Water spray"}},
+        {"type": "spec", "settings": {"label": "Pet spray mat", "value": "100 cm"}},
+        {"type": "spec", "settings": {"label": "Dolphin model", "value": "65 cm"}},
+        {"type": "spec", "settings": {"label": "Blue", "value": "100 cm"}},
+        {"type": "spec", "settings": {"label": "Packaging", "value": "OPP bag, one mat"}},
+        {"type": "note", "settings": {"text": "A product photo says to trim pets’ nails before playing. The description also mentions sensory and motor skills. Those skill lines are not repeated here as measured results."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "inverse",
+        "faq_heading": "Mat questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "65 cm dolphin, or a 100 cm pad.",
+        "cta_text": "Three named options. The pack lists one spray mat and no hose.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Pick a size",
+        "padding_top": 56,
+        "padding_bottom": 68
+      },
+      "blocks": [
+        {"type": "faq", "settings": {"question": "What are the three options?", "answer": "<p>Pet spray mat 100 cm, Dolphin model 65 cm, and Blue 100 cm. The listing says the material is thickened PVC.</p>"}},
+        {"type": "faq", "settings": {"question": "How does the spray show up in photos?", "answer": "<p>Streams rise from the rim of a round blue pad. A small yellow fitting is visible on the edge in some photos. No hose is listed in the pack.</p>"}},
+        {"type": "faq", "settings": {"question": "Who is it for?", "answer": "<p>The title says pets and kids. Tags name cats and dogs. A photo shows dogs, and one shows a child at the edge. No age or weight limit is printed.</p>"}},
+        {"type": "faq", "settings": {"question": "What is in the bag?", "answer": "<p>One water spray mat, packed in an OPP bag. The listing says it is lightweight and can be set up indoors or outdoors.</p>"}},
+        {"type": "policies", "settings": {"question": "How do shipping and returns work?", "answer": "For the full details, see our {shipping_policy} and {refund_policy}.", "shipping_label": "shipping policy", "refund_label": "refund policy"}}
+      ]
+    },
+    {"from_default": "related-products"}
+  ]
+}

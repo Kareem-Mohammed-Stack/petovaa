@@ -1,0 +1,139 @@
+{
+  "handle": "bluetooth-gps-tracker-for-pets-and-personal-items",
+  "suffix": "lp-bluetooth-gps-tracker-for-pets-and-personal-items",
+  "badge": "9 g ABS tag · iOS and Android · Cat or dog style",
+  "benefits": [
+    ["weight", "About 9 g on a collar"],
+    ["ruler", "32 x 32 x 9 mm mini tag"],
+    ["battery", "230 mAh battery, charge cable"],
+    ["target", "Bluetooth tracking, iOS and Android"],
+    ["bell", "Tracking and anti-loss alerts"],
+    ["paw", "Cat style or dog style face"]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "background-2",
+        "eyebrow": "Collar tracker",
+        "heading": "A 9 gram tag for the collar.",
+        "text": "A round ABS locator with a metal ring, small enough to hang from a pet collar, a key ring, or a bag. The listing describes Bluetooth pairing with iOS and Android, plus GPS location tracking and anti-loss alerts.",
+        "cta_label": "Choose cat or dog style",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 4,
+        "image_alt": "Round white tracker with a metal ring and a cartoon black-and-white cat printed on the face, on a plain white background",
+        "padding_top": 68,
+        "padding_bottom": 68
+      },
+      "blocks": [
+        {"type": "stat", "settings": {"value": "9 g", "label": "listed weight"}},
+        {"type": "stat", "settings": {"value": "32 mm", "label": "square face, 9 mm thick"}},
+        {"type": "stat", "settings": {"value": "230 mAh", "label": "battery capacity"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "scheme-c8c05c75-1914-4148-9446-95aa92ade006",
+        "image_position": "right",
+        "eyebrow": "On the collar",
+        "heading": "Light enough to leave on.",
+        "text": "The tag is listed at about 9 grams, with a metal loop so it can hang from a collar the way a pet ID does. There are no physical buttons on the device.",
+        "cta_label": "See cat and dog styles",
+        "product_image_index": 1,
+        "image_alt": "Gray and white cat outdoors wearing a black paw-print collar with a round cartoon-cat tracker hanging from it",
+        "padding_top": 64,
+        "padding_bottom": 64
+      },
+      "blocks": [
+        {"type": "bullet", "settings": {"text": "Listed size 32 x 32 x 9 mm"}},
+        {"type": "bullet", "settings": {"text": "ABS body, described as durable"}},
+        {"type": "bullet", "settings": {"text": "Also listed for keys and bags"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-steps",
+      "settings": {
+        "color_scheme": "inverse",
+        "eyebrow": "Setup",
+        "heading": "Charge, pair, clip on.",
+        "padding_top": 64,
+        "padding_bottom": 64
+      },
+      "blocks": [
+        {"type": "step", "settings": {"title": "Charge the tag", "text": "Use the charging cable that comes in the box. Battery capacity is listed as 230 mAh."}},
+        {"type": "step", "settings": {"title": "Pair with your phone", "text": "The listing says it connects over Bluetooth to iOS and Android. There is no physical button on the tracker."}},
+        {"type": "step", "settings": {"title": "Clip it on", "text": "Hang the metal ring from a collar, a key ring, or a bag."}},
+        {"type": "step", "settings": {"title": "Check location from the phone", "text": "The manufacturer describes real-time tracking and alerts if the tag is separated from you."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "color_scheme": "background-1",
+        "eyebrow": "What the listing includes",
+        "heading": "Tracking in a tag this small.",
+        "text": "Details below come from the product description. Range, map accuracy, and how long a charge lasts are not stated.",
+        "columns": "3",
+        "padding_top": 64,
+        "padding_bottom": 64
+      },
+      "blocks": [
+        {"type": "feature", "settings": {"icon": "target", "title": "GPS, as listed", "text": "The description says the tag supports worldwide location tracking with GPS."}},
+        {"type": "feature", "settings": {"icon": "pin", "title": "Bluetooth to the phone", "text": "It pairs with iOS and Android over Bluetooth. No app name is given in the listing."}},
+        {"type": "feature", "settings": {"icon": "bell", "title": "Anti-loss alerts", "text": "The listing describes real-time tracking and alerts to help you find a pet or an item."}},
+        {"type": "feature", "settings": {"icon": "feather", "title": "9 gram ABS body", "text": "A compact plastic tag with a metal hanging ring, listed at 9 g."}},
+        {"type": "feature", "settings": {"icon": "battery", "title": "230 mAh cell", "text": "A charging cable is included. Runtime between charges is not specified."}},
+        {"type": "feature", "settings": {"icon": "smile", "title": "Cat or dog face", "text": "Choose a cartoon cat or cartoon dog printed on the white face."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "accent-2",
+        "specs_heading": "Specifications",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Good to know",
+        "padding_top": 64,
+        "padding_bottom": 64
+      },
+      "blocks": [
+        {"type": "spec", "settings": {"label": "Weight", "value": "9 g"}},
+        {"type": "spec", "settings": {"label": "Dimensions", "value": "32 x 32 x 9 mm"}},
+        {"type": "spec", "settings": {"label": "Battery", "value": "230 mAh"}},
+        {"type": "spec", "settings": {"label": "Material", "value": "ABS"}},
+        {"type": "spec", "settings": {"label": "Connectivity", "value": "Bluetooth; GPS location as described by the manufacturer"}},
+        {"type": "spec", "settings": {"label": "Phones", "value": "iOS and Android"}},
+        {"type": "spec", "settings": {"label": "Controls", "value": "No physical buttons"}},
+        {"type": "spec", "settings": {"label": "Styles", "value": "Cat style, Dog style"}},
+        {"type": "spec", "settings": {"label": "In the box", "value": "Micro locator tracker, charging cable, user manual"}},
+        {"type": "note", "settings": {"text": "The manufacturer does not state tracking range, location accuracy, or hours per charge. Follow the included manual for pairing."}},
+        {"type": "note", "settings": {"text": "This is a small hanging tag. It is not a substitute for supervision, a collar ID, or a microchip."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "background-1",
+        "faq_heading": "Questions about the tag",
+        "cta_scheme": "accent-1",
+        "cta_heading": "Cat face or dog face.",
+        "cta_text": "Same 9 gram tracker, two printed styles. Pick the one that matches your pet.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Choose a style",
+        "padding_top": 64,
+        "padding_bottom": 72
+      },
+      "blocks": [
+        {"type": "faq", "settings": {"question": "Will it work with an iPhone and with Android?", "answer": "<p>The listing says it works with both iOS and Android over Bluetooth. It does not name a specific app.</p>"}},
+        {"type": "faq", "settings": {"question": "How big and heavy is it?", "answer": "<p>The written specifications list 32 x 32 x 9 mm and a weight of 9 g.</p>"}},
+        {"type": "faq", "settings": {"question": "Does it have buttons?", "answer": "<p>No. The description lists no physical buttons.</p>"}},
+        {"type": "faq", "settings": {"question": "How do I charge it?", "answer": "<p>A charging cable is included. Battery capacity is listed as 230 mAh. Runtime is not stated.</p>"}},
+        {"type": "faq", "settings": {"question": "What comes in the box?", "answer": "<p>One micro locator tracker, one charging cable, and one user manual.</p>"}},
+        {"type": "policies", "settings": {"question": "How do shipping and returns work?", "answer": "For the full details, see our {shipping_policy} and {refund_policy}.", "shipping_label": "shipping policy", "refund_label": "refund policy"}}
+      ]
+    },
+    {"from_default": "related-products"}
+  ]
+}

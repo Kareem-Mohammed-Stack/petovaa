@@ -1,0 +1,67 @@
+{
+  "handle": "smart-rechargeable-remote-control-cat-toy-car",
+  "suffix": "cat-toy-car",
+  "url": "http://127.0.0.1:9292/products/smart-rechargeable-remote-control-cat-toy-car?view=cat-toy-car",
+  "at": "2026-11-29T00:06:01.033Z",
+  "pass": true,
+  "issues": [
+    "note (pre-existing theme issue, not a landing error): related-products: Liquid error (snippets/card-image-swatches line 169): invalid url input)"
+  ],
+  "viewports": {
+    "desktop": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [
+        "related-products: Liquid error (snippets/card-image-swatches line 169): invalid url input)"
+      ],
+      "title": "Smart Rechargeable Remote Control Cat Toy Car",
+      "h1": 1,
+      "plSections": 9,
+      "benefits": 6,
+      "genericLabels": false,
+      "imgs": 5,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 2,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 2,
+      "canonicalOk": true,
+      "jsErrors": []
+    },
+    "mobile": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [
+        "related-products: Liquid error (snippets/card-image-swatches line 169): invalid url input)"
+      ],
+      "title": "Smart Rechargeable Remote Control Cat Toy Car",
+      "h1": 1,
+      "plSections": 9,
+      "benefits": 6,
+      "genericLabels": false,
+      "imgs": 5,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 2,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 2,
+      "canonicalOk": true,
+      "jsErrors": []
+    }
+  },
+  "ctaScroll": true,
+  "variantSwitch": {
+    "before": "57025310916980",
+    "after": "57025310949748",
+    "changed": true
+  },
+  "atc": "sold out - button disabled (expected for unavailable variant)"
+}

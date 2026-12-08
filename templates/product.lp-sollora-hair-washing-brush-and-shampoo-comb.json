@@ -1,0 +1,493 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "title_JizAxD": {
+          "type": "title",
+          "settings": {
+            "title_size": 28,
+            "title_height": 120,
+            "text_transform": "none"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "price_style": "price",
+            "price_size": 23,
+            "badge_text_1": 13,
+            "price_first": false,
+            "badge_bg_1": "#fb7f20",
+            "badge_price_1": "#ffffff",
+            "price_size_2": 1,
+            "badge_price": "#8b8d8f",
+            "price_bold_2": false,
+            "sale_price_color": "#fb7f20",
+            "regular_price_color": "#212121",
+            "price_bold": true,
+            "badge_hide": false,
+            "taxes_hide": true,
+            "shipping_hide": true,
+            "padding_top": 4,
+            "padding_bottom": 4
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "label_style": "body",
+            "font_size": 14,
+            "font_style": "normal",
+            "swatchType": "variantImage",
+            "optionName": "Color",
+            "swatchStyle": "square-round-corners",
+            "swatchSize": 48,
+            "swatchHeight": 48,
+            "size_trigger": "Size",
+            "chart_id": "Size Chart",
+            "size_page": ""
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_full_button": true,
+            "lm_main_button": "#fb7f20",
+            "lm_main_button_gr": "linear-gradient(108deg, #fb7f20, #e06810 68%)",
+            "lm_main_text": "#ffffff",
+            "lm_button_animation": "glowing",
+            "show_gift_card_recipient": true,
+            "skip_cart": false,
+            "cart_text": ""
+          }
+        },
+        "payment_WzytkV": {
+          "type": "payment",
+          "settings": {
+            "original": "custom",
+            "payment_icon": "visa,master,paypal,apple_pay,shopify-pay,google-pay",
+            "payment_content_alignment": "center"
+          }
+        },
+        "icon_with_text": {
+          "type": "icon-with-text",
+          "settings": {
+            "layout": "horizontal",
+            "color_scheme": "accent-2",
+            "icon_font_size": 11,
+            "icon_1": "box",
+            "heading_1": "<strong>FREE SHIPPING WORLDWIDE</strong>",
+            "icon_2": "return",
+            "heading_2": "<strong>14 DAY RETURNS</strong>",
+            "icon_3": "chat_bubble",
+            "heading_3": "<strong>24/7 SUPPORT</strong>"
+          }
+        },
+        "collapsible_description_J7mCJj": {
+          "type": "collapsible_description",
+          "settings": {
+            "heading": "Description",
+            "icon": "none",
+            "content": "",
+            "page": ""
+          }
+        },
+        "tab_shipping": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Shipping Policy",
+            "icon": "none",
+            "content": "<p>Shipping takes around 14 business days. All orders include tracked shipping.</p>",
+            "page": ""
+          }
+        },
+        "tab_returns": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Return Policy",
+            "icon": "none",
+            "content": "<p>Your satisfaction is our priority. You may return eligible items within 14 days of delivery. Refunds are issued within 14 days after we receive and approve your return.</p>",
+            "page": ""
+          }
+        },
+        "tab_service": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Customer Service",
+            "icon": "none",
+            "content": "<p>Need help? Our friendly team is just an email away.</p><p><a href=\"mailto:petova.global@gmail.com\">petova.global@gmail.com</a></p>",
+            "page": ""
+          }
+        },
+        "pl_badge": {
+          "type": "text",
+          "settings": {
+            "text": "Vacuum kit · Five heads shown",
+            "text_style": "body"
+          }
+        },
+        "pl_benefits": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{% render 'petovaa-pl-benefits', items: 'wind|Listing says it uses vacuum;;scissors|Electric clipper in the photos;;brush|Brush, rake, and nozzle heads;;layers|Photo shows five tool heads;;paw|Listed for cats and dogs;;volume|Listing calls operation quiet' %}"
+          }
+        }
+      },
+      "block_order": [
+        "title_JizAxD",
+        "pl_badge",
+        "pl_benefits",
+        "price",
+        "variant_picker",
+        "buy_buttons",
+        "payment_WzytkV",
+        "icon_with_text",
+        "collapsible_description_J7mCJj",
+        "tab_shipping",
+        "tab_returns",
+        "tab_service"
+      ],
+      "custom_css": [],
+      "settings": {
+        "enable_sticky_info": true,
+        "show_feature_media": true,
+        "color_scheme": "",
+        "show_container": false,
+        "container_radius": 10,
+        "container_padding": 30,
+        "container_color": "#ffffff",
+        "container_border_color": "#87725d",
+        "container_text": "",
+        "container_text_bg": "#212121",
+        "container_text_txt": "#ffffff",
+        "show_container_mb": false,
+        "container_padding_mb": 20,
+        "container_radius_mb": 8,
+        "container_color_mb": "#ffffff",
+        "container_border_color_mb": "#87725d",
+        "media_size": "medium",
+        "constrain_to_viewport": false,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail",
+        "thumbnail_size": 70,
+        "thumbnail_radius": 4,
+        "media_position": "left",
+        "image_zoom": "none",
+        "mobile_thumbnails": "show",
+        "show_full_image": true,
+        "first_image_size": 100,
+        "second_image_size": 0,
+        "hide_variants": true,
+        "enable_video_looping": true,
+        "padding_top": 8,
+        "padding_bottom": 76,
+        "padding_top_mb": 0,
+        "padding_bottom_mb": 36
+      }
+    },
+    "pl_01_hero": {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "accent-2",
+        "eyebrow": "Grooming kit",
+        "heading": "A vacuum base, a hose, and five tool heads.",
+        "text": "The listing calls this an all-in-one grooming kit with vacuum suction, trimming tools, and quiet operation for cats, dogs, and other pets. Photos show a white base with a clear collection bin, a corrugated hose, and a handheld piece with a teal ring. A photo lines up five heads: a grooming brush, an electric clipper, a rake, a cleaning brush, and a cleaning nozzle. No suction strength or decibel level is given.",
+        "cta_label": "See the kit",
+        "note": "The product title includes another company’s name. This page describes the item and does not claim a brand partnership. Specifications are provided by the manufacturer.",
+        "product_image_index": 1,
+        "image_alt": "White grooming vacuum with a clear bin and coiled gray hose, plus five white tool heads in a row above it",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": {
+        "stat_1": {
+          "type": "stat",
+          "settings": {
+            "value": "5 heads",
+            "label": "shown in photos"
+          }
+        },
+        "stat_2": {
+          "type": "stat",
+          "settings": {
+            "value": "1 kit",
+            "label": "single variant"
+          }
+        },
+        "stat_3": {
+          "type": "stat",
+          "settings": {
+            "value": "No dB",
+            "label": "noise figure listed"
+          }
+        }
+      },
+      "block_order": [
+        "stat_1",
+        "stat_2",
+        "stat_3"
+      ]
+    },
+    "pl_02_image_text": {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "background-1",
+        "image_position": "left",
+        "eyebrow": "What the photos label",
+        "heading": "Brush, clip, rake, sweep, and nozzle.",
+        "text": "A collage labels the heads Grooming Brush, Electric Clipper, Rake Tool, Cleaning Brush, and Cleaning Nozzle. Another photo groups them as daily brush, weekly deshed, seasonal trim, and collect as needed. Those are labels on the image, not a schedule measured for a specific pet.",
+        "cta_label": "Look at the heads",
+        "product_image_index": 0,
+        "image_alt": "White and gray vacuum base with a clear dust bin, coiled metal hose, and a handheld tool resting in front",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": {
+        "bullet_1": {
+          "type": "bullet",
+          "settings": {
+            "text": "Clear bin on the vacuum base"
+          }
+        },
+        "bullet_2": {
+          "type": "bullet",
+          "settings": {
+            "text": "Hose connects to the handpiece"
+          }
+        },
+        "bullet_3": {
+          "type": "bullet",
+          "settings": {
+            "text": "Clipper head is shown on fur"
+          }
+        }
+      },
+      "block_order": [
+        "bullet_1",
+        "bullet_2",
+        "bullet_3"
+      ]
+    },
+    "pl_03_features": {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "color_scheme": "scheme-15ab6c1a-5144-4b7d-a402-482fa31b8c04",
+        "eyebrow": "From the listing",
+        "heading": "Vacuum, trim, and a quiet claim.",
+        "text": "The written description is five lines. It does not list wattage, bin capacity, hose length, or a noise number.",
+        "columns": "3",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": {
+        "feature_1": {
+          "type": "feature",
+          "settings": {
+            "icon": "wind",
+            "title": "Vacuum",
+            "text": "The listing says the kit uses strong vacuum power. It does not give a suction rating."
+          }
+        },
+        "feature_2": {
+          "type": "feature",
+          "settings": {
+            "icon": "scissors",
+            "title": "Trimming",
+            "text": "The listing says the tools are for trimming and styling. Photos show a clipper head."
+          }
+        },
+        "feature_3": {
+          "type": "feature",
+          "settings": {
+            "icon": "volume",
+            "title": "Quiet, unmeasured",
+            "text": "The listing calls operation quiet. No decibel figure is printed in the text."
+          }
+        }
+      },
+      "block_order": [
+        "feature_1",
+        "feature_2",
+        "feature_3"
+      ]
+    },
+    "pl_04_specs": {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "accent-1",
+        "specs_heading": "Listed and shown",
+        "footnote": "Tool names come from labels printed on product photos. The written description does not repeat them.",
+        "notes_heading": "Name on the title",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": {
+        "spec_1": {
+          "type": "spec",
+          "settings": {
+            "label": "Pets in the listing",
+            "value": "Cats, dogs, and other pets"
+          }
+        },
+        "spec_2": {
+          "type": "spec",
+          "settings": {
+            "label": "Heads in the photos",
+            "value": "Brush, clipper, rake, cleaning brush, nozzle"
+          }
+        },
+        "spec_3": {
+          "type": "spec",
+          "settings": {
+            "label": "Base",
+            "value": "White body with a clear collection bin"
+          }
+        },
+        "spec_4": {
+          "type": "spec",
+          "settings": {
+            "label": "Connection",
+            "value": "Corrugated hose to a handheld piece"
+          }
+        },
+        "spec_5": {
+          "type": "spec",
+          "settings": {
+            "label": "Options",
+            "value": "One variant"
+          }
+        },
+        "spec_6": {
+          "type": "spec",
+          "settings": {
+            "label": "Noise or power",
+            "value": "Not given as a number"
+          }
+        },
+        "note_7": {
+          "type": "note",
+          "settings": {
+            "text": "The store title includes the name Neakasa. Photos also print that name on the housing. This page does not claim the store is that brand or an authorized partner."
+          }
+        }
+      },
+      "block_order": [
+        "spec_1",
+        "spec_2",
+        "spec_3",
+        "spec_4",
+        "spec_5",
+        "spec_6",
+        "note_7"
+      ]
+    },
+    "pl_05_faq_cta": {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "inverse",
+        "faq_heading": "Kit questions",
+        "cta_scheme": "background-2",
+        "cta_heading": "One grooming vacuum kit.",
+        "cta_text": "Five heads are labeled in the photos. The listing does not give suction or noise numbers.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "View the kit",
+        "padding_top": 56,
+        "padding_bottom": 68
+      },
+      "blocks": {
+        "faq_1": {
+          "type": "faq",
+          "settings": {
+            "question": "Which tools do the photos show?",
+            "answer": "<p>A grooming brush, an electric clipper, a rake tool, a cleaning brush, and a cleaning nozzle, plus the vacuum base and hose.</p>"
+          }
+        },
+        "faq_2": {
+          "type": "faq",
+          "settings": {
+            "question": "Does the listing give power or noise numbers?",
+            "answer": "<p>No. It says the kit has strong vacuum power and quiet operation, without watts, airflow, or decibels.</p>"
+          }
+        },
+        "faq_3": {
+          "type": "faq",
+          "settings": {
+            "question": "Which pets are listed?",
+            "answer": "<p>Cats, dogs, and other pets. There is no size or coat-type chart.</p>"
+          }
+        },
+        "faq_4": {
+          "type": "faq",
+          "settings": {
+            "question": "Why does the title name another brand?",
+            "answer": "<p>The product title includes the name Neakasa, and that word is printed on the housing in the photos. This store is not stating a partnership or affiliation.</p>"
+          }
+        },
+        "policies_5": {
+          "type": "policies",
+          "settings": {
+            "question": "How do shipping and returns work?",
+            "answer": "For the full details, see our {shipping_policy} and {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      },
+      "block_order": [
+        "faq_1",
+        "faq_2",
+        "faq_3",
+        "faq_4",
+        "policies_5"
+      ]
+    },
+    "pdp_landing_images": {
+      "type": "product-landing-images",
+      "settings": {
+        "full_width": true,
+        "color_scheme": "background-1",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "heading": "You may also like",
+        "heading_size": "h2",
+        "collection_text_alignment": "left",
+        "products_to_show": 8,
+        "columns_desktop": 4,
+        "color_scheme": "background-1",
+        "image_ratio": "adapt",
+        "image_no_crop": true,
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_quick_desc": false,
+        "quick_desc_legth": 90,
+        "quick_desc_size": 13,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    }
+  },
+  "order": [
+    "main",
+    "pl_01_hero",
+    "pl_02_image_text",
+    "pl_03_features",
+    "pl_04_specs",
+    "pl_05_faq_cta",
+    "pdp_landing_images",
+    "related-products"
+  ]
+}

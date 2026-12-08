@@ -1,0 +1,116 @@
+{
+  "handle": "interactive-cat-mouse-projector-light-indoor-pet-entertainment-lamp",
+  "suffix": "lp-interactive-cat-mouse-projector-light-indoor-pet-entertai",
+  "badge": "Indoor lamp · USB cable included",
+  "benefits": [
+    ["light", "Projects mouse patterns"],
+    ["refresh", "USB cable in the box"],
+    ["home", "Listed for indoor use"],
+    ["layers", "Plastic and electronics"],
+    ["box", "Lamp, cable, and a manual"],
+    ["paw", "Photos show cats with the beam"]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "accent-2",
+        "eyebrow": "Indoor projector",
+        "heading": "A lamp that throws mouse shapes.",
+        "text": "The listing is a cat-and-mouse projector light for indoor use. Photos show a white dome on a four-foot stand, a honeycomb top that lights up, and a white USB cable beside it. The box is the projector, a USB cable, and a user manual. No voltage is listed. The write-up’s line about an adapter is marked as a guess, so it is not repeated here.",
+        "cta_label": "See it in a room",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 2,
+        "image_alt": "White dome lamp on a four-foot stand with a glowing honeycomb top, a small mouse image above it, and a coiled USB cable",
+        "padding_top": 64,
+        "padding_bottom": 56
+      },
+      "blocks": [
+        {"type": "stat", "settings": {"value": "1", "label": "projector"}},
+        {"type": "stat", "settings": {"value": "USB", "label": "cable in the box"}},
+        {"type": "stat", "settings": {"value": "Indoor", "label": "listed use"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "background-1",
+        "image_position": "left",
+        "eyebrow": "In a room",
+        "heading": "Cheese circles and mice on the wall.",
+        "text": "A room photo shows two cats near the lamp while yellow circles with mice are projected on the wall and floor. Blue arrows are drawn around the base in that picture. The listing says the patterns move. It does not give a speed, a timer, or a brightness number.",
+        "cta_label": "What is included",
+        "product_image_index": 0,
+        "image_alt": "White projector lamp on a floor with two cats, and yellow mouse-and-cheese shapes on the walls",
+        "padding_top": 56,
+        "padding_bottom": 56
+      },
+      "blocks": [
+        {"type": "bullet", "settings": {"text": "Product type is a cat mouse projector light"}},
+        {"type": "bullet", "settings": {"text": "Style is listed as modern minimalist"}},
+        {"type": "bullet", "settings": {"text": "Tagged for cats and dogs; the product type is for cats"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-steps",
+      "settings": {
+        "color_scheme": "background-2",
+        "eyebrow": "Using it",
+        "heading": "Plug in the cable and point it indoors.",
+        "padding_top": 56,
+        "padding_bottom": 56
+      },
+      "blocks": [
+        {"type": "step", "settings": {"title": "One piece in the set", "text": "The option is a single cat and mouse projector lamp. Quantity is listed as 1 piece."}},
+        {"type": "step", "settings": {"title": "Use the USB cable", "text": "A USB cable and a manual are in the packing list. No voltage, adapter, or battery size is given."}},
+        {"type": "step", "settings": {"title": "Keep it indoors", "text": "Applicable scenario is indoor home use. The listing says it projects cat and mouse patterns."}},
+        {"type": "step", "settings": {"title": "Read the manual", "text": "A user manual is included. The description does not list buttons, modes, or a run time."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "inverse",
+        "specs_heading": "Specifications",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Good to know",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "spec", "settings": {"label": "Type", "value": "Cat mouse projector light"}},
+        {"type": "spec", "settings": {"label": "Material", "value": "Plastic and electronic components"}},
+        {"type": "spec", "settings": {"label": "Style", "value": "Modern minimalist"}},
+        {"type": "spec", "settings": {"label": "Use", "value": "Indoor home"}},
+        {"type": "spec", "settings": {"label": "Quantity", "value": "1 piece"}},
+        {"type": "spec", "settings": {"label": "In the box", "value": "Projector light, USB cable, user manual"}},
+        {"type": "note", "settings": {"text": "The source text guesses at USB or adapter compatibility and then says voltage is not provided. The packing list does include a USB cable. No voltage is stated."}},
+        {"type": "note", "settings": {"text": "The listing describes the light as suitable for cats and for indoor play. It does not give lumens, a timer, or a recommended distance."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "background-1",
+        "faq_heading": "Lamp questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "One lamp, a USB cable, and a manual.",
+        "cta_text": "Indoor projector that throws mouse patterns. No voltage is listed.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Add the projector",
+        "padding_top": 64,
+        "padding_bottom": 68
+      },
+      "blocks": [
+        {"type": "faq", "settings": {"question": "What does it project?", "answer": "<p>The listing says cat and mouse patterns. Photos show yellow circles with mice, and a white dome with a glowing honeycomb top.</p>"}},
+        {"type": "faq", "settings": {"question": "How is it powered?", "answer": "<p>A USB cable is in the box. No voltage is listed. A sentence in the description about an adapter is written as a guess, so this page does not treat that as a specification.</p>"}},
+        {"type": "faq", "settings": {"question": "What is in the box?", "answer": "<p>One projector light, one USB cable, and one user manual.</p>"}},
+        {"type": "faq", "settings": {"question": "Is it for outdoors?", "answer": "<p>No. The applicable scenario is indoor home use.</p>"}},
+        {"type": "faq", "settings": {"question": "Is it only for cats?", "answer": "<p>The product type is a cat mouse projector light. The product is also tagged for dogs. The write-up talks about cats.</p>"}},
+        {"type": "policies", "settings": {"question": "How do shipping and returns work?", "answer": "For the full details, see our {shipping_policy} and {refund_policy}.", "shipping_label": "shipping policy", "refund_label": "refund policy"}}
+      ]
+    },
+    {"from_default": "related-products"}
+  ]
+}

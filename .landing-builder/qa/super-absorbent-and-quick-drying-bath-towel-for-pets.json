@@ -1,0 +1,74 @@
+{
+  "handle": "super-absorbent-and-quick-drying-bath-towel-for-pets",
+  "suffix": "lp-super-absorbent-and-quick-drying-bath-towel-for-pets",
+  "url": "http://127.0.0.1:9292/products/super-absorbent-and-quick-drying-bath-towel-for-pets?view=lp-super-absorbent-and-quick-drying-bath-towel-for-pets",
+  "at": "2026-11-29T10:09:33.311Z",
+  "pass": false,
+  "issues": [
+    "note (pre-existing theme issue, not a landing error): related-products: Liquid error (snippets/card-image-swatches line 169): invalid url input)",
+    "desktop: JS errors: Failed to load resource: net::ERR_FAILED",
+    "note: variant id unchanged after clicking last option (may be same variant or unavailable combo)",
+    "mobile: JS errors: Failed to load resource: net::ERR_FAILED"
+  ],
+  "viewports": {
+    "desktop": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [
+        "related-products: Liquid error (snippets/card-image-swatches line 169): invalid url input)"
+      ],
+      "title": "Super absorbent and quick-drying bath towel for pets",
+      "h1": 1,
+      "plSections": 5,
+      "benefits": 6,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 13,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": [
+        "Failed to load resource: net::ERR_FAILED"
+      ]
+    },
+    "mobile": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [
+        "related-products: Liquid error (snippets/card-image-swatches line 169): invalid url input)"
+      ],
+      "title": "Super absorbent and quick-drying bath towel for pets",
+      "h1": 1,
+      "plSections": 5,
+      "benefits": 6,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 13,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": [
+        "Failed to load resource: net::ERR_FAILED"
+      ]
+    }
+  },
+  "ctaScroll": true,
+  "variantSwitch": {
+    "before": "57023077089652",
+    "after": "57023077089652",
+    "changed": false
+  },
+  "atc": "sold out - button disabled (expected for unavailable variant)"
+}

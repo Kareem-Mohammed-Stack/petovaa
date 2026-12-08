@@ -1,0 +1,431 @@
+.product-westmore .bx-offers,
+.product-westmore .bx-offer,
+.product-westmore .bx-countdown-timer,
+.product-westmore .bx-widget,
+.product-westmore [class*='bx-volume'],
+.product-westmore [class*='bx-offer'],
+.product-westmore [id*='bundlex'],
+.product-westmore [class*='BundleX'] {
+  display: none !important;
+  height: 0 !important;
+  max-height: 0 !important;
+  overflow: hidden !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+}
+
+westmore-bundle-offer {
+  --volas-purple: #fb7f20;
+  --volas-cyan: #03265c;
+  --volas-ink: #03265c;
+  --volas-muted: #5c5c6b;
+  --volas-line: #fed7aa;
+  display: block;
+}
+
+.wbo-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9998;
+  display: block !important;
+  background: rgba(31, 29, 36, 0.55);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+
+.wbo-dialog {
+  position: fixed;
+  z-index: 9999;
+  left: 50%;
+  top: 50%;
+  width: min(560px, calc(100vw - 2.4rem));
+  max-height: calc(100vh - 3rem);
+  overflow: auto;
+  transform: translate(-50%, -48%);
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 24px 60px rgba(31, 29, 36, 0.22);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+westmore-bundle-offer.is-open .wbo-overlay,
+westmore-bundle-offer.is-open .wbo-dialog {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+westmore-bundle-offer.is-open .wbo-dialog {
+  transform: translate(-50%, -50%);
+}
+
+.wbo-dialog__inner {
+  position: relative;
+  padding: 2.2rem 2rem 1.8rem;
+}
+
+.wbo-close {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  width: 3.2rem;
+  height: 3.2rem;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--volas-muted);
+  font-size: 2.4rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.wbo-kicker {
+  margin: 0 0 0.4rem;
+  color: var(--volas-purple);
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.wbo-title {
+  margin: 0 0 0.6rem;
+  color: var(--volas-ink);
+  font-size: 2.2rem;
+  line-height: 1.2;
+}
+
+.wbo-copy {
+  margin: 0 0 1.6rem;
+  color: var(--volas-muted);
+  font-size: 1.4rem;
+  line-height: 1.45;
+}
+
+.wbo-packs {
+  display: grid;
+  gap: 0.8rem;
+}
+
+.wbo-pack {
+  margin: 0;
+  padding: 1.2rem 1.3rem;
+  border: 1.5px solid var(--volas-line);
+  border-radius: 14px;
+  background: #fff;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.wbo-pack.is-selected {
+  border-color: var(--volas-purple);
+  background: linear-gradient(108deg, rgba(2, 217, 253, 0.1), rgba(122, 37, 154, 0.1));
+  box-shadow: 0 0 0 1px var(--volas-purple);
+}
+
+.wbo-pack__top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.wbo-pack__name {
+  display: block;
+  color: var(--volas-ink);
+  font-size: 1.6rem;
+  font-weight: 650;
+}
+
+.wbo-pack__save {
+  display: inline-block;
+  margin-top: 0.3rem;
+  padding: 0.15rem 0.7rem;
+  border-radius: 999px;
+  background: linear-gradient(108deg, #fb7f20, #e06810 72%);
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.wbo-pack__prices {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.wbo-pack__now {
+  display: block;
+  color: var(--volas-purple);
+  font-size: 1.7rem;
+  font-weight: 700;
+}
+
+.wbo-pack__was {
+  color: #9a94a3;
+  font-size: 1.3rem;
+  text-decoration: line-through;
+}
+
+.wbo-pack__variants {
+  display: none;
+  grid-gap: 0.7rem;
+  margin-top: 1.1rem;
+}
+
+.wbo-pack.is-selected .wbo-pack__variants {
+  display: grid;
+}
+
+.wbo-shade {
+  display: grid;
+  gap: 0.3rem;
+}
+
+.wbo-shade label {
+  color: var(--volas-muted);
+  font-size: 1.2rem;
+}
+
+.wbo-shade select {
+  width: 100%;
+  height: 4.2rem;
+  padding: 0 1rem;
+  border: 1px solid var(--volas-line);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--volas-ink);
+  font-size: 1.4rem;
+}
+
+.wbo-actions {
+  display: grid;
+  gap: 0.8rem;
+  margin-top: 1.6rem;
+}
+
+.wbo-add {
+  width: 100%;
+  min-height: 4.8rem;
+  border: 0;
+  border-radius: 999px;
+  background: linear-gradient(108deg, #fb7f20, #e06810 68%);
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.wbo-add[disabled] {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.wbo-skip {
+  border: 0;
+  background: none;
+  color: var(--volas-muted);
+  font-size: 1.4rem;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  cursor: pointer;
+}
+
+.wbo-error {
+  display: none;
+  margin: 0.8rem 0 0;
+  color: var(--volas-purple);
+  font-size: 1.3rem;
+}
+
+.wbc {
+  margin: 0 1.5rem 1.2rem;
+  padding: 1.2rem 1.3rem;
+  border: 1.5px solid #e6def2;
+  border-radius: 14px;
+  background: linear-gradient(108deg, rgba(2, 217, 253, 0.08), rgba(122, 37, 154, 0.08));
+}
+
+.wbc__kicker {
+  margin: 0 0 0.2rem;
+  color: #fb7f20;
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.wbc__title {
+  margin: 0 0 0.9rem;
+  color: #1f1d24;
+  font-size: 1.5rem;
+  line-height: 1.3;
+}
+
+.wbc__options {
+  display: grid;
+  gap: 0.6rem;
+}
+
+.wbc__option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8rem;
+  margin: 0;
+  padding: 0.85rem 1rem;
+  border: 1.5px solid #e6def2;
+  border-radius: 12px;
+  background: #fff;
+  cursor: pointer;
+}
+
+.wbc__option.is-selected {
+  border-color: #fb7f20;
+  box-shadow: 0 0 0 1px #fb7f20;
+}
+
+.wbc__option-name {
+  display: block;
+  font-size: 1.35rem;
+  font-weight: 650;
+  color: #1f1d24;
+}
+
+.wbc__option-save {
+  color: #fb7f20;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.wbc__option-price {
+  color: #fb7f20;
+  font-size: 1.4rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.wbc__shade {
+  margin: 0.8rem 0 0;
+}
+
+.wbc-shade-picker__legend {
+  margin: 0 0 0.8rem;
+  font-size: 1.3rem;
+  color: #1f1d24;
+}
+
+.wbc-shade-picker__selected {
+  font-weight: 600;
+}
+
+.wbc-shade-picker__swatches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+
+.wbc-shade-picker__swatches input[type='radio'] {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
+
+.wbc-shade-picker__swatch {
+  position: relative;
+  display: inline-block;
+  width: 48px;
+  height: 48px;
+  margin: 0;
+  padding: 0;
+  border: 1px solid rgb(214, 214, 214);
+  border-radius: 5px;
+  background-color: #fff;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  box-shadow: inset 0 2px 1px #0003;
+  cursor: pointer;
+}
+
+.wbc-shade-picker__swatches input[type='radio']:checked + .wbc-shade-picker__swatch {
+  border: 3px solid #fb7f20;
+  box-shadow: 0 0 #000, inset 0 0 0 4px #fff;
+}
+
+.wbc-shade-picker__swatches input[type='radio'].disabled + .wbc-shade-picker__swatch {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.wbc__add {
+  width: 100%;
+  margin-top: 0.9rem;
+  min-height: 4.2rem;
+  border: 0;
+  border-radius: 999px;
+  background: linear-gradient(108deg, #fb7f20, #e06810 68%);
+  color: #fff;
+  font-size: 1.35rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.wbc__add[disabled] {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+@media screen and (max-width: 749px) {
+  .wbo-dialog {
+    width: calc(100vw - 1.6rem);
+    max-height: calc(100vh - 1.6rem);
+  }
+
+  .wbo-title {
+    font-size: 1.9rem;
+  }
+
+  .product-westmore .wl-copy {
+    text-align: center;
+  }
+
+  .product-westmore .wl-btn {
+    display: flex;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .product-westmore .wl-list li {
+    padding-left: 0;
+  }
+
+  .product-westmore .wl-list li:before {
+    position: static;
+    display: inline-block;
+    margin: 0 0.6rem 0 0;
+    vertical-align: -0.15rem;
+  }
+
+  .product-westmore .wl-steps li {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .product-westmore .wl-video-card p,
+  .product-westmore .wl-shade span {
+    text-align: center;
+  }
+}

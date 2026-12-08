@@ -1,0 +1,69 @@
+{%- liquid
+  assign westmore = all_products['westmore-beauty-body-coverage']
+  assign westmore_qty = 0
+  assign westmore_variant_id = ''
+  assign westmore_selling_plan = ''
+  assign westmore_unit = 0
+  if westmore != blank
+    for item in cart.items
+      if item.product_id == westmore.id
+        assign westmore_qty = westmore_qty | plus: item.quantity
+        if westmore_variant_id == blank
+          assign westmore_variant_id = item.variant_id
+          assign westmore_unit = item.final_price
+          if item.selling_plan_allocation != blank
+            assign westmore_selling_plan = item.selling_plan_allocation.selling_plan.id
+          endif
+        endif
+      endif
+    endfor
+  endif
+-%}
+
+{%- if westmore != blank and westmore_qty > 0 and westmore_qty < 3 -%}
+  {%- liquid
+    assign pack2_qty = 2 | minus: westmore_qty
+    assign pack3_qty = 3 | minus: westmore_qty
+    assign pack2_percent = 10
+    assign pack3_percent = 20
+    assign pack2_price = westmore_unit | times: 2 | times: 90 | divided_by: 100
+    assign pack3_price = westmore_unit | times: 3 | times: 80 | divided_by: 100
+  -%}
+
+  <div
+    class="wbc"
+    data-westmore-cart-bundle
+    data-current-qty="{{ westmore_qty }}"
+    data-selling-plan="{{ westmore_selling_plan }}"
+    data-unit-price="{{ westmore_unit }}"
+  >
+    <p class="wbc__kicker">Bundle & save</p>
+    <p class="wbc__title">Add more Body Coverage and unlock a bigger discount.</p>
+    <div class="wbc__options">
+      {%- if pack2_qty > 0 -%}
+        <button type="button" class="wbc__option{% if westmore_qty == 1 %} is-selected{% endif %}" data-wbc-qty="2">
+          <span>
+            <span class="wbc__option-name">Buy 2</span>
+            <span class="wbc__option-save">Save {{ pack2_percent }}%</span>
+          </span>
+          <span class="wbc__option-price">{{ pack2_price | money }}</span>
+        </button>
+      {%- endif -%}
+      <button type="button" class="wbc__option{% if westmore_qty == 2 %} is-selected{% endif %}" data-wbc-qty="3">
+        <span>
+          <span class="wbc__option-name">Buy 3</span>
+          <span class="wbc__option-save">Save {{ pack3_percent }}%</span>
+        </span>
+        <span class="wbc__option-price">{{ pack3_price | money }}</span>
+      </button>
+    </div>
+    <div class="wbc__shade">
+      {% render 'westmore-shade-picker',
+        product: westmore,
+        selected_variant_id: westmore_variant_id,
+        picker_id: 'wbc-cart'
+      %}
+    </div>
+    <button type="button" class="wbc__add" data-wbc-add>Get this deal</button>
+  </div>
+{%- endif -%}

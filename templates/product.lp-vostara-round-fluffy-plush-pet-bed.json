@@ -1,0 +1,493 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "title_JizAxD": {
+          "type": "title",
+          "settings": {
+            "title_size": 28,
+            "title_height": 120,
+            "text_transform": "none"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "price_style": "price",
+            "price_size": 23,
+            "badge_text_1": 13,
+            "price_first": false,
+            "badge_bg_1": "#fb7f20",
+            "badge_price_1": "#ffffff",
+            "price_size_2": 1,
+            "badge_price": "#8b8d8f",
+            "price_bold_2": false,
+            "sale_price_color": "#fb7f20",
+            "regular_price_color": "#212121",
+            "price_bold": true,
+            "badge_hide": false,
+            "taxes_hide": true,
+            "shipping_hide": true,
+            "padding_top": 4,
+            "padding_bottom": 4
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "label_style": "body",
+            "font_size": 14,
+            "font_style": "normal",
+            "swatchType": "variantImage",
+            "optionName": "Color",
+            "swatchStyle": "square-round-corners",
+            "swatchSize": 48,
+            "swatchHeight": 48,
+            "size_trigger": "Size",
+            "chart_id": "Size Chart",
+            "size_page": ""
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_full_button": true,
+            "lm_main_button": "#fb7f20",
+            "lm_main_button_gr": "linear-gradient(108deg, #fb7f20, #e06810 68%)",
+            "lm_main_text": "#ffffff",
+            "lm_button_animation": "glowing",
+            "show_gift_card_recipient": true,
+            "skip_cart": false,
+            "cart_text": ""
+          }
+        },
+        "payment_WzytkV": {
+          "type": "payment",
+          "settings": {
+            "original": "custom",
+            "payment_icon": "visa,master,paypal,apple_pay,shopify-pay,google-pay",
+            "payment_content_alignment": "center"
+          }
+        },
+        "icon_with_text": {
+          "type": "icon-with-text",
+          "settings": {
+            "layout": "horizontal",
+            "color_scheme": "accent-2",
+            "icon_font_size": 11,
+            "icon_1": "box",
+            "heading_1": "<strong>FREE SHIPPING WORLDWIDE</strong>",
+            "icon_2": "return",
+            "heading_2": "<strong>14 DAY RETURNS</strong>",
+            "icon_3": "chat_bubble",
+            "heading_3": "<strong>24/7 SUPPORT</strong>"
+          }
+        },
+        "collapsible_description_J7mCJj": {
+          "type": "collapsible_description",
+          "settings": {
+            "heading": "Description",
+            "icon": "none",
+            "content": "",
+            "page": ""
+          }
+        },
+        "tab_shipping": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Shipping Policy",
+            "icon": "none",
+            "content": "<p>Shipping takes around 14 business days. All orders include tracked shipping.</p>",
+            "page": ""
+          }
+        },
+        "tab_returns": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Return Policy",
+            "icon": "none",
+            "content": "<p>Your satisfaction is our priority. You may return eligible items within 14 days of delivery. Refunds are issued within 14 days after we receive and approve your return.</p>",
+            "page": ""
+          }
+        },
+        "tab_service": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Customer Service",
+            "icon": "none",
+            "content": "<p>Need help? Our friendly team is just an email away.</p><p><a href=\"mailto:petova.global@gmail.com\">petova.global@gmail.com</a></p>",
+            "page": ""
+          }
+        },
+        "pl_badge": {
+          "type": "text",
+          "settings": {
+            "text": "Four colors · Round nest",
+            "text_style": "body"
+          }
+        },
+        "pl_benefits": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{% render 'petovaa-pl-benefits', items: 'bed|Round bolster with long pile;;paw|Listing: cats and small dogs;;layers|Photo prints faux fur;;grip|Listing says non-slip bottom;;smile|Gray, brown, beige, or green;;shield|Photo prints OEKO-TEX 100' %}"
+          }
+        }
+      },
+      "block_order": [
+        "title_JizAxD",
+        "pl_badge",
+        "pl_benefits",
+        "price",
+        "variant_picker",
+        "buy_buttons",
+        "payment_WzytkV",
+        "icon_with_text",
+        "collapsible_description_J7mCJj",
+        "tab_shipping",
+        "tab_returns",
+        "tab_service"
+      ],
+      "custom_css": [],
+      "settings": {
+        "enable_sticky_info": true,
+        "show_feature_media": true,
+        "color_scheme": "",
+        "show_container": false,
+        "container_radius": 10,
+        "container_padding": 30,
+        "container_color": "#ffffff",
+        "container_border_color": "#87725d",
+        "container_text": "",
+        "container_text_bg": "#212121",
+        "container_text_txt": "#ffffff",
+        "show_container_mb": false,
+        "container_padding_mb": 20,
+        "container_radius_mb": 8,
+        "container_color_mb": "#ffffff",
+        "container_border_color_mb": "#87725d",
+        "media_size": "medium",
+        "constrain_to_viewport": false,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail",
+        "thumbnail_size": 70,
+        "thumbnail_radius": 4,
+        "media_position": "left",
+        "image_zoom": "none",
+        "mobile_thumbnails": "show",
+        "show_full_image": true,
+        "first_image_size": 100,
+        "second_image_size": 0,
+        "hide_variants": true,
+        "enable_video_looping": true,
+        "padding_top": 8,
+        "padding_bottom": 76,
+        "padding_top_mb": 0,
+        "padding_bottom_mb": 36
+      }
+    },
+    "pl_01_hero": {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "scheme-15ab6c1a-5144-4b7d-a402-482fa31b8c04",
+        "eyebrow": "Round pet bed",
+        "heading": "A donut-shaped bed with a long-pile rim.",
+        "text": "The listing calls this a plush round nest for cats and small dogs, with a non-slip bottom. Checkout colors are gray, brown, beige, and green. Photos show a raised fluffy ring and a lower center. A photo labels the surface faux fur and prints OEKO-TEX Standard 100. The description mentions various sizes, but there is no size option.",
+        "cta_label": "Choose a color",
+        "note": "Specifications are provided by the manufacturer. The OEKO-TEX line is printed on a product photo.",
+        "product_image_index": 1,
+        "image_alt": "Orange cat curled in a round gray long-pile bed with a raised rim, on a white background",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": {
+        "stat_1": {
+          "type": "stat",
+          "settings": {
+            "value": "4 colors",
+            "label": "gray, brown, beige, green"
+          }
+        },
+        "stat_2": {
+          "type": "stat",
+          "settings": {
+            "value": "Round",
+            "label": "raised rim, low center"
+          }
+        },
+        "stat_3": {
+          "type": "stat",
+          "settings": {
+            "value": "No size",
+            "label": "menu at checkout"
+          }
+        }
+      },
+      "block_order": [
+        "stat_1",
+        "stat_2",
+        "stat_3"
+      ]
+    },
+    "pl_02_features": {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "color_scheme": "background-2",
+        "eyebrow": "From the listing",
+        "heading": "Plush top, round shape, non-slip claim.",
+        "text": "The written description is five lines. It does not give a diameter, a fill weight, or a washing method.",
+        "columns": "3",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": {
+        "feature_1": {
+          "type": "feature",
+          "settings": {
+            "icon": "bed",
+            "title": "Nest shape",
+            "text": "Photos show a round bolster. Cats and small dogs are lying inside the ring."
+          }
+        },
+        "feature_2": {
+          "type": "feature",
+          "settings": {
+            "icon": "layers",
+            "title": "Long pile",
+            "text": "A photo calls the surface faux fur. The listing says ultra-soft plush."
+          }
+        },
+        "feature_3": {
+          "type": "feature",
+          "settings": {
+            "icon": "grip",
+            "title": "Bottom",
+            "text": "The listing says the bottom is non-slip. The photos do not show the underside."
+          }
+        }
+      },
+      "block_order": [
+        "feature_1",
+        "feature_2",
+        "feature_3"
+      ]
+    },
+    "pl_03_image_text": {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "background-1",
+        "image_position": "left",
+        "eyebrow": "Colors in the photos",
+        "heading": "Gray, brown, beige, and green.",
+        "text": "A gray bed holds a cat, a brown bed holds a beagle-type puppy, a green bed holds a French bulldog, and a beige bed is shown with a small fluffy dog. One lifestyle photo also includes a long-pile throw on a person. The product options are the round bed colors only.",
+        "cta_label": "Compare the colors",
+        "product_image_index": 4,
+        "image_alt": "White and black French bulldog resting in a round light-green long-pile bed on a wood floor",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": {
+        "bullet_1": {
+          "type": "bullet",
+          "settings": {
+            "text": "Gray, brown, beige, and green"
+          }
+        },
+        "bullet_2": {
+          "type": "bullet",
+          "settings": {
+            "text": "Raised ring around a lower well"
+          }
+        },
+        "bullet_3": {
+          "type": "bullet",
+          "settings": {
+            "text": "Throw in one photo is not an option"
+          }
+        }
+      },
+      "block_order": [
+        "bullet_1",
+        "bullet_2",
+        "bullet_3"
+      ]
+    },
+    "pl_04_specs": {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "inverse",
+        "specs_heading": "What is stated",
+        "footnote": "No centimeter diameter is printed in the description or on the images reviewed.",
+        "notes_heading": "Size wording",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": {
+        "spec_1": {
+          "type": "spec",
+          "settings": {
+            "label": "Shape",
+            "value": "Round nesting bed"
+          }
+        },
+        "spec_2": {
+          "type": "spec",
+          "settings": {
+            "label": "Surface",
+            "value": "Plush; a photo says faux fur"
+          }
+        },
+        "spec_3": {
+          "type": "spec",
+          "settings": {
+            "label": "Bottom",
+            "value": "Listing says non-slip"
+          }
+        },
+        "spec_4": {
+          "type": "spec",
+          "settings": {
+            "label": "Pets listed",
+            "value": "Cats and small dogs"
+          }
+        },
+        "spec_5": {
+          "type": "spec",
+          "settings": {
+            "label": "Colors",
+            "value": "Gray, brown, beige, green"
+          }
+        },
+        "spec_6": {
+          "type": "spec",
+          "settings": {
+            "label": "Photo mark",
+            "value": "OEKO-TEX Standard 100"
+          }
+        },
+        "note_7": {
+          "type": "note",
+          "settings": {
+            "text": "The description says the bed is available in various sizes. This product’s only options are the four colors. No diameter or pet-weight chart is provided, so “various sizes” is not something you can select here."
+          }
+        }
+      },
+      "block_order": [
+        "spec_1",
+        "spec_2",
+        "spec_3",
+        "spec_4",
+        "spec_5",
+        "spec_6",
+        "note_7"
+      ]
+    },
+    "pl_05_faq_cta": {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "accent-2",
+        "faq_heading": "Bed questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "Gray, brown, beige, or green.",
+        "cta_text": "Same round long-pile bed in each color. No size is listed to choose.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Pick a color",
+        "padding_top": 56,
+        "padding_bottom": 68
+      },
+      "blocks": {
+        "faq_1": {
+          "type": "faq",
+          "settings": {
+            "question": "Which colors can I buy?",
+            "answer": "<p>Gray, brown, beige, and green. Each is shown as a round long-pile bed.</p>"
+          }
+        },
+        "faq_2": {
+          "type": "faq",
+          "settings": {
+            "question": "What size is it?",
+            "answer": "<p>The description says various sizes, but checkout has no size option and no diameter is printed. Fit for a specific pet is not specified beyond cats and small dogs.</p>"
+          }
+        },
+        "faq_3": {
+          "type": "faq",
+          "settings": {
+            "question": "What does the photo say the fabric is?",
+            "answer": "<p>Faux fur. It also prints OEKO-TEX Standard 100. The written description says ultra-soft plush and does not repeat that mark.</p>"
+          }
+        },
+        "faq_4": {
+          "type": "faq",
+          "settings": {
+            "question": "Is the bottom shown?",
+            "answer": "<p>No. The listing says it is non-slip. The photos show the top and the outer rim only.</p>"
+          }
+        },
+        "policies_5": {
+          "type": "policies",
+          "settings": {
+            "question": "How do shipping and returns work?",
+            "answer": "For the full details, see our {shipping_policy} and {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      },
+      "block_order": [
+        "faq_1",
+        "faq_2",
+        "faq_3",
+        "faq_4",
+        "policies_5"
+      ]
+    },
+    "pdp_landing_images": {
+      "type": "product-landing-images",
+      "settings": {
+        "full_width": true,
+        "color_scheme": "background-1",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "heading": "You may also like",
+        "heading_size": "h2",
+        "collection_text_alignment": "left",
+        "products_to_show": 8,
+        "columns_desktop": 4,
+        "color_scheme": "background-1",
+        "image_ratio": "adapt",
+        "image_no_crop": true,
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_quick_desc": false,
+        "quick_desc_legth": 90,
+        "quick_desc_size": 13,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    }
+  },
+  "order": [
+    "main",
+    "pl_01_hero",
+    "pl_02_features",
+    "pl_03_image_text",
+    "pl_04_specs",
+    "pl_05_faq_cta",
+    "pdp_landing_images",
+    "related-products"
+  ]
+}

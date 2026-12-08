@@ -1,0 +1,813 @@
+{%- style -%}
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+  }
+
+  #shopify-section-{{ section.id }} {
+    --orca-reviews-accent: {{ section.settings.accent_color | default: '#fb7f20' }};
+    --orca-star-color: {{ section.settings.star_color | default: '#E6A23C' }};
+  }
+
+  @media screen and (min-width: 750px) {
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+
+  .orca-reviews-section {
+    position: relative;
+    width: 100%;
+  }
+
+  .orca-reviews__container {
+    max-width: var(--page-width, 120rem);
+    margin: 0 auto;
+  }
+
+  .orca-reviews__header {
+    display: flex;
+    flex-direction: column;
+    gap: 2.4rem;
+    padding-bottom: 3.2rem;
+    margin-bottom: 3.2rem;
+    border-bottom: 1px solid rgba(var(--color-foreground, 0, 0, 0), 0.08);
+  }
+
+  .orca-reviews__badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin: 0 0 0.8rem;
+    padding: 0.4rem 1.2rem;
+    border-radius: 999px;
+    background: rgba(var(--color-foreground, 0, 0, 0), 0.05);
+    color: var(--orca-reviews-accent, #fb7f20);
+    font-size: 1.2rem;
+    font-weight: 650;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    width: fit-content;
+  }
+
+  .orca-reviews__title {
+    margin: 0 0 1.2rem;
+    letter-spacing: -0.03em;
+    font-weight: 700;
+  }
+
+  .orca-reviews__score-box {
+    display: flex;
+    align-items: center;
+    gap: 1.6rem;
+  }
+
+  .orca-reviews__score-number {
+    font-size: 4.8rem;
+    font-weight: 800;
+    line-height: 1;
+    color: rgb(var(--color-foreground, 0, 0, 0));
+    letter-spacing: -0.04em;
+  }
+
+  .orca-reviews__score-details {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+
+  .orca-reviews__stars {
+    display: flex;
+    gap: 0.2rem;
+  }
+
+  .orca-reviews__count-text {
+    margin: 0;
+    color: rgba(var(--color-foreground, 0, 0, 0), 0.7);
+    font-size: 1.4rem;
+  }
+
+  .orca-reviews__header-right {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .orca-reviews__breakdown {
+    display: grid;
+    gap: 0.6rem;
+    min-width: 24rem;
+  }
+
+  .orca-reviews__bar-row {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-size: 1.3rem;
+    color: rgba(var(--color-foreground, 0, 0, 0), 0.75);
+  }
+
+  .orca-reviews__bar-label {
+    min-width: 2.8rem;
+    font-weight: 600;
+  }
+
+  .orca-reviews__bar-track {
+    flex: 1;
+    height: 0.7rem;
+    background: rgba(var(--color-foreground, 0, 0, 0), 0.08);
+    border-radius: 999px;
+    overflow: hidden;
+  }
+
+  .orca-reviews__bar-fill {
+    height: 100%;
+    background: var(--orca-reviews-accent, #fb7f20);
+    border-radius: 999px;
+  }
+
+  .orca-reviews__bar-pct {
+    min-width: 3.2rem;
+    text-align: right;
+    font-size: 1.2rem;
+    color: rgba(var(--color-foreground, 0, 0, 0), 0.6);
+  }
+
+  .orca-reviews__write-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.8rem;
+    padding: 1.2rem 2.8rem;
+    border-radius: 999px;
+    background: var(--orca-reviews-accent, #fb7f20);
+    color: #fff;
+    border: none;
+    font-size: 1.5rem;
+    font-weight: 650;
+    cursor: pointer;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+    width: fit-content;
+  }
+
+  .orca-reviews__write-btn:hover {
+    opacity: 0.92;
+    transform: translateY(-1px);
+  }
+
+  .orca-reviews__grid {
+    display: grid;
+    gap: 1.8rem;
+    grid-template-columns: 1fr;
+  }
+
+  .orca-review-card {
+    padding: 2.4rem;
+    border-radius: 16px;
+    background: rgb(var(--color-background, 255, 255, 255));
+    border: 1px solid rgba(var(--color-foreground, 0, 0, 0), 0.08);
+    box-shadow: 0 4px 16px rgba(var(--color-foreground, 0, 0, 0), 0.03);
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+  }
+
+  .orca-review-card__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+
+  .orca-review-card__stars {
+    display: flex;
+    gap: 0.2rem;
+  }
+
+  .orca-review-card__verified {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #108474;
+    background: rgba(16, 132, 116, 0.08);
+    padding: 0.2rem 0.8rem;
+    border-radius: 999px;
+  }
+
+  .orca-review-card__title {
+    margin: 0;
+    font-size: 1.7rem;
+    font-weight: 700;
+    line-height: 1.35;
+    color: rgb(var(--color-foreground, 0, 0, 0));
+    letter-spacing: -0.02em;
+  }
+
+  .orca-review-card__body {
+    margin: 0;
+    font-size: 1.5rem;
+    line-height: 1.6;
+    color: rgba(var(--color-foreground, 0, 0, 0), 0.82);
+  }
+
+  .orca-review-card__footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: auto;
+    padding-top: 1.2rem;
+    border-top: 1px solid rgba(var(--color-foreground, 0, 0, 0), 0.05);
+  }
+
+  .orca-review-card__author-info {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+  }
+
+  .orca-review-card__name {
+    font-size: 1.4rem;
+    font-weight: 650;
+    color: rgb(var(--color-foreground, 0, 0, 0));
+  }
+
+  .orca-review-card__date {
+    font-size: 1.3rem;
+    color: rgba(var(--color-foreground, 0, 0, 0), 0.5);
+  }
+
+  .orca-review-card__helpful-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: none;
+    border: none;
+    font-size: 1.25rem;
+    color: rgba(var(--color-foreground, 0, 0, 0), 0.6);
+    cursor: pointer;
+    padding: 0.4rem 0.8rem;
+    border-radius: 6px;
+    transition: background 0.15s ease, color 0.15s ease;
+  }
+
+  .orca-review-card__helpful-btn:hover {
+    background: rgba(var(--color-foreground, 0, 0, 0), 0.05);
+    color: rgb(var(--color-foreground, 0, 0, 0));
+  }
+
+  .orca-review-card__helpful-btn.voted {
+    color: #108474;
+    cursor: default;
+  }
+
+  .orca-modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 99999;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .orca-modal.orca-modal--open {
+    display: flex;
+  }
+
+  .orca-modal__backdrop {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.55);
+    -webkit-backdrop-filter: blur(4px);
+    backdrop-filter: blur(4px);
+  }
+
+  .orca-modal__dialog {
+    position: relative;
+    background: #fff;
+    max-width: 54rem;
+    width: 90%;
+    max-height: 90vh;
+    overflow-y: auto;
+    border-radius: 20px;
+    padding: 3.2rem;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+  }
+
+  .orca-modal__close {
+    position: absolute;
+    top: 2rem;
+    right: 2rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #666;
+    padding: 0.5rem;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .orca-modal__close:hover {
+    background: #f0f0f0;
+  }
+
+  .orca-modal__title {
+    margin: 0 0 0.6rem;
+    font-size: 2.2rem;
+    letter-spacing: -0.02em;
+    font-weight: 700;
+  }
+
+  .orca-modal__sub {
+    margin: 0 0 2rem;
+    color: #666;
+    font-size: 1.4rem;
+    line-height: 1.4;
+  }
+
+  .orca-form-group {
+    margin-bottom: 1.6rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+
+  .orca-form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.2rem;
+  }
+
+  .orca-form-label {
+    font-size: 1.35rem;
+    font-weight: 600;
+    color: #333;
+  }
+
+  .orca-modal__star-select {
+    display: flex;
+    gap: 0.4rem;
+  }
+
+  .orca-select-star {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0.2rem;
+  }
+
+  .orca-form-input,
+  .orca-form-textarea {
+    width: 100%;
+    padding: 1.2rem 1.4rem;
+    border: 1px solid #d0d0d0;
+    border-radius: 10px;
+    font-size: 1.45rem;
+    box-sizing: border-box;
+    font-family: inherit;
+  }
+
+  .orca-form-input:focus,
+  .orca-form-textarea:focus {
+    outline: none;
+    border-color: var(--orca-reviews-accent, #fb7f20);
+  }
+
+  .orca-modal__submit-btn {
+    width: 100%;
+    padding: 1.4rem;
+    border-radius: 999px;
+    background: var(--orca-reviews-accent, #fb7f20);
+    color: #fff;
+    border: none;
+    font-size: 1.6rem;
+    font-weight: 650;
+    cursor: pointer;
+    margin-top: 1rem;
+    transition: opacity 0.2s ease;
+  }
+
+  .orca-modal__submit-btn:hover {
+    opacity: 0.92;
+  }
+
+  .orca-modal__success {
+    text-align: center;
+    padding: 2.4rem 0;
+  }
+
+  .orca-modal__success h4 {
+    font-size: 1.8rem;
+    margin: 0 0 0.8rem;
+  }
+
+  .orca-modal__success p {
+    font-size: 1.4rem;
+    color: #555;
+    margin: 0;
+  }
+
+  @media screen and (min-width: 750px) {
+    .orca-reviews__header {
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: flex-end;
+    }
+
+    .orca-reviews__grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+{%- endstyle -%}
+
+<section id="shopify-section-{{ section.id }}" class="shopify-section section section-orca-customer-reviews">
+  <div class="orca-reviews-section color-{{ section.settings.color_scheme }} gradient">
+    <div class="page-width section-{{ section.id }}-padding">
+      <div class="orca-reviews__container">
+        
+        <!-- Header & Summary -->
+        <header class="orca-reviews__header">
+          <div class="orca-reviews__header-left">
+            <p class="orca-reviews__badge">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="currentColor"/>
+              </svg>
+              <span>{{ section.settings.badge_text | default: 'Verified Customer Reviews' }}</span>
+            </p>
+            <h2 id="CustomerReviewsHeading-{{ section.id }}" class="orca-reviews__title {{ section.settings.heading_size | default: 'h1' }}">
+              {{ section.settings.heading | default: 'Customer Reviews' }}
+            </h2>
+            
+            <div class="orca-reviews__score-box">
+              <span class="orca-reviews__score-number">{{ section.settings.score_number | default: '4.9' }}</span>
+              <div class="orca-reviews__score-details">
+                <div class="orca-reviews__stars" aria-label="{{ section.settings.score_number | default: '4.9' }} out of 5 stars">
+                  {%- for i in (1..5) -%}
+                    <svg class="orca-star" width="18" height="18" viewBox="0 0 24 24" fill="var(--orca-star-color)">
+                      <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                    </svg>
+                  {%- endfor -%}
+                </div>
+                <p class="orca-reviews__count-text">
+                  Based on {{ section.blocks.size | default: 6 }} verified reviews
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="orca-reviews__header-right">
+            <!-- Breakdown Bars -->
+            <div class="orca-reviews__breakdown">
+              <div class="orca-reviews__bar-row">
+                <span class="orca-reviews__bar-label">5 ★</span>
+                <div class="orca-reviews__bar-track">
+                  <div class="orca-reviews__bar-fill" style="width: {{ section.settings.pct_5 | default: 85 }}%;"></div>
+                </div>
+                <span class="orca-reviews__bar-pct">{{ section.settings.pct_5 | default: 85 }}%</span>
+              </div>
+              <div class="orca-reviews__bar-row">
+                <span class="orca-reviews__bar-label">4 ★</span>
+                <div class="orca-reviews__bar-track">
+                  <div class="orca-reviews__bar-fill" style="width: {{ section.settings.pct_4 | default: 15 }}%;"></div>
+                </div>
+                <span class="orca-reviews__bar-pct">{{ section.settings.pct_4 | default: 15 }}%</span>
+              </div>
+              <div class="orca-reviews__bar-row">
+                <span class="orca-reviews__bar-label">3 ★</span>
+                <div class="orca-reviews__bar-track">
+                  <div class="orca-reviews__bar-fill" style="width: 0%;"></div>
+                </div>
+                <span class="orca-reviews__bar-pct">0%</span>
+              </div>
+            </div>
+
+            <!-- Action Button -->
+            <button
+              type="button"
+              class="orca-reviews__write-btn"
+              onclick="document.getElementById('OrcaReviewModal-{{ section.id }}').classList.add('orca-modal--open')"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 20h9"/>
+                <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/>
+              </svg>
+              <span>{{ section.settings.write_btn_text | default: 'Write a review' }}</span>
+            </button>
+          </div>
+        </header>
+
+        <!-- Reviews Grid -->
+        <div class="orca-reviews__grid">
+          {%- for block in section.blocks -%}
+            <article class="orca-review-card" aria-label="Review by {{ block.settings.author | escape }}" {{ block.shopify_attributes }}>
+              <div class="orca-review-card__header">
+                <div class="orca-review-card__stars">
+                  {%- assign rating_val = block.settings.rating | default: 5 -%}
+                  {%- for i in (1..5) -%}
+                    {%- if i <= rating_val -%}
+                      <svg class="orca-star" width="16" height="16" viewBox="0 0 24 24" fill="var(--orca-star-color)">
+                        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                      </svg>
+                    {%- else -%}
+                      <svg class="orca-star" width="16" height="16" viewBox="0 0 24 24" fill="#E0E0E0">
+                        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                      </svg>
+                    {%- endif -%}
+                  {%- endfor -%}
+                </div>
+                {%- if block.settings.verified -%}
+                  <span class="orca-review-card__verified">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <polyline points="20 6 9 17 4 12"/>
+                    </svg>
+                    {{ block.settings.verified_label | default: 'Verified Buyer' }}
+                  </span>
+                {%- endif -%}
+              </div>
+
+              {%- if block.settings.title != blank -%}
+                <h3 class="orca-review-card__title">{{ block.settings.title | escape }}</h3>
+              {%- endif -%}
+
+              {%- if block.settings.body != blank -%}
+                <p class="orca-review-card__body">{{ block.settings.body | escape }}</p>
+              {%- endif -%}
+
+              <footer class="orca-review-card__footer">
+                <div class="orca-review-card__author-info">
+                  <span class="orca-review-card__name">{{ block.settings.author | escape }}</span>
+                  {%- if block.settings.date != blank -%}
+                    <span class="orca-review-card__date">{{ block.settings.date | escape }}</span>
+                  {%- endif -%}
+                </div>
+                
+                <button
+                  type="button"
+                  class="orca-review-card__helpful-btn"
+                  onclick="const s=this.querySelector('.helpful-num'); s.innerText = parseInt(s.innerText)+1; this.classList.add('voted'); this.disabled=true;"
+                  aria-label="Mark review as helpful"
+                >
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/>
+                  </svg>
+                  <span>Helpful (<span class="helpful-num">{{ block.settings.helpful_count | default: 15 }}</span>)</span>
+                </button>
+              </footer>
+            </article>
+          {%- endfor -%}
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive Write a Review Modal -->
+  <div id="OrcaReviewModal-{{ section.id }}" class="orca-modal" role="dialog" aria-modal="true" aria-labelledby="ModalTitle-{{ section.id }}">
+    <div class="orca-modal__backdrop" onclick="document.getElementById('OrcaReviewModal-{{ section.id }}').classList.remove('orca-modal--open')"></div>
+    <div class="orca-modal__dialog">
+      <button
+        type="button"
+        class="orca-modal__close"
+        onclick="document.getElementById('OrcaReviewModal-{{ section.id }}').classList.remove('orca-modal--open')"
+        aria-label="Close review dialog"
+      >
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+
+      <div class="orca-modal__content">
+        <h3 id="ModalTitle-{{ section.id }}" class="orca-modal__title">{{ section.settings.modal_title | default: 'Write a Review' }}</h3>
+        <p class="orca-modal__sub">Share your feedback about {{ product.title | default: 'Petova' }}</p>
+
+        <form id="OrcaReviewForm-{{ section.id }}" onsubmit="event.preventDefault(); document.getElementById('OrcaReviewForm-{{ section.id }}').style.display='none'; document.getElementById('OrcaReviewSuccess-{{ section.id }}').style.display='block';">
+          <div class="orca-form-group">
+            <label class="orca-form-label">Overall Rating</label>
+            <div class="orca-modal__star-select">
+              {%- for star_num in (1..5) -%}
+                <button type="button" class="orca-select-star" data-star="{{ star_num }}" onclick="document.querySelectorAll('#OrcaReviewModal-{{ section.id }} .orca-select-star').forEach((s, idx) => s.querySelector('svg').style.fill = idx < {{ star_num }} ? '#E6A23C' : '#D0D0D0');">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="#E6A23C">
+                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                  </svg>
+                </button>
+              {%- endfor -%}
+            </div>
+          </div>
+
+          <div class="orca-form-group">
+            <label for="RevTitle-{{ section.id }}" class="orca-form-label">Review Headline</label>
+            <input type="text" id="RevTitle-{{ section.id }}" class="orca-form-input" placeholder="Give your review a title" required>
+          </div>
+
+          <div class="orca-form-group">
+            <label for="RevBody-{{ section.id }}" class="orca-form-label">Review Details</label>
+            <textarea id="RevBody-{{ section.id }}" class="orca-form-textarea" rows="4" placeholder="What did you like or dislike about this product?" required></textarea>
+          </div>
+
+          <div class="orca-form-row">
+            <div class="orca-form-group">
+              <label for="RevName-{{ section.id }}" class="orca-form-label">Your Name</label>
+              <input type="text" id="RevName-{{ section.id }}" class="orca-form-input" placeholder="e.g. Sarah M." required>
+            </div>
+            <div class="orca-form-group">
+              <label for="RevEmail-{{ section.id }}" class="orca-form-label">Email Address</label>
+              <input type="email" id="RevEmail-{{ section.id }}" class="orca-form-input" placeholder="name@example.com" required>
+            </div>
+          </div>
+
+          <button type="submit" class="orca-modal__submit-btn">
+            Submit Review
+          </button>
+        </form>
+
+        <div id="OrcaReviewSuccess-{{ section.id }}" class="orca-modal__success" style="display: none;">
+          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin: 0 auto 1.2rem; color: #108474;">
+            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+            <polyline points="22 4 12 14.01 9 11.01"/>
+          </svg>
+          <h4>Thank you for your review!</h4>
+          <p>Your review has been submitted and will appear shortly after verification.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Customer Reviews",
+  "tag": "section",
+  "class": "section section-orca-customer-reviews",
+  "settings": [
+    {
+      "type": "text",
+      "id": "badge_text",
+      "label": "Badge Text",
+      "default": "Verified Customer Reviews"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Customer Reviews"
+    },
+    {
+      "type": "select",
+      "id": "heading_size",
+      "label": "Heading Size",
+      "options": [
+        { "value": "h2", "label": "Small" },
+        { "value": "h1", "label": "Medium" },
+        { "value": "h0", "label": "Large" }
+      ],
+      "default": "h1"
+    },
+    {
+      "type": "text",
+      "id": "score_number",
+      "label": "Overall Score",
+      "default": "4.9"
+    },
+    {
+      "type": "text",
+      "id": "write_btn_text",
+      "label": "Write Review Button",
+      "default": "Write a review"
+    },
+    {
+      "type": "range",
+      "id": "pct_5",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "%",
+      "label": "5-Star Percentage",
+      "default": 85
+    },
+    {
+      "type": "range",
+      "id": "pct_4",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "%",
+      "label": "4-Star Percentage",
+      "default": 15
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "Color Scheme",
+      "default": "background-1"
+    },
+    {
+      "type": "color",
+      "id": "accent_color",
+      "label": "Accent Color",
+      "default": "#fb7f20"
+    },
+    {
+      "type": "color",
+      "id": "star_color",
+      "label": "Star Color",
+      "default": "#E6A23C"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Padding Top",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Padding Bottom",
+      "default": 48
+    }
+  ],
+  "blocks": [
+    {
+      "type": "review",
+      "name": "Review Card",
+      "settings": [
+        {
+          "type": "range",
+          "id": "rating",
+          "min": 1,
+          "max": 5,
+          "step": 1,
+          "label": "Rating Stars",
+          "default": 5
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Review Title",
+          "default": "Exceptional quality and daily comfort"
+        },
+        {
+          "type": "textarea",
+          "id": "body",
+          "label": "Review Content",
+          "default": "Exceeded my expectations right out of the box. Beautiful craftsmanship, seamless functionality, and great packaging."
+        },
+        {
+          "type": "text",
+          "id": "author",
+          "label": "Author Name",
+          "default": "Sarah M."
+        },
+        {
+          "type": "text",
+          "id": "date",
+          "label": "Review Date",
+          "default": "2026-10-12"
+        },
+        {
+          "type": "checkbox",
+          "id": "verified",
+          "label": "Verified Buyer Badge",
+          "default": true
+        },
+        {
+          "type": "text",
+          "id": "verified_label",
+          "label": "Verified Label",
+          "default": "Verified Buyer"
+        },
+        {
+          "type": "number",
+          "id": "helpful_count",
+          "label": "Helpful Upvotes",
+          "default": 18
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Customer Reviews"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,62 @@
+{
+  "handle": "golden-retriever-christmas-advent-calendar-blind-box-acrylic-dog-ornament-holiday-tree-decoration-gift",
+  "suffix": "lp-golden-retriever-christmas-advent-calendar-blind-box-acry",
+  "url": "http://127.0.0.1:9292/products/golden-retriever-christmas-advent-calendar-blind-box-acrylic-dog-ornament-holiday-tree-decoration-gift?view=lp-golden-retriever-christmas-advent-calendar-blind-box-acry",
+  "at": "2026-11-29T01:01:31.357Z",
+  "pass": true,
+  "issues": [
+    "note (pre-existing theme issue, not a landing error): related-products: Liquid error (snippets/card-image-swatches line 169): invalid url input)"
+  ],
+  "viewports": {
+    "desktop": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [
+        "related-products: Liquid error (snippets/card-image-swatches line 169): invalid url input)"
+      ],
+      "title": "Golden Retriever Christmas Advent Calendar Blind Box Acrylic Dog Ornament Holiday Tree Decoration Gift",
+      "h1": 1,
+      "plSections": 6,
+      "benefits": 6,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 1,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    },
+    "mobile": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [
+        "related-products: Liquid error (snippets/card-image-swatches line 169): invalid url input)"
+      ],
+      "title": "Golden Retriever Christmas Advent Calendar Blind Box Acrylic Dog Ornament Holiday Tree Decoration Gift",
+      "h1": 1,
+      "plSections": 6,
+      "benefits": 6,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 1,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    }
+  },
+  "ctaScroll": true,
+  "atc": "sold out - button disabled (expected for unavailable variant)"
+}

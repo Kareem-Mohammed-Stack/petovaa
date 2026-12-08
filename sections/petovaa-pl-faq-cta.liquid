@@ -1,0 +1,122 @@
+{{ 'petovaa-pl.css' | asset_url | stylesheet_tag }}
+<div
+  id="pl-faq-{{ section.id }}"
+  class="pl pl-faq-sec gradient color-{{ section.settings.faq_scheme }}"
+  style="--pl-pt: {{ section.settings.padding_top }}px; --pl-pb: {{ section.settings.padding_bottom }}px;"
+>
+  <div class="pl-wrap pl-wrap--narrow">
+    {%- if section.settings.faq_heading != blank -%}
+      <div class="pl-head pl-reveal">
+        <h2 class="pl-h2">{{ section.settings.faq_heading | escape }}</h2>
+      </div>
+    {%- endif -%}
+    <div class="pl-faq pl-reveal">
+      {%- for block in section.blocks -%}
+        {%- if block.type == 'faq' or block.type == 'policies' -%}
+          <details {{ block.shopify_attributes }}>
+            <summary>{{ block.settings.question | escape }}</summary>
+            <div class="pl-faq__a">
+              {%- if block.type == 'faq' -%}
+                {{ block.settings.answer }}
+              {%- else -%}
+                {%- liquid
+                  assign ship_url = shop.shipping_policy.url
+                  assign refund_url = shop.refund_policy.url
+                  assign ship_label = block.settings.shipping_label | escape
+                  assign refund_label = block.settings.refund_label | escape
+                  assign ship_link = ship_label
+                  if ship_url != blank
+                    assign ship_link = '<a href="' | append: ship_url | append: '">' | append: ship_label | append: '</a>'
+                  endif
+                  assign refund_link = refund_label
+                  if refund_url != blank
+                    assign refund_link = '<a href="' | append: refund_url | append: '">' | append: refund_label | append: '</a>'
+                  endif
+                  assign policy_text = block.settings.answer | escape | replace: '{shipping_policy}', ship_link | replace: '{refund_policy}', refund_link
+                -%}
+                <p>{{ policy_text }}</p>
+              {%- endif -%}
+            </div>
+          </details>
+        {%- endif -%}
+      {%- endfor -%}
+    </div>
+  </div>
+</div>
+
+<div
+  id="pl-cta-{{ section.id }}"
+  class="pl pl-cta gradient color-{{ section.settings.cta_scheme }}"
+  style="--pl-pt: {{ section.settings.padding_top }}px; --pl-pb: {{ section.settings.padding_bottom }}px;"
+>
+  <div class="pl-wrap pl-wrap--narrow pl-reveal">
+    {%- if section.settings.cta_heading != blank -%}
+      <h2 class="pl-h2">{{ section.settings.cta_heading | escape }}</h2>
+    {%- endif -%}
+    {%- if section.settings.cta_text != blank -%}
+      <div class="pl-lead">{{ section.settings.cta_text | escape | newline_to_br }}</div>
+    {%- endif -%}
+    {%- if section.settings.show_price -%}
+      <p class="pl-price">
+        {%- if section.settings.price_prefix != blank -%}<span>{{ section.settings.price_prefix | escape }} </span>{%- endif -%}
+        {%- if product.compare_at_price > product.price -%}<s>{{ product.compare_at_price | money }}</s> {% endif -%}
+        <span>{{ product.price | money }}</span>
+      </p>
+    {%- endif -%}
+    {%- if section.settings.cta_label != blank -%}
+      <a class="pl-btn" href="#" data-pl-scroll>{{ section.settings.cta_label | escape }}</a>
+    {%- endif -%}
+  </div>
+</div>
+
+<script src="{{ 'petovaa-pl.js' | asset_url }}" defer="defer"></script>
+
+{% schema %}
+{
+  "name": "PL: FAQ and final CTA",
+  "tag": "section",
+  "class": "section",
+  "enabled_on": { "templates": ["product"] },
+  "settings": [
+    { "type": "header", "content": "FAQ" },
+    { "type": "color_scheme", "id": "faq_scheme", "label": "FAQ color scheme", "default": "background-1" },
+    { "type": "text", "id": "faq_heading", "label": "FAQ heading", "default": "Frequently asked questions" },
+    { "type": "header", "content": "Final call to action" },
+    { "type": "color_scheme", "id": "cta_scheme", "label": "CTA color scheme", "default": "accent-2" },
+    { "type": "text", "id": "cta_heading", "label": "Heading", "default": "Call to action heading" },
+    { "type": "textarea", "id": "cta_text", "label": "Text" },
+    { "type": "checkbox", "id": "show_price", "label": "Show the product price", "default": true },
+    { "type": "text", "id": "price_prefix", "label": "Text before the price (optional)" },
+    { "type": "text", "id": "cta_label", "label": "Button label (scrolls to the buy box)", "default": "Choose your option" },
+    { "type": "header", "content": "Spacing" },
+    { "type": "range", "id": "padding_top", "min": 0, "max": 140, "step": 4, "unit": "px", "label": "Top padding", "default": 72 },
+    { "type": "range", "id": "padding_bottom", "min": 0, "max": 140, "step": 4, "unit": "px", "label": "Bottom padding", "default": 72 }
+  ],
+  "blocks": [
+    {
+      "type": "faq",
+      "name": "Question",
+      "settings": [
+        { "type": "text", "id": "question", "label": "Question", "default": "Question" },
+        { "type": "richtext", "id": "answer", "label": "Answer", "default": "<p>Answer.</p>" }
+      ]
+    },
+    {
+      "type": "policies",
+      "name": "Question + policy links",
+      "settings": [
+        { "type": "text", "id": "question", "label": "Question", "default": "How do shipping and returns work?" },
+        { "type": "textarea", "id": "answer", "label": "Answer ({shipping_policy} and {refund_policy} become links)", "default": "See our {shipping_policy} and {refund_policy}." },
+        { "type": "text", "id": "shipping_label", "label": "Shipping policy link text", "default": "shipping policy" },
+        { "type": "text", "id": "refund_label", "label": "Refund policy link text", "default": "refund policy" }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "PL: FAQ and final CTA",
+      "blocks": [{ "type": "faq" }, { "type": "faq" }, { "type": "policies" }]
+    }
+  ]
+}
+{% endschema %}

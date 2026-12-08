@@ -1,0 +1,612 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "title_JizAxD": {
+          "type": "title",
+          "settings": {
+            "title_size": 28,
+            "title_height": 120,
+            "text_transform": "none"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "price_style": "price",
+            "price_size": 23,
+            "badge_text_1": 13,
+            "price_first": false,
+            "badge_bg_1": "#fb7f20",
+            "badge_price_1": "#ffffff",
+            "price_size_2": 1,
+            "badge_price": "#8b8d8f",
+            "price_bold_2": false,
+            "sale_price_color": "#fb7f20",
+            "regular_price_color": "#212121",
+            "price_bold": true,
+            "badge_hide": false,
+            "taxes_hide": true,
+            "shipping_hide": true,
+            "padding_top": 4,
+            "padding_bottom": 4
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "label_style": "body",
+            "font_size": 14,
+            "font_style": "normal",
+            "swatchType": "variantImage",
+            "optionName": "Color",
+            "swatchStyle": "square-round-corners",
+            "swatchSize": 48,
+            "swatchHeight": 48,
+            "size_trigger": "Size",
+            "chart_id": "Size Chart",
+            "size_page": ""
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_full_button": true,
+            "lm_main_button": "#fb7f20",
+            "lm_main_button_gr": "linear-gradient(108deg, #fb7f20, #e06810 68%)",
+            "lm_main_text": "#ffffff",
+            "lm_button_animation": "glowing",
+            "show_gift_card_recipient": true,
+            "skip_cart": false,
+            "cart_text": ""
+          }
+        },
+        "payment_WzytkV": {
+          "type": "payment",
+          "settings": {
+            "original": "custom",
+            "payment_icon": "visa,master,paypal,apple_pay,shopify-pay,google-pay",
+            "payment_content_alignment": "center"
+          }
+        },
+        "icon_with_text": {
+          "type": "icon-with-text",
+          "settings": {
+            "layout": "horizontal",
+            "color_scheme": "accent-2",
+            "icon_font_size": 11,
+            "icon_1": "box",
+            "heading_1": "<strong>FREE SHIPPING WORLDWIDE</strong>",
+            "icon_2": "return",
+            "heading_2": "<strong>14 DAY RETURNS</strong>",
+            "icon_3": "chat_bubble",
+            "heading_3": "<strong>24/7 SUPPORT</strong>"
+          }
+        },
+        "collapsible_description_J7mCJj": {
+          "type": "collapsible_description",
+          "settings": {
+            "heading": "Description",
+            "icon": "none",
+            "content": "",
+            "page": ""
+          }
+        },
+        "tab_shipping": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Shipping Policy",
+            "icon": "none",
+            "content": "<p>Shipping takes around 14 business days. All orders include tracked shipping.</p>",
+            "page": ""
+          }
+        },
+        "tab_returns": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Return Policy",
+            "icon": "none",
+            "content": "<p>Your satisfaction is our priority. You may return eligible items within 14 days of delivery. Refunds are issued within 14 days after we receive and approve your return.</p>",
+            "page": ""
+          }
+        },
+        "tab_service": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Customer Service",
+            "icon": "none",
+            "content": "<p>Need help? Our friendly team is just an email away.</p><p><a href=\"mailto:petova.global@gmail.com\">petova.global@gmail.com</a></p>",
+            "page": ""
+          }
+        },
+        "pl_badge": {
+          "type": "text",
+          "settings": {
+            "text": "Pop-up teaser toy · Battery powered · Orange or green",
+            "text_style": "body"
+          }
+        },
+        "pl_benefits": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{% render 'petovaa-pl-benefits', items: 'target|6 holes, teasers pop up at random;;paw|Triggers natural hunting instincts;;home|Solo play while you are busy or away;;battery|AA or rechargeable battery set;;shield|Wide plate that does not tip over;;move|Light 300 g body, easy to move' %}"
+          }
+        }
+      },
+      "block_order": [
+        "title_JizAxD",
+        "pl_badge",
+        "pl_benefits",
+        "price",
+        "variant_picker",
+        "buy_buttons",
+        "payment_WzytkV",
+        "icon_with_text",
+        "collapsible_description_J7mCJj",
+        "tab_shipping",
+        "tab_returns",
+        "tab_service"
+      ],
+      "custom_css": [],
+      "settings": {
+        "enable_sticky_info": true,
+        "show_feature_media": true,
+        "color_scheme": "",
+        "show_container": false,
+        "container_radius": 10,
+        "container_padding": 30,
+        "container_color": "#ffffff",
+        "container_border_color": "#87725d",
+        "container_text": "",
+        "container_text_bg": "#212121",
+        "container_text_txt": "#ffffff",
+        "show_container_mb": false,
+        "container_padding_mb": 20,
+        "container_radius_mb": 8,
+        "container_color_mb": "#ffffff",
+        "container_border_color_mb": "#87725d",
+        "media_size": "medium",
+        "constrain_to_viewport": false,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail",
+        "thumbnail_size": 70,
+        "thumbnail_radius": 4,
+        "media_position": "left",
+        "image_zoom": "none",
+        "mobile_thumbnails": "show",
+        "show_full_image": true,
+        "first_image_size": 100,
+        "second_image_size": 0,
+        "hide_variants": true,
+        "enable_video_looping": true,
+        "padding_top": 8,
+        "padding_bottom": 76,
+        "padding_top_mb": 0,
+        "padding_bottom_mb": 36
+      }
+    },
+    "pl_01_hero": {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "inverse",
+        "eyebrow": "Interactive cat toy",
+        "heading": "Whack-a-mole, for cats.",
+        "text": "Six holes, one hidden teaser at a time. Teasers pop up and retract at random, so your indoor cat gets something to watch, stalk and swat while you are busy.",
+        "cta_label": "Choose your style",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 4,
+        "image_alt": "Orange round cat toy with a white top and colorful teasers sticking out of its holes, on a white background",
+        "padding_top": 72,
+        "padding_bottom": 72
+      },
+      "blocks": {
+        "stat_1": {
+          "type": "stat",
+          "settings": {
+            "value": "6 holes",
+            "label": "random pop-up teasers"
+          }
+        },
+        "stat_2": {
+          "type": "stat",
+          "settings": {
+            "value": "300 g",
+            "label": "lightweight body"
+          }
+        },
+        "stat_3": {
+          "type": "stat",
+          "settings": {
+            "value": "2 colors",
+            "label": "orange or green"
+          }
+        }
+      },
+      "block_order": [
+        "stat_1",
+        "stat_2",
+        "stat_3"
+      ]
+    },
+    "pl_02_image_text": {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "scheme-c8c05c75-1914-4148-9446-95aa92ade006",
+        "image_position": "left",
+        "eyebrow": "Made for indoor hunters",
+        "heading": "Never the same move twice",
+        "text": "Cats love prey that is hard to predict. Here the teasers appear and disappear from different holes at random, which keeps your cat guessing and gives them a reason to pounce.",
+        "cta_label": "",
+        "product_image_index": 1,
+        "image_alt": "Orange kitten leaping toward the orange pop-up teaser toy on a beige rug",
+        "padding_top": 72,
+        "padding_bottom": 72
+      },
+      "blocks": {
+        "bullet_1": {
+          "type": "bullet",
+          "settings": {
+            "text": "Random expansion and contraction from 6 holes"
+          }
+        },
+        "bullet_2": {
+          "type": "bullet",
+          "settings": {
+            "text": "Colorful teasers to catch your cat’s eye"
+          }
+        },
+        "bullet_3": {
+          "type": "bullet",
+          "settings": {
+            "text": "Designed for indoor play"
+          }
+        }
+      },
+      "block_order": [
+        "bullet_1",
+        "bullet_2",
+        "bullet_3"
+      ]
+    },
+    "pl_03_features": {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "color_scheme": "accent-2",
+        "heading": "Easy for you, fun for them",
+        "columns": "3",
+        "padding_top": 72,
+        "padding_bottom": 72
+      },
+      "blocks": {
+        "feature_1": {
+          "type": "feature",
+          "settings": {
+            "title": "Plays on its own",
+            "text": "Built for self-entertainment, so your cat has something to do when you are busy or out of the house."
+          }
+        },
+        "feature_2": {
+          "type": "feature",
+          "settings": {
+            "title": "Switch on and go",
+            "text": "No assembly. Put in the batteries, flip the switch and the teasers start popping up."
+          }
+        },
+        "feature_3": {
+          "type": "feature",
+          "settings": {
+            "title": "Choose your power",
+            "text": "Pick standard AA batteries or a rechargeable battery set, depending on the option you select."
+          }
+        },
+        "feature_4": {
+          "type": "feature",
+          "settings": {
+            "title": "Tough plastic",
+            "text": "Made from pet-safe plastic that resists biting and scratching during active play."
+          }
+        },
+        "feature_5": {
+          "type": "feature",
+          "settings": {
+            "title": "Light and portable",
+            "text": "At about 300 g it is easy to carry from room to room."
+          }
+        },
+        "feature_6": {
+          "type": "feature",
+          "settings": {
+            "title": "Wide, steady base",
+            "text": "The wider plate is designed to stay put while your cat plays around it."
+          }
+        }
+      },
+      "block_order": [
+        "feature_1",
+        "feature_2",
+        "feature_3",
+        "feature_4",
+        "feature_5",
+        "feature_6"
+      ]
+    },
+    "pl_04_image_text": {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "background-1",
+        "image_position": "right",
+        "eyebrow": "Room to play",
+        "heading": "A wide plate with 360° of playing space",
+        "text": "Your cat can come at it from any side. The wide, stable plate is built to stay in place while they paw, pounce and circle the teasers.",
+        "cta_label": "",
+        "product_image_index": 2,
+        "image_alt": "Ginger and white cat resting a paw on the wide orange plate of the toy while reaching for the colorful teasers",
+        "padding_top": 72,
+        "padding_bottom": 72
+      },
+      "blocks": {
+        "bullet_1": {
+          "type": "bullet",
+          "settings": {
+            "text": "Open 360° play area"
+          }
+        },
+        "bullet_2": {
+          "type": "bullet",
+          "settings": {
+            "text": "Wider plate that is stable and does not tip over"
+          }
+        },
+        "bullet_3": {
+          "type": "bullet",
+          "settings": {
+            "text": "Compact enough for any living space"
+          }
+        }
+      },
+      "block_order": [
+        "bullet_1",
+        "bullet_2",
+        "bullet_3"
+      ]
+    },
+    "pl_05_steps": {
+      "type": "petovaa-pl-steps",
+      "settings": {
+        "color_scheme": "inverse",
+        "heading": "Ready in three steps",
+        "padding_top": 72,
+        "padding_bottom": 72
+      },
+      "blocks": {
+        "step_1": {
+          "type": "step",
+          "settings": {
+            "title": "Add batteries",
+            "text": "Insert the batteries for your option, standard or rechargeable set."
+          }
+        },
+        "step_2": {
+          "type": "step",
+          "settings": {
+            "title": "Switch it on",
+            "text": "Turn the switch on and the teasers start to pop up from the holes at random."
+          }
+        },
+        "step_3": {
+          "type": "step",
+          "settings": {
+            "title": "Let your cat play",
+            "text": "Place it on the floor and watch. Put it away when playtime is over."
+          }
+        }
+      },
+      "block_order": [
+        "step_1",
+        "step_2",
+        "step_3"
+      ]
+    },
+    "pl_06_specs": {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "background-1",
+        "specs_heading": "Specifications",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Good to know",
+        "padding_top": 72,
+        "padding_bottom": 72
+      },
+      "blocks": {
+        "spec_1": {
+          "type": "spec",
+          "settings": {
+            "label": "Material",
+            "value": "Plastic"
+          }
+        },
+        "spec_2": {
+          "type": "spec",
+          "settings": {
+            "label": "Weight",
+            "value": "300 g (single item) / 270 g net product weight"
+          }
+        },
+        "spec_3": {
+          "type": "spec",
+          "settings": {
+            "label": "Power supply",
+            "value": "Battery-powered: standard AA batteries or rechargeable battery set"
+          }
+        },
+        "spec_4": {
+          "type": "spec",
+          "settings": {
+            "label": "Colors",
+            "value": "Orange, Green"
+          }
+        },
+        "spec_5": {
+          "type": "spec",
+          "settings": {
+            "label": "Options",
+            "value": "6-hole retractable tray in orange or green; also offered with standard or rechargeable battery set"
+          }
+        },
+        "spec_6": {
+          "type": "spec",
+          "settings": {
+            "label": "Use",
+            "value": "Indoor"
+          }
+        },
+        "spec_7": {
+          "type": "spec",
+          "settings": {
+            "label": "In the box",
+            "value": "Electric cat toy x 1, battery set x 1 (depending on the option selected)"
+          }
+        },
+        "note_8": {
+          "type": "note",
+          "settings": {
+            "text": "This is a play toy, not a chew toy. Supervise play and put it away afterwards."
+          }
+        },
+        "note_9": {
+          "type": "note",
+          "settings": {
+            "text": "Every cat reacts differently. Some pounce right away, others watch for a few sessions first."
+          }
+        }
+      },
+      "block_order": [
+        "spec_1",
+        "spec_2",
+        "spec_3",
+        "spec_4",
+        "spec_5",
+        "spec_6",
+        "spec_7",
+        "note_8",
+        "note_9"
+      ]
+    },
+    "pl_07_faq_cta": {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "background-1",
+        "faq_heading": "Frequently asked questions",
+        "cta_scheme": "accent-2",
+        "cta_heading": "Give your cat something to hunt.",
+        "cta_text": "Pick orange or green, choose your battery option and bring the pop-up game home.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Choose your style",
+        "padding_top": 72,
+        "padding_bottom": 72
+      },
+      "blocks": {
+        "faq_1": {
+          "type": "faq",
+          "settings": {
+            "question": "How does it work?",
+            "answer": "<p>Six holes in the top have retractable teasers that pop up and pull back at random, which encourages your cat to stalk and swat.</p>"
+          }
+        },
+        "faq_2": {
+          "type": "faq",
+          "settings": {
+            "question": "What power does it use?",
+            "answer": "<p>Batteries. You can choose standard AA batteries or a rechargeable battery set, depending on the option you select.</p>"
+          }
+        },
+        "faq_3": {
+          "type": "faq",
+          "settings": {
+            "question": "Are batteries included?",
+            "answer": "<p>The packing list includes a battery set depending on the option you choose. Check the option name, which states standard battery or rechargeable battery set.</p>"
+          }
+        },
+        "faq_4": {
+          "type": "faq",
+          "settings": {
+            "question": "Is it safe for my cat?",
+            "answer": "<p>It is made from pet-safe plastic that resists biting and scratching. It is a play toy rather than a chew toy, so supervise play.</p>"
+          }
+        },
+        "faq_5": {
+          "type": "faq",
+          "settings": {
+            "question": "Can I use it outside?",
+            "answer": "<p>It is designed for indoor use.</p>"
+          }
+        },
+        "faq_6": {
+          "type": "faq",
+          "settings": {
+            "question": "Which colors are available?",
+            "answer": "<p>Orange and green.</p>"
+          }
+        },
+        "policies_7": {
+          "type": "policies",
+          "settings": {
+            "question": "How do shipping and returns work?",
+            "answer": "For the full details, see our {shipping_policy} and {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      },
+      "block_order": [
+        "faq_1",
+        "faq_2",
+        "faq_3",
+        "faq_4",
+        "faq_5",
+        "faq_6",
+        "policies_7"
+      ]
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "heading": "You may also like",
+        "heading_size": "h2",
+        "collection_text_alignment": "left",
+        "products_to_show": 8,
+        "columns_desktop": 4,
+        "color_scheme": "background-1",
+        "image_ratio": "adapt",
+        "image_no_crop": true,
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_quick_desc": false,
+        "quick_desc_legth": 90,
+        "quick_desc_size": 13,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    }
+  },
+  "order": [
+    "main",
+    "pl_01_hero",
+    "pl_02_image_text",
+    "pl_03_features",
+    "pl_04_image_text",
+    "pl_05_steps",
+    "pl_06_specs",
+    "pl_07_faq_cta",
+    "related-products"
+  ]
+}

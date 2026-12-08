@@ -1,0 +1,100 @@
+{
+  "handle": "plush-jingle-bell-dog-chew-toy-interactive-rolling-bouncing-ball-for-large-pets",
+  "suffix": "lp-plush-jingle-bell-dog-chew-toy-interactive-rolling-bounci",
+  "badge": "Bell style or electric style",
+  "benefits": [
+    ["bell", "Bell style: photo says a bell"],
+    ["zap", "Electric style shows a USB-C cable"],
+    ["ruler", "Photo prints 6 by 6 inches"],
+    ["weight", "Listing weight 200 g"],
+    ["gift", "Christmas prints on the cover"],
+    ["hand", "Top loop and side fabric tabs"]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "inverse",
+        "eyebrow": "Plush ball",
+        "heading": "A 6 by 6 inch Christmas ball, bell or electric.",
+        "text": "The two options are Bell Style and Electric Style. Photos show the same round plush: a red and green cover printed with a tree, Santa, a snowman, and a reindeer, a fabric loop on top, and short tabs around the seam. A photo prints 6 by 6 inches. The listing says the weight is 200 g and names large breeds over 40 kg. Another photo caption says small and medium dogs.",
+        "cta_label": "Choose bell or electric",
+        "note": "Specifications are provided by the manufacturer. The 6 by 6 inch figure is printed on a product photo.",
+        "product_image_index": 4,
+        "image_alt": "Red and green round plush ball with Christmas prints, a green top loop, and yellow, red, and green side tabs, next to a small dog",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "stat", "settings": {"value": "6 × 6 in", "label": "printed on a photo"}},
+        {"type": "stat", "settings": {"value": "200 g", "label": "listed weight"}},
+        {"type": "stat", "settings": {"value": "2 styles", "label": "bell or electric"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "background-1",
+        "image_position": "left",
+        "eyebrow": "Two different options",
+        "heading": "The bell photo and the electric photo are not the same kit.",
+        "text": "The bell-style image says a built-in bell rings when the ball is shaken. The electric-model image shows the plush ball beside a small white ball with holes and a USB Type-C cable. Its caption lists recording mode, bird calls, cricket sounds, mouse squeaks, cheerful songs, and irregular movement. You choose one option at checkout. The packing list is one pet toy ball.",
+        "cta_label": "Compare the two styles",
+        "product_image_index": 4,
+        "image_alt": "Christmas plush ball with a hanging loop and colorful grab tabs, shown with a running dog",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "bullet", "settings": {"text": "Bell style: a bell inside, per the photo"}},
+        {"type": "bullet", "settings": {"text": "Electric photo: USB-C cable and a white ball"}},
+        {"type": "bullet", "settings": {"text": "Packing list is one toy ball"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "accent-2",
+        "specs_heading": "Listing versus the photos",
+        "footnote": "Dog-size wording does not match across the listing and the photos.",
+        "notes_heading": "Read the size lines together",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "spec", "settings": {"label": "Material", "value": "Plush"}},
+        {"type": "spec", "settings": {"label": "Listed weight", "value": "200 g"}},
+        {"type": "spec", "settings": {"label": "Shape", "value": "Round ball"}},
+        {"type": "spec", "settings": {"label": "Listed functions", "value": "Rolling, bouncing, bell sound"}},
+        {"type": "spec", "settings": {"label": "Written dog size", "value": "Large breeds over 40 kg"}},
+        {"type": "spec", "settings": {"label": "Photo dog size", "value": "Caption says small and medium dogs"}},
+        {"type": "spec", "settings": {"label": "Photo size", "value": "6 by 6 inches"}},
+        {"type": "spec", "settings": {"label": "Pack", "value": "Pet toy ball × 1"}},
+        {"type": "note", "settings": {"text": "The title and specifications say large pets over 40 kg. A product photo says the ball is for small and medium dogs and prints 6 by 6 inches. Those statements are both on the product. No breed chart reconciles them."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "scheme-15ab6c1a-5144-4b7d-a402-482fa31b8c04",
+        "faq_heading": "Ball questions",
+        "cta_scheme": "background-2",
+        "cta_heading": "Bell style or electric style.",
+        "cta_text": "Same Christmas plush in the photos. The electric photo adds a cable and a small white ball.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Pick a style",
+        "padding_top": 56,
+        "padding_bottom": 68
+      },
+      "blocks": [
+        {"type": "faq", "settings": {"question": "What is the difference between the options?", "answer": "<p>Bell Style photos say there is a bell inside that rings when shaken. Electric Style photos show a USB Type-C cable and a small white ball with holes, and print a list of adjustable sounds. They are separate options.</p>"}},
+        {"type": "faq", "settings": {"question": "How big is it?", "answer": "<p>A photo prints 6 by 6 inches. The listing says 200 g. It does not give a centimeter diameter in the written specs.</p>"}},
+        {"type": "faq", "settings": {"question": "Which dogs is it for?", "answer": "<p>The specifications say large breeds over 40 kg, and also say it suits various sizes. A photo caption says small and medium dogs. Use those lines together; the page does not pick one.</p>"}},
+        {"type": "faq", "settings": {"question": "What is in the box?", "answer": "<p>The packing list is one pet toy ball. The electric photo shows a cable and a second small ball; the written packing list does not itemize them.</p>"}},
+        {"type": "policies", "settings": {"question": "How do shipping and returns work?", "answer": "For the full details, see our {shipping_policy} and {refund_policy}.", "shipping_label": "shipping policy", "refund_label": "refund policy"}}
+      ]
+    },
+    {"from_default": "related-products"}
+  ]
+}

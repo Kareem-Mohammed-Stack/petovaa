@@ -1,0 +1,61 @@
+{
+  "handle": "bamboo-adjustable-wooden-dog-bowl-stand-riser-for-large-and-small-pets",
+  "suffix": "lp-bamboo-adjustable-wooden-dog-bowl-stand-riser-for-large-a",
+  "url": "http://127.0.0.1:9292/products/bamboo-adjustable-wooden-dog-bowl-stand-riser-for-large-and-small-pets?view=lp-bamboo-adjustable-wooden-dog-bowl-stand-riser-for-large-a",
+  "at": "2026-11-29T00:26:14.398Z",
+  "pass": true,
+  "issues": [],
+  "viewports": {
+    "desktop": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "Bamboo Adjustable Wooden Dog Bowl Stand Riser for Large and Small Pets",
+      "h1": 1,
+      "plSections": 8,
+      "benefits": 6,
+      "genericLabels": false,
+      "imgs": 3,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 4,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 2,
+      "canonicalOk": true,
+      "jsErrors": []
+    },
+    "mobile": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "Bamboo Adjustable Wooden Dog Bowl Stand Riser for Large and Small Pets",
+      "h1": 1,
+      "plSections": 8,
+      "benefits": 6,
+      "genericLabels": false,
+      "imgs": 3,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 4,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 2,
+      "canonicalOk": true,
+      "jsErrors": []
+    }
+  },
+  "ctaScroll": true,
+  "variantSwitch": {
+    "before": "57023343264116",
+    "after": "57023343329652",
+    "changed": true
+  },
+  "atc": "sold out - button disabled (expected for unavailable variant)"
+}

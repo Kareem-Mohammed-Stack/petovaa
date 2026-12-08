@@ -1,0 +1,48 @@
+.page-title {
+  margin-top: 0;
+  color: #03265c;
+  letter-spacing: -0.03em;
+}
+
+.main-page-title {
+  margin-bottom: 3rem;
+  color: #03265c;
+  text-align: center;
+}
+
+@media screen and (min-width: 750px) {
+  .main-page-title {
+    margin-bottom: 4rem;
+  }
+}
+
+.section-main-page .rte,
+.main-page-title + .rte {
+  color: #03265c;
+  line-height: 1.8;
+  font-size: 1.6rem;
+}
+
+.section-main-page .rte a,
+.main-page-title + .rte a {
+  color: #fb7f20;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.section-main-page .rte a:hover,
+.main-page-title + .rte a:hover {
+  color: #03265c;
+}
+
+.page-placeholder-wrapper {
+  display: flex;
+  justify-content: center;
+}
+
+.page-placeholder {
+  width: 52.5rem;
+  height: 52.5rem;
+}

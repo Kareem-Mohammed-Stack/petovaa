@@ -1,0 +1,572 @@
+{%- style -%}
+  .vcats-{{ section.id }} {
+    --vcats-gap: 1.6rem;
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round }}px;
+  }
+  @media screen and (min-width: 750px) {
+    .vcats-{{ section.id }} {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+{%- endstyle -%}
+
+{%- liquid
+  assign max_items = section.settings.max_collections
+  assign has_picked = false
+  for block in section.blocks
+    if block.settings.collection != blank or block.settings.title != blank
+      assign has_picked = true
+    endif
+  endfor
+-%}
+
+<div class="vcats-{{ section.id }} volas-categories color-{{ section.settings.color_scheme }} gradient">
+  <div class="page-width">
+    <div class="volas-categories__header">
+      {%- if section.settings.kicker != blank -%}
+        <p class="volas-categories__kicker">{{ section.settings.kicker | escape }}</p>
+      {%- endif -%}
+      {%- if section.settings.heading != blank -%}
+        <h2 class="volas-categories__heading {{ section.settings.heading_size }}">
+          {{ section.settings.heading | escape }}
+        </h2>
+      {%- endif -%}
+      {%- if section.settings.subheading != blank -%}
+        <p class="volas-categories__sub">{{ section.settings.subheading | escape }}</p>
+      {%- endif -%}
+    </div>
+
+    <ul
+      class="volas-categories__grid volas-categories__grid--{{ section.settings.columns_desktop }} volas-categories__grid--m{{ section.settings.columns_mobile }}"
+      role="list"
+    >
+      {%- if has_picked -%}
+        {%- for block in section.blocks -%}
+          {%- assign card_collection = block.settings.collection -%}
+          {%- assign card_title = block.settings.title | default: card_collection.title -%}
+          {%- assign card_link = card_collection.url | default: block.settings.link -%}
+          {%- if card_title == blank -%}
+            {%- continue -%}
+          {%- endif -%}
+          {%- if card_link == blank or card_link == routes.collections_url -%}
+            {%- assign card_link = '/collections/all' -%}
+          {%- endif -%}
+          <li class="volas-categories__item" {{ block.shopify_attributes }}>
+            {% render 'volas-category-card',
+              card_collection: card_collection,
+              card_title: card_title,
+              card_link: card_link,
+              card_image: block.settings.image,
+              image_ratio: section.settings.image_ratio,
+              show_count: section.settings.show_count
+            %}
+          </li>
+        {%- endfor -%}
+      {%- else -%}
+        {%- assign shown = 0 -%}
+        {%- for collection in collections -%}
+          {%- if collection.handle == 'frontpage' or collection.handle == 'clothing' -%}
+            {%- continue -%}
+          {%- endif -%}
+          {%- if shown >= max_items -%}
+            {%- break -%}
+          {%- endif -%}
+          {%- assign shown = shown | plus: 1 -%}
+          <li class="volas-categories__item">
+            {% render 'volas-category-card',
+              card_collection: collection,
+              card_title: collection.title,
+              card_link: collection.url,
+              card_image: collection.featured_image,
+              image_ratio: section.settings.image_ratio,
+              show_count: section.settings.show_count
+            %}
+          </li>
+        {%- endfor -%}
+      {%- endif -%}
+    </ul>
+
+    {%- if section.settings.show_view_all -%}
+      <div class="volas-categories__footer">
+        <a href="{{ routes.collections_url }}" class="volas-categories__all">
+          {{ section.settings.view_all_label | escape }}
+          <span aria-hidden="true">→</span>
+        </a>
+      </div>
+    {%- endif -%}
+  </div>
+</div>
+
+<style>
+  .volas-categories__header {
+    text-align: center;
+    max-width: 68rem;
+    margin: 0 auto 3.2rem;
+  }
+  .volas-categories__kicker {
+    margin: 0 0 0.8rem;
+    font-size: 1.2rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: #fb7f20;
+  }
+  .volas-categories__heading {
+    margin: 0;
+    letter-spacing: -0.03em;
+    color: #03265c;
+  }
+  .volas-categories__sub {
+    margin: 1rem 0 0;
+    font-size: 1.6rem;
+    line-height: 1.5;
+    color: #03265c;
+    opacity: 0.76;
+  }
+  .volas-categories__grid {
+    display: grid;
+    gap: var(--vcats-gap, 1.6rem);
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .volas-categories__grid--2 { grid-template-columns: 1fr; }
+  .volas-categories__grid--3 { grid-template-columns: 1fr; }
+  .volas-categories__grid--4 { grid-template-columns: 1fr; }
+  .volas-categories__grid--5,
+  .volas-categories__grid--6 {
+    grid-auto-flow: column;
+    grid-auto-columns: calc((100% - 2rem) / 2.25);
+    gap: 1.2rem;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding-bottom: 0.4rem;
+  }
+  .volas-categories__grid--5::-webkit-scrollbar,
+  .volas-categories__grid--6::-webkit-scrollbar {
+    display: none;
+  }
+  .volas-categories__grid--5 .volas-categories__item,
+  .volas-categories__grid--6 .volas-categories__item {
+    scroll-snap-align: start;
+  }
+  @media screen and (min-width: 750px) {
+    .volas-categories__grid--m2,
+    .volas-categories__grid--2 { grid-template-columns: repeat(2, 1fr); }
+    .volas-categories__grid--3 { grid-template-columns: repeat(3, 1fr); }
+    .volas-categories__grid--4 { grid-template-columns: repeat(4, 1fr); }
+    .volas-categories__grid--5,
+    .volas-categories__grid--6 {
+      grid-template-columns: none;
+      grid-auto-columns: calc((100% - 4.2rem) / 3.4);
+      gap: 1.4rem;
+    }
+  }
+  @media screen and (min-width: 990px) {
+    .volas-categories__grid--5 {
+      grid-auto-flow: row;
+      grid-auto-columns: auto;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      overflow-x: visible;
+      padding-bottom: 0;
+    }
+    .volas-categories__grid--6 {
+      grid-auto-flow: row;
+      grid-auto-columns: auto;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 1.4rem;
+      overflow-x: visible;
+      padding-bottom: 0;
+    }
+    .volas-categories__grid--6 .volas-cat-card__copy {
+      gap: 0.6rem;
+      padding: 1.4rem 1.2rem 1.2rem;
+      align-items: center;
+    }
+    .volas-categories__grid--6 .volas-cat-card__title {
+      font-size: 1.55rem;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .volas-categories__grid--6 .volas-cat-card__meta {
+      font-size: 1.1rem;
+      margin-top: 0.25rem;
+    }
+    .volas-categories__grid--6 .volas-cat-card__arrow {
+      width: 3rem;
+      height: 3rem;
+    }
+    .volas-categories__grid--6 .volas-cat-card__arrow svg {
+      width: 14px;
+      height: 14px;
+    }
+  }
+  @media screen and (max-width: 749px) {
+    .volas-categories__grid--m2:not(.volas-categories__grid--5):not(.volas-categories__grid--6) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  .volas-cat-card {
+    --vcats-primary: rgb(var(--color-foreground, 3, 38, 92));
+    --vcats-primary-deep: #02193d;
+    --vcats-primary-mid: #083478;
+    --vcats-accent: rgb(var(--color-button, 251, 127, 32));
+    display: block;
+    position: relative;
+    overflow: hidden;
+    height: 100%;
+    border-radius: var(--product-card-corner-radius, 1.8rem);
+    background: linear-gradient(160deg, var(--vcats-primary-mid) 0%, var(--vcats-primary) 55%, var(--vcats-primary-deep) 100%);
+    border: 1px solid rgba(var(--color-foreground, 3, 38, 92), 0.14);
+    text-decoration: none;
+    color: #fff;
+    box-shadow: 0 12px 30px rgba(3, 38, 92, 0.14);
+    transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+  }
+  .volas-cat-card:hover {
+    transform: translateY(-0.4rem);
+    border-color: rgba(251, 127, 32, 0.55);
+    box-shadow: 0 20px 44px rgba(3, 38, 92, 0.22), 0 6px 18px rgba(251, 127, 32, 0.16);
+  }
+  .volas-cat-card:focus-visible {
+    outline: 2px solid var(--vcats-accent);
+    outline-offset: 2px;
+  }
+  .volas-cat-card__media {
+    position: relative;
+    overflow: hidden;
+    background: radial-gradient(circle at 50% 38%, rgba(251, 127, 32, 0.18) 0%, #03265c 62%, var(--vcats-primary-deep) 100%);
+  }
+  .volas-cat-card__media::before {
+    content: '';
+    display: block;
+    padding-bottom: var(--vcats-ratio, 125%);
+  }
+  .volas-cat-card__media img,
+  .volas-cat-card__placeholder {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+  }
+  .volas-cat-card__placeholder {
+    background: radial-gradient(circle at 50% 38%, rgba(251, 127, 32, 0.18) 0%, #03265c 58%, var(--vcats-primary-deep) 100%);
+  }
+  .volas-cat-card__media img {
+    display: block;
+    transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .volas-cat-card:hover .volas-cat-card__media img {
+    transform: scale(1.045);
+  }
+  .volas-cat-card__overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      180deg,
+      rgba(3, 38, 92, 0) 44%,
+      rgba(3, 38, 92, 0.62) 76%,
+      rgba(2, 25, 61, 0.95) 100%
+    );
+    pointer-events: none;
+  }
+  .volas-cat-card__copy {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1.2rem;
+    padding: 2rem 1.8rem 1.7rem;
+  }
+  .volas-cat-card__copy > div {
+    min-width: 0;
+    flex: 1 1 auto;
+  }
+  .volas-cat-card__title {
+    margin: 0;
+    font-family: var(--font-heading-family);
+    font-size: 2rem;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    color: #fff;
+    word-break: normal;
+    overflow-wrap: normal;
+    hyphens: none;
+  }
+  .volas-cat-card__meta {
+    display: block;
+    margin-top: 0.4rem;
+    font-family: var(--font-body-family);
+    font-size: 1.2rem;
+    letter-spacing: 0.05em;
+    color: rgba(255, 245, 235, 0.85);
+  }
+  .volas-cat-card__arrow {
+    flex-shrink: 0;
+    width: 3.6rem;
+    height: 3.6rem;
+    display: grid;
+    place-items: center;
+    border-radius: 999px;
+    background: rgba(3, 38, 92, 0.55);
+    border: 1px solid rgba(251, 127, 32, 0.55);
+    color: #fff;
+    backdrop-filter: blur(8px);
+    transition: background 0.25s ease, border-color 0.25s ease, transform 0.25s ease, color 0.25s ease;
+  }
+  .volas-cat-card:hover .volas-cat-card__arrow {
+    background: var(--vcats-accent);
+    border-color: var(--vcats-accent);
+    color: #fff;
+    transform: translateX(3px);
+  }
+  .volas-cat-card__arrow svg {
+    width: 16px;
+    height: 16px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+  }
+  @media screen and (max-width: 749px) {
+    .volas-cat-card {
+      border-radius: 1.4rem;
+    }
+    .volas-cat-card__copy {
+      gap: 0.6rem;
+      padding: 1.2rem 1.2rem 1.1rem;
+      align-items: center;
+    }
+    .volas-cat-card__title {
+      font-size: 1.4rem;
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .volas-cat-card__meta {
+      font-size: 1.1rem;
+      margin-top: 0.2rem;
+    }
+    .volas-cat-card__arrow {
+      width: 2.8rem;
+      height: 2.8rem;
+    }
+  }
+  .volas-categories__footer {
+    display: flex;
+    justify-content: center;
+    margin-top: 2.8rem;
+    text-align: center;
+  }
+  .volas-categories__all {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    padding: 1rem 2.2rem;
+    border-radius: 999px;
+    border: 1.5px solid #fb7f20;
+    font-size: 1.4rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    color: #03265c;
+    background: transparent;
+    text-decoration: none;
+    transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+  }
+  .volas-categories__all:hover {
+    background: #fb7f20;
+    color: #fff;
+    transform: translateY(-1px);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .volas-cat-card,
+    .volas-cat-card__media img,
+    .volas-cat-card__arrow {
+      transition: none;
+    }
+    .volas-cat-card:hover {
+      transform: none;
+    }
+  }
+</style>
+
+{% schema %}
+{
+  "name": "Categories",
+  "tag": "section",
+  "class": "section",
+  "disabled_on": {
+    "groups": ["header", "footer", "custom.popup"]
+  },
+  "settings": [
+    {
+      "type": "text",
+      "id": "kicker",
+      "label": "Kicker",
+      "default": "Shop by category"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Explore the store"
+    },
+    {
+      "type": "select",
+      "id": "heading_size",
+      "options": [
+        { "value": "h2", "label": "Small" },
+        { "value": "h1", "label": "Medium" },
+        { "value": "h0", "label": "Large" }
+      ],
+      "default": "h1",
+      "label": "Heading size"
+    },
+    {
+      "type": "text",
+      "id": "subheading",
+      "label": "Subheading",
+      "default": "Home, beauty, family, and everyday essentials — curated."
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "Color scheme",
+      "default": "background-1"
+    },
+    {
+      "type": "select",
+      "id": "image_ratio",
+      "options": [
+        { "value": "square", "label": "Square" },
+        { "value": "portrait", "label": "Portrait" },
+        { "value": "landscape", "label": "Landscape" }
+      ],
+      "default": "portrait",
+      "label": "Image ratio"
+    },
+    {
+      "type": "range",
+      "id": "columns_desktop",
+      "min": 2,
+      "max": 6,
+      "step": 1,
+      "default": 6,
+      "label": "Columns on desktop"
+    },
+    {
+      "type": "select",
+      "id": "columns_mobile",
+      "options": [
+        { "value": "1", "label": "1" },
+        { "value": "2", "label": "2" }
+      ],
+      "default": "2",
+      "label": "Columns on mobile"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_count",
+      "label": "Show product count",
+      "default": true
+    },
+    {
+      "type": "range",
+      "id": "max_collections",
+      "min": 2,
+      "max": 8,
+      "step": 1,
+      "default": 6,
+      "label": "Max auto collections",
+      "info": "Used when no category blocks are added."
+    },
+    {
+      "type": "checkbox",
+      "id": "show_view_all",
+      "label": "Show view all link",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "view_all_label",
+      "label": "View all label",
+      "default": "View All Collections"
+    },
+    {
+      "type": "header",
+      "content": "Padding"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Top padding",
+      "default": 56
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Bottom padding",
+      "default": 56
+    }
+  ],
+  "blocks": [
+    {
+      "type": "category",
+      "name": "Category",
+      "settings": [
+        {
+          "type": "collection",
+          "id": "collection",
+          "label": "Collection"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title override"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image override"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "Custom link",
+          "info": "Used if no collection is selected."
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Categories",
+      "blocks": [
+        { "type": "category" },
+        { "type": "category" },
+        { "type": "category" }
+      ]
+    }
+  ]
+}
+{% endschema %}

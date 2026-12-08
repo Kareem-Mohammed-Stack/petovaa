@@ -1,0 +1,53 @@
+{% doc %}
+  “People are looking” line under the product title.
+  The count is a random number from 5 to 16 and updates every few seconds.
+  @example
+  {% render 'product-title-looking', product: product %}
+{% enddoc %}
+
+{%- assign looking_id = product.id | default: section.id -%}
+<p class="product__title-looking" data-looking-id="{{ looking_id }}">
+  <span class="product__title-looking-dot" aria-hidden="true"></span>
+  <span><span class="product__title-looking-count" id="product-looking-{{ looking_id }}">11</span> people are looking at this!</span>
+</p>
+<script>
+  (function () {
+    var el = document.getElementById('product-looking-{{ looking_id }}');
+    if (!el) return;
+    var min = 5;
+    var max = 16;
+    function nextCount() {
+      return Math.floor(Math.random() * (max - min + 1)) + min;
+    }
+    el.textContent = nextCount();
+    setInterval(function () {
+      el.textContent = nextCount();
+    }, 4000);
+  })();
+</script>
+<style>
+  .product__title-looking {
+    display: flex !important;
+    align-items: center;
+    gap: 0.7rem;
+    margin: 0.6rem 0 0.4rem;
+    font-size: 1.15rem;
+    line-height: 1.3;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: {{ settings.theme_color }};
+  }
+  .product__title-looking-dot {
+    flex-shrink: 0;
+    width: 0.7rem;
+    height: 0.7rem;
+    border-radius: 50%;
+    background: {{ settings.theme_color }};
+    box-shadow: 0 0 0 0.35rem rgba(3, 38, 92, 0.18);
+  }
+  .product__title-looking-count {
+    font-weight: 700;
+    color: {{ settings.theme_color }};
+  }
+</style>

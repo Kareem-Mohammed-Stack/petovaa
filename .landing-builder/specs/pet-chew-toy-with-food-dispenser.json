@@ -1,0 +1,99 @@
+{
+  "handle": "pet-chew-toy-with-food-dispenser",
+  "suffix": "lp-pet-chew-toy-with-food-dispenser",
+  "badge": "Red or green · Rubber toy",
+  "benefits": [
+    ["ball", "Rubber toy with a side hole"],
+    ["bone", "Photo shows kibble by the hole"],
+    ["ruler", "Photo prints 5 cm and 7 cm"],
+    ["paw", "Store options: red or green"],
+    ["grip", "Ridged surface in the photos"],
+    ["shield", "Listing says bite-resistant"]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "background-1",
+        "eyebrow": "Treat toy",
+        "heading": "A ridged rubber toy with a hole in the side.",
+        "text": "The listing calls this a treat-dispensing chew toy in a bite-resistant material. The store options are red and green. Photos show a round ball and a two-sphere shape, both with ridges and a round opening. A size photo prints diameters of 5 cm and 7 cm. There is no size option at checkout, so those measurements are photo labels, not separate variants.",
+        "cta_label": "Choose red or green",
+        "note": "Specifications are provided by the manufacturer. Diameters are printed on a product photo.",
+        "product_image_index": 1,
+        "image_alt": "Golden retriever puppy beside red, orange, and teal ridged rubber toys, including a ball and a two-sphere shape",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "stat", "settings": {"value": "2 colors", "label": "red or green"}},
+        {"type": "stat", "settings": {"value": "5 & 7 cm", "label": "printed on a photo"}},
+        {"type": "stat", "settings": {"value": "1 hole", "label": "visible on the ball"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "accent-2",
+        "image_position": "left",
+        "eyebrow": "Size photo",
+        "heading": "The photo labels 5 cm and 7 cm.",
+        "text": "One image places two teal balls side by side and prints Diameter 5 cm under the smaller one and Diameter 7 cm under the larger one. Both have ridges and a round opening. Checkout only asks for red or green. Photos also show orange and teal toys that are not listed as options.",
+        "cta_label": "See the color choices",
+        "product_image_index": 0,
+        "image_alt": "Puppy on an orange platform with a stack of red ridged toys and a teal ball beside them",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "bullet", "settings": {"text": "Photo: 5 cm and 7 cm diameters"}},
+        {"type": "bullet", "settings": {"text": "Round ball and two-sphere shape"}},
+        {"type": "bullet", "settings": {"text": "Orange and teal are not options"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "inverse",
+        "specs_heading": "Listing and photo labels",
+        "footnote": "The 5 cm and 7 cm figures are printed on a product photo. The written description does not repeat them.",
+        "notes_heading": "Health lines left off",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "spec", "settings": {"label": "Type", "value": "Treat-dispensing chew toy"}},
+        {"type": "spec", "settings": {"label": "Material claim", "value": "Bite-resistant; a photo says rubber"}},
+        {"type": "spec", "settings": {"label": "Colors for sale", "value": "Red, green"}},
+        {"type": "spec", "settings": {"label": "Photo diameters", "value": "5 cm and 7 cm"}},
+        {"type": "spec", "settings": {"label": "Opening", "value": "Round hole in the side"}},
+        {"type": "spec", "settings": {"label": "Surface", "value": "Raised ridges"}},
+        {"type": "note", "settings": {"text": "The listing and a photo mention teeth cleaning. This page does not repeat that as a health claim. If you are choosing a toy for dental care, check with your vet. Food shown beside the toy is not listed as included."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "scheme-15ab6c1a-5144-4b7d-a402-482fa31b8c04",
+        "faq_heading": "Toy questions",
+        "cta_scheme": "background-2",
+        "cta_heading": "Red or green.",
+        "cta_text": "Same listing for both colors. The size photo prints 5 cm and 7 cm, and checkout has no size menu.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Pick a color",
+        "padding_top": 56,
+        "padding_bottom": 68
+      },
+      "blocks": [
+        {"type": "faq", "settings": {"question": "Which colors can I buy?", "answer": "<p>Red and green. Photos also show orange and teal toys. Those colors are not options on this product.</p>"}},
+        {"type": "faq", "settings": {"question": "What sizes are printed?", "answer": "<p>A photo labels two balls as 5 cm and 7 cm in diameter. The product options are colors only, so the listing does not say you choose a size at checkout, or that both sizes ship together.</p>"}},
+        {"type": "faq", "settings": {"question": "How does the photo suggest treats fit?", "answer": "<p>The ball has a round opening, and one photo places kibble beside it. The listing calls it a treat-dispensing toy. Treats are not in a packing list.</p>"}},
+        {"type": "faq", "settings": {"question": "What shapes are shown?", "answer": "<p>A single ball and a toy made of two spheres stacked together. Both are ridged. The description does not say whether both shapes are in one pack.</p>"}},
+        {"type": "policies", "settings": {"question": "How do shipping and returns work?", "answer": "For the full details, see our {shipping_policy} and {refund_policy}.", "shipping_label": "shipping policy", "refund_label": "refund policy"}}
+      ]
+    },
+    {"from_default": "product-landing-images"},
+    {"from_default": "related-products"}
+  ]
+}

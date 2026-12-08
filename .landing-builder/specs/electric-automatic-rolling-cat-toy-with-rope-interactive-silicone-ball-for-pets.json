@@ -1,0 +1,118 @@
+{
+  "handle": "electric-automatic-rolling-cat-toy-with-rope-interactive-silicone-ball-for-pets",
+  "suffix": "lp-electric-automatic-rolling-cat-toy-with-rope-interactive",
+  "badge": "Silicone · 57 g · Seven colors",
+  "benefits": [
+    ["ball", "Motor rolls and bounces it"],
+    ["bone", "Flexible rope on the ball"],
+    ["feather", "Listed as low-noise"],
+    ["layers", "Silicone, listed at 57 g"],
+    ["paw", "Seven listed colors"],
+    ["refresh", "Battery-operated motor"]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "accent-2",
+        "eyebrow": "Cat teaser ball",
+        "heading": "A ribbed silicone ball on a rope.",
+        "text": "The listing calls this an electric cat teaser ball made of silicone, net weight 57 g. A motor rolls and bounces it. A flexible rope is attached. Colors are red, green, gray, blue, yellow, pink, and purple. The box contains the ball with its rope.",
+        "cta_label": "See the colors",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 3,
+        "image_alt": "Close-up of a red ribbed silicone ball held in a clear plastic frame",
+        "padding_top": 68,
+        "padding_bottom": 56
+      },
+      "blocks": [
+        {"type": "stat", "settings": {"value": "57 g", "label": "listed net weight"}},
+        {"type": "stat", "settings": {"value": "7", "label": "listed colors"}},
+        {"type": "stat", "settings": {"value": "1", "label": "ball with rope"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "background-1",
+        "image_position": "right",
+        "eyebrow": "On the floor",
+        "heading": "The rope is what they grab.",
+        "text": "Photos show a ribbed ball inside a clear frame, with a knotted rope coming off one end. One shot sits a blue ball on wood next to purple and pink ropes. The description says cats can chase, pounce, and drag it. Some photos are labeled as a dog toy ball; the product type here is a cat teaser ball.",
+        "cta_label": "How it runs",
+        "product_image_index": 5,
+        "image_alt": "Blue ribbed ball in a clear frame on a wood surface, with purple and pink ropes beside it",
+        "padding_top": 56,
+        "padding_bottom": 56
+      },
+      "blocks": [
+        {"type": "bullet", "settings": {"text": "Silicone, described as chew-resistant and easy to clean"}},
+        {"type": "bullet", "settings": {"text": "Motor is listed as rolling and bouncing at random"}},
+        {"type": "bullet", "settings": {"text": "Operation is described as low-noise"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-steps",
+      "settings": {
+        "color_scheme": "scheme-c8c05c75-1914-4148-9446-95aa92ade006",
+        "eyebrow": "Using it",
+        "heading": "Pick a color and set it down.",
+        "padding_top": 56,
+        "padding_bottom": 56
+      },
+      "blocks": [
+        {"type": "step", "settings": {"title": "Choose one of seven colors", "text": "Red, green, gray, blue, yellow, pink, or purple. Each option is the ball with a string."}},
+        {"type": "step", "settings": {"title": "It runs on a battery", "text": "The written spec says electric, battery-operated. The packing list is the ball with rope only. A photo overlay mentions USB charging; no cable is listed in the box."}},
+        {"type": "step", "settings": {"title": "Put it where they play", "text": "The motor is described as rolling and bouncing the ball without you having to move it."}},
+        {"type": "step", "settings": {"title": "Let them take the rope", "text": "The rope is there to chase, pounce on, and drag. Stay nearby for chewing, even though the silicone is called chew-resistant."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "inverse",
+        "specs_heading": "Specifications",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Good to know",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "spec", "settings": {"label": "Material", "value": "Silicone"}},
+        {"type": "spec", "settings": {"label": "Net weight", "value": "57 g"}},
+        {"type": "spec", "settings": {"label": "Power", "value": "Electric, battery-operated"}},
+        {"type": "spec", "settings": {"label": "Type", "value": "Cat teaser ball"}},
+        {"type": "spec", "settings": {"label": "Colors", "value": "Red, green, gray, blue, yellow, pink, purple"}},
+        {"type": "spec", "settings": {"label": "Rope", "value": "Flexible rope attached to the ball"}},
+        {"type": "spec", "settings": {"label": "Motion", "value": "Motor rolls and bounces the ball"}},
+        {"type": "spec", "settings": {"label": "In the box", "value": "Electric cat toy ball with rope × 1"}},
+        {"type": "note", "settings": {"text": "The written specifications do not list a battery size or a USB cable. One product photo has an overlay that says USB charging."}},
+        {"type": "note", "settings": {"text": "A few photos call the same shape a dog toy ball. This product’s type and tags are for cats."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "background-1",
+        "faq_heading": "Questions about the ball",
+        "cta_scheme": "background-2",
+        "cta_heading": "Seven colors. One ball and a rope.",
+        "cta_text": "Silicone, 57 g, battery-operated. The box is the ball with its rope.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Choose a color",
+        "padding_top": 64,
+        "padding_bottom": 68
+      },
+      "blocks": [
+        {"type": "faq", "settings": {"question": "What colors can I pick?", "answer": "<p>Red, green, gray, blue, yellow, pink, and purple. Every option is named as a cat ball with a string.</p>"}},
+        {"type": "faq", "settings": {"question": "How is it powered?", "answer": "<p>The specification says electric and battery-operated. The packing list does not include a cable. One photo overlay says USB charging.</p>"}},
+        {"type": "faq", "settings": {"question": "What is in the box?", "answer": "<p>One electric cat toy ball with rope.</p>"}},
+        {"type": "faq", "settings": {"question": "What is it made of?", "answer": "<p>Silicone, listed at 57 g net. The description calls it chew-resistant and easy to clean.</p>"}},
+        {"type": "faq", "settings": {"question": "Is it loud?", "answer": "<p>The listing describes the operation as low-noise. It does not give a decibel number.</p>"}},
+        {"type": "policies", "settings": {"question": "How do shipping and returns work?", "answer": "For the full details, see our {shipping_policy} and {refund_policy}.", "shipping_label": "shipping policy", "refund_label": "refund policy"}}
+      ]
+    },
+    {"from_default": "related-products"}
+  ]
+}

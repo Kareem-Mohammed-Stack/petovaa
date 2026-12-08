@@ -1,0 +1,99 @@
+{
+  "handle": "plush-dog-toy-with-sound-squeaky-duck-companion-for-pets",
+  "suffix": "lp-plush-dog-toy-with-sound-squeaky-duck-companion-for-pets",
+  "badge": "Duck sizes or an octopus",
+  "benefits": [
+    ["volume", "Listing says a built-in squeaker"],
+    ["ruler", "Small photo: 25 cm and 22 cm"],
+    ["feather", "Yellow waffle plush, orange bill"],
+    ["paw", "Fourth option is an octopus"],
+    ["box", "Packing list: one plush toy"],
+    ["layers", "Medium photo: 32 cm and 28 cm"]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "scheme-c8c05c75-1914-4148-9446-95aa92ade006",
+        "eyebrow": "Plush sound toy",
+        "heading": "A yellow waffle-plush duck, or a mint octopus.",
+        "text": "Options are Companion Duck Small, Medium, and Large, plus an Octopus toy. The ducks are yellow with a raised waffle texture, an orange bill, and orange feet. The listing calls it a plush sound toy with a built-in squeaker, and a photo says squeezing makes a sound. The packing list is one plush toy. Size photos print two numbers for each duck.",
+        "cta_label": "Choose a style",
+        "note": "Measurements below are printed on product photos. The description also lists glow, catnip, and food leakage; those are not shown on these options.",
+        "product_image_index": 5,
+        "image_alt": "Yellow waffle-texture plush duck with an orange bill and feet, labeled medium, with 32 cm and 28 cm measurement lines",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "stat", "settings": {"value": "3 ducks", "label": "small, medium, large"}},
+        {"type": "stat", "settings": {"value": "1 octopus", "label": "separate option"}},
+        {"type": "stat", "settings": {"value": "1 toy", "label": "in the packing list"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "background-2",
+        "specs_heading": "Numbers printed on the duck photos",
+        "footnote": "Each photo prints two centimeter figures. The images do not label which line is length and which is width.",
+        "notes_heading": "Not treated as included",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "spec", "settings": {"label": "Small photo", "value": "25 cm and 22 cm"}},
+        {"type": "spec", "settings": {"label": "Medium photo", "value": "32 cm and 28 cm"}},
+        {"type": "spec", "settings": {"label": "Large photo", "value": "45 cm and 38 cm"}},
+        {"type": "spec", "settings": {"label": "Material", "value": "Plush"}},
+        {"type": "spec", "settings": {"label": "Category", "value": "Sound toy"}},
+        {"type": "spec", "settings": {"label": "Pack", "value": "Plush toy × 1"}},
+        {"type": "spec", "settings": {"label": "Octopus photo", "value": "Mint body, purple polka-dot legs; no cm printed"}},
+        {"type": "note", "settings": {"text": "The written feature list mentions glow, teeth cleaning, food leakage, catnip, crinkle paper, frisbees, and knotted carrots. The four options and the photos are a duck and an octopus. Those extra items are not described as part of this pack."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "accent-2",
+        "image_position": "left",
+        "eyebrow": "The fourth option",
+        "heading": "The octopus is not a duck size.",
+        "text": "One option is labeled Octopus toy. The photo shows a mint waffle-plush body and purple legs with white dots. No centimeter lines are printed on that photo. The duck photos are the ones with 25/22, 32/28, and 45/38 cm labels.",
+        "cta_label": "Compare the options",
+        "product_image_index": 7,
+        "image_alt": "Mint waffle-plush octopus with black eyes and purple legs covered in white dots, on a wood table",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "bullet", "settings": {"text": "Ducks: yellow with orange bill and feet"}},
+        {"type": "bullet", "settings": {"text": "Octopus: mint body, purple dotted legs"}},
+        {"type": "bullet", "settings": {"text": "Squeaker is stated in the listing"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "inverse",
+        "faq_heading": "Toy questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "Small, medium, large, or the octopus.",
+        "cta_text": "One plush toy per the packing list. Duck photos print two measurements each.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Pick a style",
+        "padding_top": 56,
+        "padding_bottom": 68
+      },
+      "blocks": [
+        {"type": "faq", "settings": {"question": "What are the options?", "answer": "<p>Companion Duck Small Size, Companion Duck Medium Size, Large Companion Duck, and Octopus toy.</p>"}},
+        {"type": "faq", "settings": {"question": "What measurements are printed?", "answer": "<p>Small: 25 cm and 22 cm. Medium: 32 cm and 28 cm. Large: 45 cm and 38 cm. The octopus photo has no measurement lines.</p>"}},
+        {"type": "faq", "settings": {"question": "Does it make a sound?", "answer": "<p>The listing says there is a built-in squeaker. A product image says squeezing the duck makes a sound. It does not name the sound or say the octopus squeaks separately.</p>"}},
+        {"type": "faq", "settings": {"question": "What is in the box?", "answer": "<p>The packing list is one plush toy. Frisbees, carrots, catnip, and a glow feature are named in the description and are not shown as this product’s options.</p>"}},
+        {"type": "policies", "settings": {"question": "How do shipping and returns work?", "answer": "For the full details, see our {shipping_policy} and {refund_policy}.", "shipping_label": "shipping policy", "refund_label": "refund policy"}}
+      ]
+    },
+    {"from_default": "related-products"}
+  ]
+}

@@ -1,0 +1,86 @@
+{{ 'section-main-page.css' | asset_url | stylesheet_tag }}
+
+{%- style -%}
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+  }
+
+  @media screen and (min-width: 750px) {
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+{%- endstyle -%}
+
+<div class="page-width page-width--narrow section-{{ section.id }}-padding">
+  {%- liquid
+    assign is_policy = false
+    assign p_handle = page.handle | downcase
+    if p_handle contains 'shipping'
+      assign is_policy = true
+      assign policy_kind = 'shipping'
+    elsif p_handle contains 'refund' or p_handle contains 'return'
+      assign is_policy = true
+      assign policy_kind = 'refund'
+    elsif p_handle contains 'privacy'
+      assign is_policy = true
+      assign policy_kind = 'privacy'
+    elsif p_handle contains 'terms'
+      assign is_policy = true
+      assign policy_kind = 'terms'
+    elsif p_handle contains 'about'
+      assign is_policy = true
+      assign policy_kind = 'about'
+    endif
+  -%}
+
+  {%- unless is_policy -%}
+    <h1 class="main-page-title page-title h0{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %}">
+      {{ page.title | escape }}
+    </h1>
+  {%- endunless -%}
+
+  <div class="rte{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
+    {%- if page.content != blank -%}
+      {{ page.content }}
+    {%- elsif is_policy -%}
+      {% render 'petova-policy-content', policy_type: policy_kind %}
+    {%- endif -%}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "t:sections.main-page.name",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "header",
+      "content": "t:sections.all.padding.section_padding_heading"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_top",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_bottom",
+      "default": 36
+    }
+  ]
+}
+{% endschema %}

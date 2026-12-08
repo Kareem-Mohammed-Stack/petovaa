@@ -1,0 +1,121 @@
+{
+  "handle": "christmas-halloween-mystery-box-acrylic-owl-husky-dog-hanging-ornaments-surprise-holiday-decorations",
+  "suffix": "lp-christmas-halloween-mystery-box-acrylic-owl-husky-dog-han",
+  "badge": "Mystery pick · One acrylic ornament · Flat style",
+  "benefits": [
+    ["gift", "One acrylic ornament, mystery design"],
+    ["layers", "Flat acrylic, injection molded"],
+    ["paw", "Owl and husky motifs listed"],
+    ["moon", "Christmas and Halloween themes"],
+    ["pin", "Hangs on a tree, bag, or mirror"],
+    ["puzzle", "106 designs, you receive one"]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "background-2",
+        "eyebrow": "Hanging ornament",
+        "heading": "One flat ornament, design not chosen.",
+        "text": "The listing is a mystery hanging piece: one acrylic ornament, described as a 2D flat owl or husky, from 106 designs. You do not pick the figure. The packing list is a single ornament. The only variant is labeled Flat / 36, and the listing does not say what 36 means.",
+        "cta_label": "See what is included",
+        "note": "Specifications are provided by the manufacturer. Photos on this page show illustrated dog calendar boxes, not a single acrylic owl.",
+        "product_image_index": 1,
+        "image_alt": "Blue box labeled advent calendar with a husky in a scarf, beside many illustrated husky figures in winter clothes on snow",
+        "padding_top": 64,
+        "padding_bottom": 64
+      },
+      "blocks": [
+        {"type": "stat", "settings": {"value": "1 piece", "label": "listed in the box"}},
+        {"type": "stat", "settings": {"value": "106", "label": "designs in the series"}},
+        {"type": "stat", "settings": {"value": "Acrylic", "label": "listed material"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "scheme-c8c05c75-1914-4148-9446-95aa92ade006",
+        "image_position": "right",
+        "eyebrow": "About the photos",
+        "heading": "The pictures are not the packing list.",
+        "text": "Gallery photos show boxed advent-calendar art with many dressed dogs, including Pomeranians and huskies. The written listing instead says you receive one flat acrylic hanging ornament, with owl and husky motifs. Treat the photos as series artwork, not as a count of what arrives.",
+        "cta_label": "Read the packing list",
+        "product_image_index": 0,
+        "image_alt": "Illustrated box with a Pomeranian in a blue scarf and rows of small dressed Pomeranian figures beside it",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "bullet", "settings": {"text": "Packing list: acrylic ornament x 1"}},
+        {"type": "bullet", "settings": {"text": "Style listed as 2D flat"}},
+        {"type": "bullet", "settings": {"text": "No owl is visible in these photos"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "accent-2",
+        "specs_heading": "What the listing specifies",
+        "footnote": "Specifications are provided by the manufacturer. The number 36 appears only as the variant name.",
+        "notes_heading": "Before you order",
+        "padding_top": 64,
+        "padding_bottom": 64
+      },
+      "blocks": [
+        {"type": "spec", "settings": {"label": "Material", "value": "Acrylic"}},
+        {"type": "spec", "settings": {"label": "Style", "value": "2D flat"}},
+        {"type": "spec", "settings": {"label": "Themes", "value": "Christmas and Halloween"}},
+        {"type": "spec", "settings": {"label": "Motifs", "value": "Owl, husky dog"}},
+        {"type": "spec", "settings": {"label": "Designs", "value": "106 distinct designs; the specific one is a surprise"}},
+        {"type": "spec", "settings": {"label": "How it is made", "value": "Injection molding, described as semi-handmade and semi-mechanical"}},
+        {"type": "spec", "settings": {"label": "Use", "value": "Hanging ornament or gift; trees, car mirrors, backpacks, or home decor"}},
+        {"type": "spec", "settings": {"label": "Variant", "value": "Flat / 36"}},
+        {"type": "spec", "settings": {"label": "In the box", "value": "Acrylic ornament x 1"}},
+        {"type": "note", "settings": {"text": "You cannot choose owl versus husky, or a specific design. The listing calls that the mystery."}},
+        {"type": "note", "settings": {"text": "No size in millimeters, piece count beyond the single ornament, or hanging-hole detail is given. The variant label 36 is not explained."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "color_scheme": "background-1",
+        "heading": "From the product description",
+        "columns": "3",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "feature", "settings": {"icon": "puzzle", "title": "A surprise figure", "text": "106 designs are listed. Checkout does not let you pick which one you get."}},
+        {"type": "feature", "settings": {"icon": "layers", "title": "Flat acrylic", "text": "Described as lightweight acrylic that can hang without bending. No thickness is given."}},
+        {"type": "feature", "settings": {"icon": "moon", "title": "Two holidays", "text": "The description names Christmas and Halloween motifs on the same series."}},
+        {"type": "feature", "settings": {"icon": "paw", "title": "Owl and husky", "text": "Those are the motifs named in the text. The photos emphasize dressed dogs instead."}},
+        {"type": "feature", "settings": {"icon": "pin", "title": "Somewhere to hang it", "text": "Listed for a tree, a car mirror, a backpack, or seasonal decor."}},
+        {"type": "feature", "settings": {"icon": "box", "title": "One in the box", "text": "The packing list is a single acrylic ornament, not the full set shown in photos."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "background-1",
+        "faq_heading": "Before you order a mystery piece",
+        "cta_scheme": "inverse",
+        "cta_heading": "You get one ornament.",
+        "cta_text": "Acrylic, flat, and a surprise from the 106 designs named in the listing.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Add the mystery ornament",
+        "padding_top": 64,
+        "padding_bottom": 72
+      },
+      "blocks": [
+        {"type": "faq", "settings": {"question": "Do I receive every figure in the photos?", "answer": "<p>No. The packing list is one acrylic ornament. The photos show many illustrated dogs and calendar boxes.</p>"}},
+        {"type": "faq", "settings": {"question": "Can I choose an owl or a husky?", "answer": "<p>No. The listing calls it a mystery box. Motifs named in the text are owl and husky, across 106 designs.</p>"}},
+        {"type": "faq", "settings": {"question": "What does the size 36 mean?", "answer": "<p>The only variant is named Flat / 36. The description does not explain that number.</p>"}},
+        {"type": "faq", "settings": {"question": "What is it made of?", "answer": "<p>Acrylic, listed as a 2D flat design, made by injection molding.</p>"}},
+        {"type": "faq", "settings": {"question": "Where can I hang it?", "answer": "<p>The description mentions Christmas trees, car mirrors, backpacks, and seasonal home decor.</p>"}},
+        {"type": "policies", "settings": {"question": "How do shipping and returns work?", "answer": "For the full details, see our {shipping_policy} and {refund_policy}.", "shipping_label": "shipping policy", "refund_label": "refund policy"}}
+      ]
+    },
+    {"from_default": "related-products"}
+  ]
+}

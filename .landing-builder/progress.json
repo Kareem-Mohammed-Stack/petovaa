@@ -1,0 +1,705 @@
+{
+  "products": {
+    "automatic-cat-and-dog-2-in-1-gravity-water-and-food-distributor": {
+      "id": "15542700802420",
+      "title": "Automatic Cat and Dog 2-in-1 Gravity Water and Food Distributor",
+      "suffix": "lp-automatic-cat-and-dog-2-in-1-gravity-water-and-food-distr",
+      "assignedSuffix": "lp-automatic-cat-and-dog-2-in-1-gravity-water-and-food-distr",
+      "status": "published",
+      "notes": [
+        "2026-11-29T00:25 Gravity 2-in-1 feeder: food and water station, 3 models, QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-29T00:25:23.523Z"
+    },
+    "automatic-electric-cat-toy-interactive-rotating": {
+      "id": "15543043981684",
+      "title": "Automatic Electric Cat Toy Interactive Rotating",
+      "suffix": "lp-automatic-electric-cat-toy-interactive-rotating",
+      "assignedSuffix": "lp-automatic-electric-cat-toy-interactive-rotating",
+      "status": "published",
+      "notes": [
+        "2026-11-29T00:25 Pop-up teaser toy QA pass; related-products card swatch liquid error is pre-existing"
+      ],
+      "qa": null,
+      "updated": "2026-11-29T00:26:13.406Z"
+    },
+    "bamboo-adjustable-wooden-dog-bowl-stand-riser-for-large-and-small-pets": {
+      "id": "15542519759220",
+      "title": "Bamboo Adjustable Wooden Dog Bowl Stand Riser for Large and Small Pets",
+      "suffix": "lp-bamboo-adjustable-wooden-dog-bowl-stand-riser-for-large-a",
+      "assignedSuffix": "lp-bamboo-adjustable-wooden-dog-bowl-stand-riser-for-large-a",
+      "status": "published",
+      "notes": [
+        "2026-11-29T00:27 Bamboo adjustable bowl stand, dual and single styles, QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-29T00:27:03.364Z"
+    },
+    "bluetooth-gps-tracker-for-pets-and-personal-items": {
+      "id": "15541871280500",
+      "title": "Bluetooth GPS Tracker for Pets and Personal Items",
+      "suffix": "lp-bluetooth-gps-tracker-for-pets-and-personal-items",
+      "assignedSuffix": "lp-bluetooth-gps-tracker-for-pets-and-personal-items",
+      "status": "published",
+      "notes": [
+        "2026-11-29T00:29 9 g Bluetooth collar tag, cat or dog face, QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-29T00:29:05.068Z"
+    },
+    "calming-liquid-for-pets": {
+      "id": "15541855158644",
+      "title": "Calming Liquid for Pets",
+      "suffix": "lp-calming-liquid-for-pets",
+      "assignedSuffix": "lp-calming-liquid-for-pets",
+      "status": "published",
+      "notes": [
+        "2026-11-29T00:31 Plug-in pheromone diffuser, vet note, no treatment claims, QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-29T00:31:14.093Z"
+    },
+    "cat-petting-gloves-with-rubber-bristles-for-removing-loose-fur-and-grooming-pets": {
+      "id": "15541859516788",
+      "title": "Cat Petting Gloves with Rubber Bristles for Removing Loose Fur and Grooming Pets",
+      "suffix": "lp-cat-petting-gloves-with-rubber-bristles-for-removing-loos",
+      "assignedSuffix": "lp-cat-petting-gloves-with-rubber-bristles-for-removing-loos",
+      "status": "published",
+      "notes": [
+        "2026-11-29T00:33 Right-hand rubber grooming glove, red or blue, QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-29T00:33:02.310Z"
+    },
+    "christmas-elk-cloak-outfit-for-pets": {
+      "id": "15542256435572",
+      "title": "Christmas Elk Cloak Outfit for Pets",
+      "suffix": "lp-christmas-elk-cloak-outfit-for-pets",
+      "assignedSuffix": "lp-christmas-elk-cloak-outfit-for-pets",
+      "status": "published",
+      "notes": [
+        "2026-11-29T00:36 Wool elk cloak, weight sizes S-L, QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-29T00:36:25.547Z"
+    },
+    "christmas-halloween-mystery-box-acrylic-owl-husky-dog-hanging-ornaments-surprise-holiday-decorations": {
+      "id": "15543046603124",
+      "title": "Christmas Halloween Mystery Box Acrylic Owl Husky Dog Hanging Ornaments Surprise Holiday Decorations",
+      "suffix": "lp-christmas-halloween-mystery-box-acrylic-owl-husky-dog-han",
+      "assignedSuffix": "lp-christmas-halloween-mystery-box-acrylic-owl-husky-dog-han",
+      "status": "published",
+      "notes": [
+        "2026-11-29T00:38 One acrylic mystery ornament, photos differ from packing list, QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-29T00:38:17.509Z"
+    },
+    "christmas-pet-surprise-blind-box-toys": {
+      "id": "15542727770484",
+      "title": "Christmas Pet Surprise Blind Box Toys",
+      "suffix": "lp-christmas-pet-surprise-blind-box-toys",
+      "assignedSuffix": "lp-christmas-pet-surprise-blind-box-toys",
+      "status": "published",
+      "notes": [
+        "2026-11-29T00:39 Seven Christmas toy boxes, accessory mix varies, QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-29T00:39:52.691Z"
+    },
+    "cute-strawberry-pattern-pet-t-shirt-soft-polyester-two-legged-dog-cat-clothes-spring-autumn-apparel": {
+      "id": "15543042933108",
+      "title": "Cute Strawberry Pattern Pet T-Shirt Soft Polyester Two-Legged Dog Cat Clothes Spring Autumn Apparel",
+      "suffix": "lp-cute-strawberry-pattern-pet-t-shirt-soft-polyester-two-le",
+      "assignedSuffix": "lp-cute-strawberry-pattern-pet-t-shirt-soft-polyester-two-le",
+      "status": "published",
+      "notes": [
+        "2026-11-29T00:41 Strawberry two-sleeve shirt, weight bands with gaps, QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-29T00:41:46.959Z"
+    },
+    "dog-clothes-to-prevent-cold-cat-autumn-and-winter-warm-vest": {
+      "id": "15542696345972",
+      "title": "Dog Clothes to Prevent Cold, Cat Autumn and Winter Warm Vest",
+      "suffix": "lp-dog-clothes-to-prevent-cold-cat-autumn-and-winter-warm-ve",
+      "assignedSuffix": "lp-dog-clothes-to-prevent-cold-cat-autumn-and-winter-warm-ve",
+      "status": "published",
+      "notes": [
+        "2026-11-29T00:43 Plush high-neck sweater, S-XL chart from Warm Sun photo, QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-29T00:43:28.800Z"
+    },
+    "dog-diapers-for-male-and-female-pets": {
+      "id": "15541881667956",
+      "title": "Dog Diapers for Male and Female Pets",
+      "suffix": "lp-dog-diapers-for-male-and-female-pets",
+      "assignedSuffix": "lp-dog-diapers-for-male-and-female-pets",
+      "status": "published",
+      "notes": [
+        "2026-11-29T00:45 Male and female diaper packs, counts in option names, QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-29T00:45:05.347Z"
+    },
+    "dog-pet-toys": {
+      "id": "15543001842036",
+      "title": "Dog pet toys",
+      "suffix": "lp-dog-pet-toys",
+      "assignedSuffix": "lp-dog-pet-toys",
+      "status": "published",
+      "notes": [
+        "2026-11-29T00:46 Oxford-cloth treat pouch, 125 g, treats not included, QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-29T00:46:30.149Z"
+    },
+    "dog-toy-with-sound-smart-electric-rolling-ball-self-entertainment-boredom-buster-cat-teeth-grinding-and-cleaning-bite-resistant-dog-teasing-ball": {
+      "id": "15542709289332",
+      "title": "Dog Toy with Sound, Smart Electric Rolling Ball, Self-Entertainment Boredom Buster, Cat Teeth Grinding and Cleaning, Bite-Resistant Dog Teasing Ball",
+      "suffix": "lp-dog-toy-with-sound-smart-electric-rolling-ball-self-enter",
+      "assignedSuffix": "lp-dog-toy-with-sound-smart-electric-rolling-ball-self-enter",
+      "status": "published",
+      "notes": [
+        "2026-11-29T00:49 ABS rolling knot ball, sound and silent options, QA passed; related-products swatch error is pre-existing"
+      ],
+      "qa": null,
+      "updated": "2026-11-29T00:49:42.674Z"
+    },
+    "electric-automatic-rolling-cat-toy-with-rope-interactive-silicone-ball-for-pets": {
+      "id": "15542519300468",
+      "title": "Electric Automatic Rolling Cat Toy with Rope Interactive Silicone Ball for Pets",
+      "suffix": "lp-electric-automatic-rolling-cat-toy-with-rope-interactive",
+      "assignedSuffix": "lp-electric-automatic-rolling-cat-toy-with-rope-interactive",
+      "status": "published",
+      "notes": [
+        "2026-11-29T00:55 Silicone cat teaser ball, seven colors, QA passed. Storefront Sold out while Admin lists available (pre-existing). Related-products swatch error pre-existing."
+      ],
+      "qa": null,
+      "updated": "2026-11-29T00:55:26.614Z"
+    },
+    "elizabethan-collar-for-pets": {
+      "id": "15541789688180",
+      "title": "Elizabethan Collar for Pets",
+      "suffix": "lp-elizabethan-collar-for-pets",
+      "assignedSuffix": "lp-elizabethan-collar-for-pets",
+      "status": "published",
+      "notes": [
+        "2026-11-29T00:57 Plastic recovery cone, nine neck sizes, size popup off, QA passed. Sold out button and related-products swatch error are pre-existing."
+      ],
+      "qa": null,
+      "updated": "2026-11-29T00:57:41.967Z"
+    },
+    "furry-pet-toys": {
+      "id": "15542723281268",
+      "title": "Furry pet toys",
+      "suffix": "lp-furry-pet-toys",
+      "assignedSuffix": "lp-furry-pet-toys",
+      "status": "published",
+      "notes": [
+        "2026-11-29T00:58 Plush duck squeaker and bone option, QA passed. Related-products swatch error pre-existing."
+      ],
+      "qa": null,
+      "updated": "2026-11-29T00:58:59.700Z"
+    },
+    "glow-in-the-dark-dog-vest-for-pets": {
+      "id": "15540661551476",
+      "title": "Glow-in-the-Dark Dog Vest for Pets",
+      "suffix": "lp-glow-in-the-dark-dog-vest-for-pets",
+      "assignedSuffix": "lp-glow-in-the-dark-dog-vest-for-pets",
+      "status": "published",
+      "notes": [
+        "2026-11-29T01:00 LED polyester vest, S/M/L, USB cable, size popup off, QA passed."
+      ],
+      "qa": null,
+      "updated": "2026-11-29T01:00:26.748Z"
+    },
+    "golden-retriever-christmas-advent-calendar-blind-box-acrylic-dog-ornament-holiday-tree-decoration-gift": {
+      "id": "15543048143220",
+      "title": "Golden Retriever Christmas Advent Calendar Blind Box Acrylic Dog Ornament Holiday Tree Decoration Gift",
+      "suffix": "lp-golden-retriever-christmas-advent-calendar-blind-box-acry",
+      "assignedSuffix": "lp-golden-retriever-christmas-advent-calendar-blind-box-acry",
+      "status": "published",
+      "notes": [
+        "2026-11-29T01:01 Acrylic 24-ornament advent; only variant is Pomeranian. QA passed. Related-products swatch error pre-existing."
+      ],
+      "qa": null,
+      "updated": "2026-11-29T01:01:58.592Z"
+    },
+    "household-cat-and-dog-bathing-artifact": {
+      "id": "15542703849844",
+      "title": "Household Cat and Dog Bathing Artifact",
+      "suffix": "lp-household-cat-and-dog-bathing-artifact",
+      "assignedSuffix": "lp-household-cat-and-dog-bathing-artifact",
+      "status": "published",
+      "notes": [
+        "2026-11-29T01:03 Folding stainless bathing stand, 3 colors, 2 straps. QA passed. Variant note is the single Specifications option. Related-products swatch error pre-existing."
+      ],
+      "qa": null,
+      "updated": "2026-11-29T01:03:16.190Z"
+    },
+    "inflatable-rubber-tennis-ball-for-pets-and-sports": {
+      "id": "15541853290868",
+      "title": "Inflatable Rubber Tennis Ball for Pets and Sports",
+      "suffix": "lp-inflatable-rubber-tennis-ball-for-pets-and-sports",
+      "assignedSuffix": "lp-inflatable-rubber-tennis-ball-for-pets-and-sports",
+      "status": "published",
+      "notes": [
+        "2026-11-29T01:04 Inflatable yellow rubber ball, 8.5 and 9.5 in kits. QA passed. Related-products swatch error pre-existing."
+      ],
+      "qa": null,
+      "updated": "2026-11-29T01:04:42.093Z"
+    },
+    "interactive-bell-feather-collar-cat-teaser-stick-toy-self-play-boredom-relief-for-pets": {
+      "id": "15542429581684",
+      "title": "Interactive Bell & Feather Collar Cat Teaser Stick Toy, Self-Play Boredom Relief for Pets",
+      "suffix": "lp-interactive-bell-feather-collar-cat-teaser-stick-toy-self",
+      "assignedSuffix": "lp-interactive-bell-feather-collar-cat-teaser-stick-toy-self",
+      "status": "published",
+      "notes": [
+        "2026-11-29T01:06 Steel-wire collar teaser, pink or blue, 30 g. QA passed. Variant note is the single bag option. Related-products swatch error pre-existing."
+      ],
+      "qa": null,
+      "updated": "2026-11-29T01:06:08.477Z"
+    },
+    "interactive-cat-mouse-projector-light-indoor-pet-entertainment-lamp": {
+      "id": "15543045063028",
+      "title": "Interactive Cat Mouse Projector Light Indoor Pet Entertainment Lamp",
+      "suffix": "lp-interactive-cat-mouse-projector-light-indoor-pet-entertai",
+      "assignedSuffix": "lp-interactive-cat-mouse-projector-light-indoor-pet-entertai",
+      "status": "published",
+      "notes": [
+        "2026-11-29T01:07 Indoor mouse-pattern projector, USB cable and manual, size popup off. QA passed. Related-products swatch error pre-existing."
+      ],
+      "qa": null,
+      "updated": "2026-11-29T01:07:30.911Z"
+    },
+    "non-slip-breathable-cotton-dog-socks-anti-dirt-paw-protectors-for-small-medium-large-pets-indoor-outdoor-use": {
+      "id": "15542396256628",
+      "title": "Non-Slip Breathable Cotton Dog Socks Anti-Dirt Paw Protectors for Small Medium Large Pets Indoor Outdoor Use",
+      "suffix": "lp-non-slip-breathable-cotton-dog-socks-anti-dirt-paw-protec",
+      "assignedSuffix": "lp-non-slip-breathable-cotton-dog-socks-anti-dirt-paw-protec",
+      "status": "published",
+      "notes": [
+        "2026-11-29T08:05 Cotton dog socks, 4 per set, XS–XL by foot width. Storefront Sold out while Admin lists available (pre-existing)."
+      ],
+      "qa": null,
+      "updated": "2026-11-29T08:05:43.290Z"
+    },
+    "nylon-small-dog-leash-with-integrated-umbrella-for-teddy-pets-waterproof-walking-gear": {
+      "id": "15543049879924",
+      "title": "Nylon Small Dog Leash with Integrated Umbrella for Teddy Pets Waterproof Walking Gear",
+      "suffix": "lp-nylon-small-dog-leash-with-integrated-umbrella-for-teddy",
+      "assignedSuffix": "lp-nylon-small-dog-leash-with-integrated-umbrella-for-teddy",
+      "status": "published",
+      "notes": [
+        "2026-11-29T08:08 Clear canopy umbrella leash, 67.5 cm, one piece. Single variant. Storefront Sold out while Admin lists available (pre-existing)."
+      ],
+      "qa": null,
+      "updated": "2026-11-29T08:08:10.306Z"
+    },
+    "parasite-cleanse-drops-for-pets": {
+      "id": "15541861089652",
+      "title": "Parasite Cleanse Drops for Pets",
+      "suffix": "lp-parasite-cleanse-drops-for-pets",
+      "assignedSuffix": "lp-parasite-cleanse-drops-for-pets",
+      "status": "published",
+      "notes": [
+        "2026-11-29T08:10 60 ml dropper supplement. No dose invented; vet note included. Related-products swatch error pre-existing. Storefront Sold out while Admin lists available (pre-existing)."
+      ],
+      "qa": null,
+      "updated": "2026-11-29T08:10:12.314Z"
+    },
+    "paw-balm-for-pets": {
+      "id": "15542253617524",
+      "title": "paw balm for pets",
+      "suffix": "lp-paw-balm-for-pets",
+      "assignedSuffix": "lp-paw-balm-for-pets",
+      "status": "published",
+      "notes": [
+        "2026-11-29T08:12 60 g paw balm tin for dogs and cats. Vet note included. Related-products swatch error pre-existing. Storefront Sold out while Admin lists available (pre-existing)."
+      ],
+      "qa": null,
+      "updated": "2026-11-29T08:12:22.200Z"
+    },
+    "pet-cat-and-dog-nail-clippers": {
+      "id": "15542701687156",
+      "title": "Pet cat and dog nail clippers",
+      "suffix": "lp-pet-cat-and-dog-nail-clippers",
+      "assignedSuffix": "lp-pet-cat-and-dog-nail-clippers",
+      "status": "published",
+      "notes": [
+        "2026-11-29T08:14 Blue or pink clippers, small 14 cm or large 17 cm, set or blister. Related-products swatch error pre-existing. Storefront Sold out while Admin lists available (pre-existing)."
+      ],
+      "qa": null,
+      "updated": "2026-11-29T08:14:43.610Z"
+    },
+    "pet-cat-and-dog-quick-drying-bath-towels": {
+      "id": "15542690808180",
+      "title": "Pet cat and dog quick-drying bath towels",
+      "suffix": "lp-pet-cat-and-dog-quick-drying-bath-towels",
+      "assignedSuffix": "lp-pet-cat-and-dog-quick-drying-bath-towels",
+      "status": "published",
+      "notes": [
+        "2026-11-29T08:17 Microfiber bath towel, four sizes, single or double paw. Related-products swatch error pre-existing. Storefront Sold out while Admin lists available (pre-existing)."
+      ],
+      "qa": null,
+      "updated": "2026-11-29T08:17:15.233Z"
+    },
+    "pet-cat-toys": {
+      "id": "15543032447348",
+      "title": "Pet cat toys",
+      "suffix": "lp-pet-cat-toys",
+      "assignedSuffix": "lp-pet-cat-toys",
+      "status": "published",
+      "notes": [
+        "2026-11-29T08:18 Plush bird toy, two orderable colors, chart sizes from photos. Related-products swatch error pre-existing. Storefront Sold out while Admin lists available (pre-existing)."
+      ],
+      "qa": null,
+      "updated": "2026-11-29T08:18:56.632Z"
+    },
+    "pet-clothing-for-small-and-medium-sized-pets": {
+      "id": "15541660877172",
+      "title": "Pet clothing for small and medium-sized pets",
+      "suffix": "lp-pet-clothing-for-small-and-medium-sized-pets",
+      "assignedSuffix": "lp-pet-clothing-for-small-and-medium-sized-pets",
+      "status": "published",
+      "notes": [],
+      "qa": null,
+      "updated": null
+    },
+    "pet-deodorizing-spray-enzyme-pet-supplies-deodorizer-odor-remover-cat-and-dog-deodorizer-fragrance-enhancer-indoor-sterilization": {
+      "id": "15542687138164",
+      "title": "Pet Deodorizing Spray Enzyme Pet Supplies Deodorizer Odor Remover Cat and Dog Deodorizer Fragrance Enhancer Indoor Sterilization",
+      "suffix": "lp-pet-deodorizing-spray-enzyme-pet-supplies-deodorizer-odor",
+      "assignedSuffix": "lp-pet-deodorizing-spray-enzyme-pet-supplies-deodorizer-odor",
+      "status": "published",
+      "notes": [
+        "2026-11-29T08:22 Enzyme deodorizing spray, 250 ml or 500 ml, single or two-pack. Related-products swatch error pre-existing. Storefront Sold out while Admin lists available (pre-existing)."
+      ],
+      "qa": null,
+      "updated": "2026-11-29T08:22:34.297Z"
+    },
+    "pet-electric-nail-grinder-for-pets": {
+      "id": "15541728805236",
+      "title": "Pet Electric Nail Grinder for Pets",
+      "suffix": "lp-pet-electric-nail-grinder-for-pets",
+      "assignedSuffix": "lp-pet-electric-nail-grinder-for-pets",
+      "status": "published",
+      "notes": [
+        "2026-11-29T08:25 Electric nail grinder, white or green, 17.5 cm, cable and two spare heads. Related-products swatch error pre-existing. Storefront Sold out while Admin lists available (pre-existing)."
+      ],
+      "qa": null,
+      "updated": "2026-11-29T08:25:05.055Z"
+    },
+    "pet-supplies-cat-grass-pot-toys": {
+      "id": "15543038181748",
+      "title": "Pet Supplies Cat Grass Pot Toys",
+      "suffix": "lp-pet-supplies-cat-grass-pot-toys",
+      "assignedSuffix": "lp-pet-supplies-cat-grass-pot-toys",
+      "status": "published",
+      "notes": [
+        "2026-11-29T08:28 Four-color plastic cat grass pot, seeds not included, QA pass; storefront Sold out while Admin lists available is pre-existing"
+      ],
+      "qa": null,
+      "updated": "2026-11-29T08:28:48.171Z",
+      "publishedAt": "2026-11-29T08:29:03.151Z"
+    },
+    "sollora-hair-washing-brush-and-shampoo-comb": {
+      "id": "15369374990708",
+      "title": "petovaa Neakasa P1 Pro Pet Grooming Clipper",
+      "suffix": "lp-sollora-hair-washing-brush-and-shampoo-comb",
+      "assignedSuffix": "lp-sollora-hair-washing-brush-and-shampoo-comb",
+      "status": "published",
+      "notes": [
+        "2026-11-29T08:30 Vacuum grooming kit, five heads from photos, no brand claim, QA pass; related-products swatch error pre-existing"
+      ],
+      "qa": null,
+      "updated": "2026-11-29T08:30:27.262Z",
+      "publishedAt": "2026-11-29T08:30:42.816Z"
+    },
+    "pet-carrier-backpack-for-small-dogps": {
+      "id": "15369372336500",
+      "title": "petovaa pet Carrier Backpack for Small Dogs",
+      "suffix": "lp-pet-carrier-backpack-for-small-dogps",
+      "assignedSuffix": "lp-pet-carrier-backpack-for-small-dogps",
+      "status": "published",
+      "notes": [
+        "2026-11-29T08:31 Cream mesh carrier, chest or back, no weight limit, QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-29T08:31:31.367Z",
+      "publishedAt": "2026-11-29T08:31:46.403Z"
+    },
+    "pet-chew-toy-with-food-dispenser": {
+      "id": "15369375875444",
+      "title": "Petovaa Pet Chew Toy with Food Dispenser",
+      "suffix": "lp-pet-chew-toy-with-food-dispenser",
+      "assignedSuffix": "lp-pet-chew-toy-with-food-dispenser",
+      "status": "published",
+      "notes": [
+        "2026-11-29T08:32 Red or green rubber treat toy, 5 cm and 7 cm on a photo, no dental claims, QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-29T08:32:37.294Z",
+      "publishedAt": "2026-11-29T08:32:52.604Z"
+    },
+    "sollora-pet-dog-rear-leg-injury-recovery-support-harness": {
+      "id": "15369375547764",
+      "title": "petovaa Pet Dog Rear Leg Injury Recovery Support Harness",
+      "suffix": "lp-sollora-pet-dog-rear-leg-injury-recovery-support-harness",
+      "assignedSuffix": "lp-sollora-pet-dog-rear-leg-injury-recovery-support-harness",
+      "status": "published",
+      "notes": [
+        "2026-11-29T08:33 Rear belly sling with handle, 0.6 inch pad on photo, vet note, QA pass; related-products swatch error pre-existing"
+      ],
+      "qa": null,
+      "updated": "2026-11-29T08:33:28.385Z",
+      "publishedAt": "2026-11-29T08:33:44.507Z"
+    },
+    "sollora-pet-spray-massage-comb-cat-steam-comb-hair-comb": {
+      "id": "15369375154548",
+      "title": "petovaa Pet Spray Massage Comb Cat Steam Comb Hair Comb",
+      "suffix": "lp-sollora-pet-spray-massage-comb-cat-steam-comb-hair-comb",
+      "assignedSuffix": "lp-sollora-pet-spray-massage-comb-cat-steam-comb-hair-comb",
+      "status": "published",
+      "notes": [
+        "2026-11-29T08:34 White or orange spray comb, mist from center hole, QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-29T08:34:42.654Z",
+      "publishedAt": "2026-11-29T08:34:57.665Z"
+    },
+    "vostara-round-fluffy-plush-pet-bed": {
+      "id": "15369372270964",
+      "title": "petovaa Round Fluffy Plush Pet Bed",
+      "suffix": "lp-vostara-round-fluffy-plush-pet-bed",
+      "assignedSuffix": "lp-vostara-round-fluffy-plush-pet-bed",
+      "status": "published",
+      "notes": [
+        "2026-11-29T08:36 Round long-pile bed, four colors, no size menu, OEKO-TEX on a photo, QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-29T08:36:19.018Z",
+      "publishedAt": "2026-11-29T08:36:34.108Z"
+    },
+    "sollora-silicone-pet-licking-slow-feeder-pad": {
+      "id": "15369375809908",
+      "title": "Petovaa Silicone Pet Licking Slow Feeder Pad",
+      "suffix": "lp-sollora-silicone-pet-licking-slow-feeder-pad",
+      "assignedSuffix": "lp-sollora-silicone-pet-licking-slow-feeder-pad",
+      "status": "published",
+      "notes": [
+        "2026-11-29T08:37 Blue silicone lick pad, four textures, suction on a photo, single variant, QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-29T08:37:23.452Z",
+      "publishedAt": "2026-11-29T08:37:38.672Z"
+    },
+    "sollora-three-layer-slow-feeding-pet-bowl": {
+      "id": "15369375416692",
+      "title": "petovaa Three-Layer Slow-Feeding Pet Bowl",
+      "suffix": "lp-sollora-three-layer-slow-feeding-pet-bowl",
+      "assignedSuffix": "lp-sollora-three-layer-slow-feeding-pet-bowl",
+      "status": "published",
+      "notes": [
+        "2026-11-29T08:38 Three-layer PP puzzle bowl, no digestion claims, QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-29T08:38:15.753Z",
+      "publishedAt": "2026-11-29T08:38:31.433Z"
+    },
+    "plush-dog-toy-with-sound-squeaky-duck-companion-for-pets": {
+      "id": "15541776351604",
+      "title": "Plush Dog Toy with Sound Squeaky Duck Companion for Pets",
+      "suffix": "lp-plush-dog-toy-with-sound-squeaky-duck-companion-for-pets",
+      "assignedSuffix": "lp-plush-dog-toy-with-sound-squeaky-duck-companion-for-pets",
+      "status": "published",
+      "notes": [
+        "2026-11-29T08:39 Yellow squeaky duck in three photo sizes plus octopus option, QA pass; related-products swatch error pre-existing"
+      ],
+      "qa": null,
+      "updated": "2026-11-29T08:39:40.028Z",
+      "publishedAt": "2026-11-29T08:39:55.139Z"
+    },
+    "plush-jingle-bell-dog-chew-toy-interactive-rolling-bouncing-ball-for-large-pets": {
+      "id": "15542433808756",
+      "title": "Plush Jingle Bell Dog Chew Toy Interactive Rolling Bouncing Ball for Large Pets",
+      "suffix": "lp-plush-jingle-bell-dog-chew-toy-interactive-rolling-bounci",
+      "assignedSuffix": "lp-plush-jingle-bell-dog-chew-toy-interactive-rolling-bounci",
+      "status": "published",
+      "notes": [
+        "2026-11-29T08:40 Christmas 6x6 in plush ball, bell or electric, size wording conflicts, QA pass; related-products swatch error pre-existing",
+        "publish verification failed",
+        "publish verification failed",
+        "publish verification failed"
+      ],
+      "qa": null,
+      "updated": "2026-11-29T08:40:49.483Z",
+      "publishedAt": "2026-11-29T10:15:47.911Z"
+    },
+    "plush-squeaky-pet-chew-toys": {
+      "id": "15542794256756",
+      "title": "Plush Squeaky Pet Chew Toys",
+      "suffix": "lp-plush-squeaky-pet-chew-toys",
+      "assignedSuffix": "lp-plush-squeaky-pet-chew-toys",
+      "status": "published",
+      "notes": [
+        "2026-11-29T08:42 52 named plush toys, one per order, 80 g average, knot elephant 20 by 12 cm on a photo, QA pass; related-products swatch error pre-existing"
+      ],
+      "qa": null,
+      "updated": "2026-11-29T08:42:08.183Z",
+      "publishedAt": "2026-11-29T08:42:23.107Z"
+    },
+    "pvc-water-spray-play-mat-for-pets-and-kids": {
+      "id": "15542040822132",
+      "title": "PVC Water Spray Play Mat for Pets and Kids",
+      "suffix": "lp-pvc-water-spray-play-mat-for-pets-and-kids",
+      "assignedSuffix": "lp-pvc-water-spray-play-mat-for-pets-and-kids",
+      "status": "published",
+      "notes": [
+        "2026-11-29T08:43 Round PVC spray mat, 65 cm or 100 cm options, one mat, no hose listed, QA pass; related-products swatch error pre-existing"
+      ],
+      "qa": null,
+      "updated": "2026-11-29T08:43:29.096Z",
+      "publishedAt": "2026-11-29T08:43:45.304Z"
+    },
+    "reflective-nylon-dog-leash-for-medium-large-pets": {
+      "id": "15541848179060",
+      "title": "Reflective Nylon Dog Leash for Medium Large Pets",
+      "suffix": "lp-reflective-nylon-dog-leash-for-medium-large-pets",
+      "assignedSuffix": "lp-reflective-nylon-dog-leash-for-medium-large-pets",
+      "status": "published",
+      "notes": [
+        "2026-11-29T10:01 Black nylon leash 150x1.2 cm, photo labels hardware, only black for sale, QA pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-29T10:01:08.921Z",
+      "publishedAt": "2026-11-29T10:01:25.295Z"
+    },
+    "shear-for-pets-pet-hair-trimmer": {
+      "id": "15541782413684",
+      "title": "Shear for pets  pet hair trimmer",
+      "suffix": "lp-shear-for-pets-pet-hair-trimmer",
+      "assignedSuffix": "lp-shear-for-pets-pet-hair-trimmer",
+      "status": "published",
+      "notes": [
+        "2026-11-29T10:04 ABS clipper 6500 RPM, 10 options, QA layout pass; console ERR_FAILED is qa.js abort of graphql.json; Sold out button while Admin lists available is pre-existing; related-products swatch error pre-existing"
+      ],
+      "qa": null,
+      "updated": "2026-11-29T10:04:08.266Z",
+      "publishedAt": "2026-11-29T10:04:24.119Z"
+    },
+    "silicone-finger-toothbrush-for-pets": {
+      "id": "15541928198516",
+      "title": "Silicone Finger Toothbrush for Pets",
+      "suffix": "lp-silicone-finger-toothbrush-for-pets",
+      "assignedSuffix": "lp-silicone-finger-toothbrush-for-pets",
+      "status": "published",
+      "notes": [
+        "2026-11-29T10:05 Silicone finger brush, photo 10.8 cm, random color pack, vet note, QA layout pass; ERR_FAILED is graphql abort; Sold out while Admin available is pre-existing"
+      ],
+      "qa": null,
+      "updated": "2026-11-29T10:05:12.506Z",
+      "publishedAt": "2026-11-29T10:05:44.867Z"
+    },
+    "sleeping-mat-for-pets-bed": {
+      "id": "15542342418804",
+      "title": "Sleeping mat for pets' bed",
+      "suffix": "lp-sleeping-mat-for-pets-bed",
+      "assignedSuffix": "lp-sleeping-mat-for-pets-bed",
+      "status": "published",
+      "notes": [
+        "2026-11-29T10:06 Bubble velvet mat S/M/L in Lomi brown or Tian green, QA layout pass; ERR_FAILED is graphql abort; Sold out while Admin available is pre-existing"
+      ],
+      "qa": null,
+      "updated": "2026-11-29T10:06:16.279Z",
+      "publishedAt": "2026-11-29T10:06:32.362Z"
+    },
+    "smart-rechargeable-remote-control-cat-toy-car": {
+      "id": "15543043948916",
+      "title": "Smart Rechargeable Remote Control Cat Toy Car",
+      "suffix": "cat-toy-car",
+      "assignedSuffix": "cat-toy-car",
+      "status": "published",
+      "notes": [
+        "2026-11-29T00:06 benefits added; QA desktop+mobile pass"
+      ],
+      "qa": null,
+      "updated": "2026-11-29T00:06:22.455Z"
+    },
+    "squeaker-plush-toy-for-pets": {
+      "id": "15542341304692",
+      "title": "Squeaker Plush Toy for Pets",
+      "suffix": "lp-squeaker-plush-toy-for-pets",
+      "assignedSuffix": "lp-squeaker-plush-toy-for-pets",
+      "status": "published",
+      "notes": [
+        "2026-11-29T10:07 Plush squeaker, 10 named toys, duck photo sizes, one toy per pack, QA layout pass; ERR_FAILED is graphql abort; Sold out while Admin available is pre-existing"
+      ],
+      "qa": null,
+      "updated": "2026-11-29T10:07:47.222Z",
+      "publishedAt": "2026-11-29T10:08:33.068Z"
+    },
+    "static-hair-removal-gloves-for-pets": {
+      "id": "15541886124404",
+      "title": "Static Hair Removal Gloves for Pets",
+      "suffix": "lp-static-hair-removal-gloves-for-pets",
+      "assignedSuffix": "lp-static-hair-removal-gloves-for-pets",
+      "status": "published",
+      "notes": [
+        "2026-11-29T10:09 Black hair mitt, packs of 1-3, listing says curved handle and medium sticky, QA layout pass; ERR_FAILED is graphql abort; Sold out while Admin available is pre-existing"
+      ],
+      "qa": null,
+      "updated": "2026-11-29T10:09:05.037Z",
+      "publishedAt": "2026-11-29T10:09:22.358Z"
+    },
+    "super-absorbent-and-quick-drying-bath-towel-for-pets": {
+      "id": "15542281535860",
+      "title": "Super absorbent and quick-drying bath towel for pets",
+      "suffix": "lp-super-absorbent-and-quick-drying-bath-towel-for-pets",
+      "assignedSuffix": "lp-super-absorbent-and-quick-drying-bath-towel-for-pets",
+      "status": "published",
+      "notes": [
+        "2026-11-29T10:11 Fiber hooded towel, 12 named options, 25x60 and 35x80 on some names, QA layout pass; ERR_FAILED is graphql abort; last-option variant note is the single second option; Sold out while Admin available is pre-existing"
+      ],
+      "qa": null,
+      "updated": "2026-11-29T10:11:21.719Z",
+      "publishedAt": "2026-11-29T10:11:38.083Z"
+    },
+    "washable-cat-bed-for-pets": {
+      "id": "15542344417652",
+      "title": "Washable Cat Bed for Pets",
+      "suffix": "lp-washable-cat-bed-for-pets",
+      "assignedSuffix": "lp-washable-cat-bed-for-pets",
+      "status": "published",
+      "notes": [
+        "2026-11-29T10:12 PP cotton enclosed cat nest, M or L, six color names, zipper noted from photo, QA layout pass; ERR_FAILED is graphql abort; Sold out while Admin available is pre-existing"
+      ],
+      "qa": null,
+      "updated": "2026-11-29T10:12:18.652Z",
+      "publishedAt": "2026-11-29T10:12:36.955Z"
+    },
+    "wooden-wall-mounted-cat-bed-window-sill-hammock-for-indoor-pets-space-saving-pet-nest": {
+      "id": "15542431121780",
+      "title": "Wooden Wall Mounted Cat Bed Window Sill Hammock for Indoor Pets Space Saving Pet Nest",
+      "suffix": "lp-wooden-wall-mounted-cat-bed-window-sill-hammock-for-indoo",
+      "assignedSuffix": "lp-wooden-wall-mounted-cat-bed-window-sill-hammock-for-indoo",
+      "status": "published",
+      "notes": [
+        "2026-11-29T10:12 Wood window perch, L1 or L2, hardware kit in the pack, QA layout pass; ERR_FAILED is graphql abort; Sold out while Admin available is pre-existing",
+        "publish verification failed",
+        "publish verification failed"
+      ],
+      "qa": null,
+      "updated": "2026-11-29T10:12:51.625Z",
+      "publishedAt": "2026-11-29T10:15:47.915Z"
+    }
+  },
+  "store": "petovaa-xw1uaweh.myshopify.com",
+  "shop": "petovaa",
+  "total": 56,
+  "liveThemeId": "194997354868"
+}

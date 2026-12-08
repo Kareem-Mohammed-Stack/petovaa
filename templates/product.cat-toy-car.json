@@ -1,0 +1,685 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "title_JizAxD": {
+          "type": "title",
+          "settings": {
+            "title_size": 28,
+            "title_height": 120,
+            "text_transform": "none"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "price_style": "price",
+            "price_size": 23,
+            "badge_text_1": 13,
+            "price_first": false,
+            "badge_bg_1": "#fb7f20",
+            "badge_price_1": "#ffffff",
+            "price_size_2": 1,
+            "badge_price": "#8b8d8f",
+            "price_bold_2": false,
+            "sale_price_color": "#fb7f20",
+            "regular_price_color": "#212121",
+            "price_bold": true,
+            "badge_hide": false,
+            "taxes_hide": true,
+            "shipping_hide": true,
+            "padding_top": 4,
+            "padding_bottom": 4
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "label_style": "body",
+            "font_size": 14,
+            "font_style": "normal",
+            "swatchType": "variantImage",
+            "optionName": "Color",
+            "swatchStyle": "square-round-corners",
+            "swatchSize": 48,
+            "swatchHeight": 48,
+            "size_trigger": "Size",
+            "chart_id": "Size Chart",
+            "size_page": ""
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_full_button": true,
+            "lm_main_button": "#fb7f20",
+            "lm_main_button_gr": "linear-gradient(108deg, #fb7f20, #e06810 68%)",
+            "lm_main_text": "#ffffff",
+            "lm_button_animation": "glowing",
+            "show_gift_card_recipient": true,
+            "skip_cart": false,
+            "cart_text": ""
+          }
+        },
+        "payment_WzytkV": {
+          "type": "payment",
+          "settings": {
+            "original": "custom",
+            "payment_icon": "visa,master,paypal,apple_pay,shopify-pay,google-pay",
+            "payment_content_alignment": "center"
+          }
+        },
+        "icon_with_text": {
+          "type": "icon-with-text",
+          "settings": {
+            "layout": "horizontal",
+            "color_scheme": "accent-2",
+            "icon_font_size": 11,
+            "icon_1": "box",
+            "heading_1": "<strong>FREE SHIPPING WORLDWIDE</strong>",
+            "icon_2": "return",
+            "heading_2": "<strong>14 DAY RETURNS</strong>",
+            "icon_3": "chat_bubble",
+            "heading_3": "<strong>24/7 SUPPORT</strong>"
+          }
+        },
+        "collapsible_description_J7mCJj": {
+          "type": "collapsible_description",
+          "settings": {
+            "heading": "Description",
+            "icon": "none",
+            "content": "",
+            "page": ""
+          }
+        },
+        "tab_shipping": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Shipping Policy",
+            "icon": "none",
+            "content": "<p>Shipping takes around 14 business days. All orders include tracked shipping.</p>",
+            "page": ""
+          }
+        },
+        "tab_returns": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Return Policy",
+            "icon": "none",
+            "content": "<p>Your satisfaction is our priority. You may return eligible items within 14 days of delivery. Refunds are issued within 14 days after we receive and approve your return.</p>",
+            "page": ""
+          }
+        },
+        "tab_service": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Customer Service",
+            "icon": "none",
+            "content": "<p>Need help? Our friendly team is just an email away.</p><p><a href=\"mailto:petova.global@gmail.com\">petova.global@gmail.com</a></p>",
+            "page": ""
+          }
+        },
+        "pl_benefits": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{% render 'petovaa-pl-benefits', items: 'target|Auto mode roams on its own;;refresh|Reverses and turns at obstacles;;battery|About 90 min of play per charge;;zap|USB recharge in about 30 min;;remote|Remote range of 8–10 m;;light|Soft LED glow catches the eye' %}"
+          }
+        }
+      },
+      "block_order": [
+        "title_JizAxD",
+        "pl_benefits",
+        "price",
+        "variant_picker",
+        "buy_buttons",
+        "payment_WzytkV",
+        "icon_with_text",
+        "collapsible_description_J7mCJj",
+        "tab_shipping",
+        "tab_returns",
+        "tab_service"
+      ],
+      "custom_css": [],
+      "settings": {
+        "enable_sticky_info": true,
+        "show_feature_media": true,
+        "color_scheme": "",
+        "show_container": false,
+        "container_radius": 10,
+        "container_padding": 30,
+        "container_color": "#ffffff",
+        "container_border_color": "#87725d",
+        "container_text": "",
+        "container_text_bg": "#212121",
+        "container_text_txt": "#ffffff",
+        "show_container_mb": false,
+        "container_padding_mb": 20,
+        "container_radius_mb": 8,
+        "container_color_mb": "#ffffff",
+        "container_border_color_mb": "#87725d",
+        "media_size": "medium",
+        "constrain_to_viewport": false,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail",
+        "thumbnail_size": 70,
+        "thumbnail_radius": 4,
+        "media_position": "left",
+        "image_zoom": "none",
+        "mobile_thumbnails": "show",
+        "show_full_image": true,
+        "first_image_size": 100,
+        "second_image_size": 0,
+        "hide_variants": true,
+        "enable_video_looping": true,
+        "padding_top": 8,
+        "padding_bottom": 76,
+        "padding_top_mb": 0,
+        "padding_bottom_mb": 36
+      }
+    },
+    "pl_hero": {
+      "type": "petovaa-pl-hero",
+      "blocks": {
+        "stat_1": {
+          "type": "stat",
+          "settings": {
+            "value": "≈90 min",
+            "label": "play per charge"
+          }
+        },
+        "stat_2": {
+          "type": "stat",
+          "settings": {
+            "value": "8–10 m",
+            "label": "remote range"
+          }
+        },
+        "stat_3": {
+          "type": "stat",
+          "settings": {
+            "value": "2 modes",
+            "label": "drive it or let it roam"
+          }
+        }
+      },
+      "block_order": [
+        "stat_1",
+        "stat_2",
+        "stat_3"
+      ],
+      "settings": {
+        "color_scheme": "accent-2",
+        "eyebrow": "Interactive cat toy",
+        "heading": "The chase is back on.",
+        "text": "A rechargeable remote-control car that roams around your furniture by itself, so your indoor cat gets something to stalk, chase and pounce on even when you're busy.",
+        "cta_label": "Choose your color",
+        "note": "Battery and range figures are manufacturer specifications.",
+        "product_image_index": 4,
+        "image_alt": "White remote control cat toy car with its teaser wand on a clean white background",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "pl_features": {
+      "type": "petovaa-pl-features",
+      "blocks": {
+        "feature_1": {
+          "type": "feature",
+          "settings": {
+            "title": "Two ways to play",
+            "text": "Steer it yourself at fast or slow speed from up to 8–10 m away, or switch to auto mode and it picks its own random route."
+          }
+        },
+        "feature_2": {
+          "type": "feature",
+          "settings": {
+            "title": "Gets itself unstuck",
+            "text": "In auto mode it backs up and turns when it runs into a wall or a chair leg, so play doesn't stop every few seconds."
+          }
+        },
+        "feature_3": {
+          "type": "feature",
+          "settings": {
+            "title": "Short charge, long session",
+            "text": "The 300 mAh battery charges in about 30 minutes over USB and runs for about 90 minutes, according to the manufacturer."
+          }
+        },
+        "feature_4": {
+          "type": "feature",
+          "settings": {
+            "title": "Something to grab",
+            "text": "The teaser on its wire arm bobs and flicks as the car moves, and the dome glows with soft LED light to catch your cat's eye."
+          }
+        }
+      },
+      "block_order": [
+        "feature_1",
+        "feature_2",
+        "feature_3",
+        "feature_4"
+      ],
+      "settings": {
+        "color_scheme": "background-1",
+        "heading": "Why cats go after it",
+        "columns": "4",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "pl_it1": {
+      "type": "petovaa-pl-image-text",
+      "blocks": {
+        "bullet_1": {
+          "type": "bullet",
+          "settings": {
+            "text": "Random route in auto mode"
+          }
+        },
+        "bullet_2": {
+          "type": "bullet",
+          "settings": {
+            "text": "Teaser wand that sways as it drives"
+          }
+        },
+        "bullet_3": {
+          "type": "bullet",
+          "settings": {
+            "text": "Compact 14 cm body that fits under sofas and between chair legs"
+          }
+        }
+      },
+      "block_order": [
+        "bullet_1",
+        "bullet_2",
+        "bullet_3"
+      ],
+      "settings": {
+        "color_scheme": "background-1",
+        "image_position": "left",
+        "eyebrow": "Made for indoor cats",
+        "heading": "A moving target for natural hunters",
+        "text": "Indoor cats still want to stalk, chase and pounce. What keeps them interested is movement they can't predict. In auto mode, the car takes a random path, stops, reverses and turns away, and the teaser on top gives your cat something to bat at when it catches up.",
+        "cta_label": "",
+        "product_image_index": 1,
+        "image_alt": "Orange cat reaching for the white remote control cat toy car on a wooden floor",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "pl_it2": {
+      "type": "petovaa-pl-image-text",
+      "blocks": {
+        "bullet_1": {
+          "type": "bullet",
+          "settings": {
+            "text": "Fast and slow manual speeds"
+          }
+        },
+        "bullet_2": {
+          "type": "bullet",
+          "settings": {
+            "text": "Range of about 8–10 m"
+          }
+        },
+        "bullet_3": {
+          "type": "bullet",
+          "settings": {
+            "text": "Automatic mode when you're busy"
+          }
+        }
+      },
+      "block_order": [
+        "bullet_1",
+        "bullet_2",
+        "bullet_3"
+      ],
+      "settings": {
+        "color_scheme": "accent-2",
+        "image_position": "right",
+        "eyebrow": "You're in control",
+        "heading": "Join in from the sofa",
+        "text": "The remote has a direction pad plus SPEED and MOVE buttons. Use slow speed while your cat works out what this thing is, then speed up once they're chasing. When you need your hands back, switch to automatic mode.",
+        "cta_label": "",
+        "product_image_index": 3,
+        "image_alt": "Hand holding the remote control next to the cat toy car with its teaser wand",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "pl_steps": {
+      "type": "petovaa-pl-steps",
+      "blocks": {
+        "step_1": {
+          "type": "step",
+          "settings": {
+            "title": "Charge",
+            "text": "Plug in the included USB cable. A full charge takes about 30 minutes on a standard 5V adapter."
+          }
+        },
+        "step_2": {
+          "type": "step",
+          "settings": {
+            "title": "Pick a mode",
+            "text": "Switch the car on, then drive it with the remote or let it roam in automatic mode."
+          }
+        },
+        "step_3": {
+          "type": "step",
+          "settings": {
+            "title": "Let the hunt begin",
+            "text": "Start slow, stay nearby, and put the toy away when the session is over."
+          }
+        }
+      },
+      "block_order": [
+        "step_1",
+        "step_2",
+        "step_3"
+      ],
+      "settings": {
+        "color_scheme": "background-1",
+        "heading": "Ready in three steps",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "pl_videos": {
+      "type": "petovaa-pl-videos",
+      "blocks": {
+        "video_yt_skill": {
+          "type": "video",
+          "settings": {
+            "title": "Remote control cat toy car demo",
+            "source": "SKILL on YouTube",
+            "video_url": "https://www.youtube.com/watch?v=PijfL27dqr4"
+          }
+        },
+        "video_tt_itneedit": {
+          "type": "video",
+          "settings": {
+            "title": "Toy car with teaser",
+            "source": "@itneedit on TikTok",
+            "tiktok_url": "https://www.tiktok.com/@itneedit/video/7367209092563209515"
+          }
+        },
+        "video_tt_wendymcgee": {
+          "type": "video",
+          "settings": {
+            "title": "Cat meets a smart car toy",
+            "source": "@wendymcgeecatmom on TikTok",
+            "tiktok_url": "https://www.tiktok.com/@wendymcgeecatmom/video/7370151565954534702"
+          }
+        },
+        "video_yt_slowton": {
+          "type": "video",
+          "settings": {
+            "title": "Feather car chase",
+            "source": "Slow Ton on YouTube",
+            "video_url": "https://www.youtube.com/watch?v=9jS4E3PW7Yo"
+          }
+        }
+      },
+      "block_order": [
+        "video_yt_skill",
+        "video_yt_slowton",
+        "video_tt_itneedit",
+        "video_tt_wendymcgee"
+      ],
+      "settings": {
+        "color_scheme": "accent-2",
+        "heading": "See it in action",
+        "padding_top": 72,
+        "padding_bottom": 72,
+        "vertical": true
+      }
+    },
+    "pl_specs": {
+      "type": "petovaa-pl-specs",
+      "blocks": {
+        "spec_1": {
+          "type": "spec",
+          "settings": {
+            "label": "Model",
+            "value": "YJ-004"
+          }
+        },
+        "spec_2": {
+          "type": "spec",
+          "settings": {
+            "label": "Material",
+            "value": "ABS plastic, silicone"
+          }
+        },
+        "spec_3": {
+          "type": "spec",
+          "settings": {
+            "label": "Car size",
+            "value": "14 x 6.5 x 7.3 cm"
+          }
+        },
+        "spec_4": {
+          "type": "spec",
+          "settings": {
+            "label": "Weight",
+            "value": "118 g"
+          }
+        },
+        "spec_5": {
+          "type": "spec",
+          "settings": {
+            "label": "Battery",
+            "value": "300 mAh rechargeable"
+          }
+        },
+        "spec_6": {
+          "type": "spec",
+          "settings": {
+            "label": "Charging",
+            "value": "USB, 5V input, about 30 min"
+          }
+        },
+        "spec_7": {
+          "type": "spec",
+          "settings": {
+            "label": "Play time",
+            "value": "Up to about 90 min"
+          }
+        },
+        "spec_8": {
+          "type": "spec",
+          "settings": {
+            "label": "Remote range",
+            "value": "8–10 m"
+          }
+        },
+        "spec_9": {
+          "type": "spec",
+          "settings": {
+            "label": "Modes",
+            "value": "Manual (fast / slow), automatic"
+          }
+        },
+        "spec_10": {
+          "type": "spec",
+          "settings": {
+            "label": "Colors",
+            "value": "Sakura Pink, Ivory White"
+          }
+        },
+        "spec_11": {
+          "type": "spec",
+          "settings": {
+            "label": "In the box",
+            "value": "Toy car, remote control, USB charging cable, user manual"
+          }
+        },
+        "note_12": {
+          "type": "note",
+          "settings": {
+            "text": "Best on hard floors and low rugs. Like most small toy cars, it slows down on thick carpet."
+          }
+        },
+        "note_13": {
+          "type": "note",
+          "settings": {
+            "text": "The teaser takes the most hits. Expect it to show wear if your cat grabs it a lot."
+          }
+        },
+        "note_14": {
+          "type": "note",
+          "settings": {
+            "text": "Every cat reacts differently. Some pounce right away, others watch for a few sessions first. Slow speed helps."
+          }
+        },
+        "note_15": {
+          "type": "note",
+          "settings": {
+            "text": "It's a play toy, not a chew toy. Supervise play and put it away afterwards."
+          }
+        }
+      },
+      "block_order": [
+        "spec_1",
+        "spec_2",
+        "spec_3",
+        "spec_4",
+        "spec_5",
+        "spec_6",
+        "spec_7",
+        "spec_8",
+        "spec_9",
+        "spec_10",
+        "spec_11",
+        "note_12",
+        "note_13",
+        "note_14",
+        "note_15"
+      ],
+      "settings": {
+        "color_scheme": "accent-2",
+        "specs_heading": "Specifications",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Good to know",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "pl_faq": {
+      "type": "petovaa-pl-faq-cta",
+      "blocks": {
+        "faq_1": {
+          "type": "faq",
+          "settings": {
+            "question": "How long does the battery last?",
+            "answer": "<p>About 90 minutes of running per charge, and roughly 30 minutes to recharge over USB (manufacturer figures). Actual play time depends on speed and floor surface.</p>"
+          }
+        },
+        "faq_2": {
+          "type": "faq",
+          "settings": {
+            "question": "Does it work without the remote?",
+            "answer": "<p>Yes. In automatic mode it moves on a random path and backs up and turns when it meets an obstacle.</p>"
+          }
+        },
+        "faq_3": {
+          "type": "faq",
+          "settings": {
+            "question": "How far does the remote reach?",
+            "answer": "<p>About 8–10 meters.</p>"
+          }
+        },
+        "faq_4": {
+          "type": "faq",
+          "settings": {
+            "question": "What's in the box?",
+            "answer": "<p>The toy car, a remote control, a USB charging cable and a user manual.</p>"
+          }
+        },
+        "faq_5": {
+          "type": "faq",
+          "settings": {
+            "question": "Which colors are available?",
+            "answer": "<p>Sakura Pink and Ivory White. Both have the same features.</p>"
+          }
+        },
+        "faq_6": {
+          "type": "faq",
+          "settings": {
+            "question": "Can dogs play with it?",
+            "answer": "<p>It's designed for cats. A small, gentle dog may enjoy chasing it, but it isn't built to survive chewing.</p>"
+          }
+        },
+        "policies_7": {
+          "type": "policies",
+          "settings": {
+            "question": "How do shipping and returns work?",
+            "answer": "For the full details, see our {shipping_policy} and {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      },
+      "block_order": [
+        "faq_1",
+        "faq_2",
+        "faq_3",
+        "faq_4",
+        "faq_5",
+        "faq_6",
+        "policies_7"
+      ],
+      "settings": {
+        "faq_scheme": "background-1",
+        "faq_heading": "Frequently asked questions",
+        "cta_scheme": "accent-2",
+        "cta_heading": "Give your cat something worth chasing.",
+        "cta_text": "Two colors, one smart little car. Pick yours and bring the chase home.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Choose your color",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "heading": "You may also like",
+        "heading_size": "h2",
+        "collection_text_alignment": "left",
+        "products_to_show": 8,
+        "columns_desktop": 4,
+        "color_scheme": "background-1",
+        "image_ratio": "adapt",
+        "image_no_crop": true,
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_quick_desc": false,
+        "quick_desc_legth": 90,
+        "quick_desc_size": 13,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    }
+  },
+  "order": [
+    "main",
+    "pl_hero",
+    "pl_features",
+    "pl_it1",
+    "pl_it2",
+    "pl_steps",
+    "pl_videos",
+    "pl_specs",
+    "pl_faq",
+    "related-products"
+  ]
+}

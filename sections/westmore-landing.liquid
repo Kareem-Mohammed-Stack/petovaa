@@ -1,0 +1,702 @@
+{%- liquid
+  assign product_url = product.url | default: '/products/westmore-beauty-body-coverage'
+  assign westmore_handle = 'westmore-beauty-body-coverage'
+  assign shade_option = nil
+  for option in product.options_with_values
+    assign option_name = option.name | downcase
+    if option_name == 'color' or option_name == 'colour'
+      assign shade_option = option
+    endif
+  endfor
+  if shade_option == nil
+    assign shade_option = product.options_with_values.first
+  endif
+  assign shade_count = shade_option.values.size | default: 6
+-%}
+{%- if product.handle == westmore_handle -%}
+{{ 'image-compare-viewer.css' | asset_url | stylesheet_tag }}
+<script src="{{ 'image-compare-viewer.js' | asset_url }}" defer="defer"></script>
+
+{%- style -%}
+  .wl-{{ section.id }} {
+    --wl-cyan: #2ec4d6;
+    --wl-purple: #fb7f20;
+    --wl-ink: #14141c;
+    --wl-muted: #5c5c6b;
+    --wl-paper: #f7f4ff;
+    position: relative;
+    z-index: 0;
+    isolation: isolate;
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round }}px;
+    padding-bottom: calc({{ section.settings.padding_bottom | times: 0.75 | round }}px + 7.2rem);
+    background: #fff;
+    color: var(--wl-ink);
+  }
+  @media screen and (min-width: 750px) {
+    .wl-{{ section.id }} {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: calc({{ section.settings.padding_bottom }}px + 8.8rem);
+    }
+  }
+  .wl-{{ section.id }} .wl-kicker {
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--wl-purple);
+    margin: 0 0 1rem;
+  }
+  .wl-{{ section.id }} .wl-title {
+    font-size: clamp(2.8rem, 4vw, 4.6rem);
+    line-height: 1.08;
+    margin: 0 0 1.2rem;
+  }
+  .wl-{{ section.id }} .wl-lead {
+    font-size: 1.6rem;
+    line-height: 1.55;
+    color: var(--wl-muted);
+    margin: 0 0 2rem;
+  }
+  .wl-{{ section.id }} .wl-list {
+    margin: 0 0 2.4rem;
+    padding: 0;
+    list-style: none;
+  }
+  .wl-{{ section.id }} .wl-list li {
+    position: relative;
+    padding: 0.6rem 0 0.6rem 2.8rem;
+    font-size: 1.5rem;
+  }
+  .wl-{{ section.id }} .wl-list li:before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 1rem;
+    width: 1.4rem;
+    height: 1.4rem;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--wl-cyan), var(--wl-purple));
+  }
+  .wl-{{ section.id }} .wl-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 4.8rem;
+    margin-top: 2.4rem;
+    padding: 0 2.4rem;
+    border-radius: 999px;
+    background: linear-gradient(135deg, var(--wl-purple), #4b1d8f);
+    color: #fff !important;
+    text-decoration: none;
+    font-weight: 700;
+  }
+  .wl-{{ section.id }} .wl-wrap {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1.6rem;
+  }
+  .wl-{{ section.id }} .wl-split {
+    display: grid;
+    gap: 3.2rem;
+    align-items: center;
+    padding: 4.8rem 0;
+  }
+  @media screen and (min-width: 750px) {
+    .wl-{{ section.id }} .wl-split {
+      grid-template-columns: 1fr 1fr;
+      gap: 5.6rem;
+    }
+    .wl-{{ section.id }} .wl-split--flip .wl-copy { order: 2; }
+    .wl-{{ section.id }} .wl-split--flip .wl-media { order: 1; }
+  }
+  .wl-{{ section.id }} .wl-media img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    border-radius: 1.6rem;
+    background: transparent;
+  }
+  .wl-{{ section.id }} .wl-band {
+    background: var(--wl-paper);
+    padding: 5.6rem 0;
+  }
+  .wl-{{ section.id }} .wl-center { text-align: center; max-width: 72rem; margin: 0 auto 3.2rem; }
+  .wl-{{ section.id }} .wl-videos-carousel {
+    position: relative;
+  }
+  .wl-{{ section.id }} .wl-videos {
+    display: flex;
+    gap: 1.6rem;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-x: contain;
+    align-items: stretch;
+    scrollbar-width: none;
+    margin-inline: -1.6rem;
+    padding: 0.4rem 1.6rem 1.2rem;
+  }
+  .wl-{{ section.id }} .wl-videos::-webkit-scrollbar { display: none; }
+  .wl-{{ section.id }} .wl-video-card {
+    flex: 0 0 84%;
+    max-width: 32rem;
+    scroll-snap-align: center;
+    background: #fff;
+    border-radius: 1.6rem;
+    overflow: hidden;
+    box-shadow: 0 12px 40px rgba(122, 37, 154, 0.08);
+  }
+  @media screen and (min-width: 750px) {
+    .wl-{{ section.id }} .wl-videos {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+      overflow: visible;
+      margin-inline: 0;
+      padding: 0;
+      scroll-snap-type: none;
+    }
+    .wl-{{ section.id }} .wl-video-card {
+      flex: unset;
+      max-width: none;
+      scroll-snap-align: unset;
+    }
+  }
+  .wl-{{ section.id }} .wl-video-frame {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    background: #111;
+    overflow: hidden;
+  }
+  .wl-{{ section.id }} .wl-video-frame video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+  }
+  .wl-{{ section.id }} .wl-video-card p {
+    margin: 0;
+    padding: 1.4rem 1.6rem 1.8rem;
+    font-weight: 700;
+  }
+  .wl-{{ section.id }} .wl-ba-card,
+  .wl-{{ section.id }} .westmore-ba,
+  .wl-{{ section.id }} .icv {
+    isolation: isolate;
+    z-index: 0;
+    position: relative;
+  }
+  .wl-{{ section.id }} .wl-shades {
+    display: flex;
+    gap: 1.2rem;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-x: contain;
+    align-items: stretch;
+    scrollbar-width: none;
+    margin-inline: 0;
+    padding: 0.4rem 0 1.2rem;
+  }
+  .wl-{{ section.id }} .wl-shades::-webkit-scrollbar { display: none; }
+  .wl-{{ section.id }} .wl-shade {
+    flex: 0 0 72%;
+    max-width: 28rem;
+    scroll-snap-align: start;
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    color: inherit;
+    background: #fff;
+    border: 0;
+    padding: 0;
+    font: inherit;
+    text-align: inherit;
+    cursor: pointer;
+    border-radius: 1.4rem;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(20, 20, 28, 0.08);
+  }
+  .wl-{{ section.id }} .wl-shade.is-selected {
+    box-shadow: inset 0 0 0 4px #fff, 0 0 0 3px rgb(var(--color-foreground)), 0 8px 24px rgba(20, 20, 28, 0.08);
+  }
+  #MainContent variant-radios input[type='radio']:checked + label.color-swatch {
+    border: 3px solid rgb(var(--color-foreground)) !important;
+    box-shadow: inset 0 0 0 3px #fff !important;
+  }
+  @media screen and (min-width: 750px) {
+    .wl-{{ section.id }} .wl-shades {
+      display: grid;
+      grid-template-columns: repeat({{ shade_count }}, minmax(0, 1fr));
+      overflow: visible;
+      margin-inline: 0;
+      padding: 0;
+      scroll-snap-type: none;
+    }
+    .wl-{{ section.id }} .wl-shade {
+      flex: none;
+      max-width: none;
+    }
+  }
+  .wl-{{ section.id }} .wl-shade img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    display: block;
+  }
+  .wl-{{ section.id }} .wl-shade span {
+    display: block;
+    padding: 1.2rem 1rem 1.6rem;
+    font-weight: 700;
+    font-size: 1.7rem;
+  }
+  .wl-{{ section.id }} .wl-shade small {
+    display: block;
+    font-weight: 500;
+    color: var(--wl-muted);
+    margin-top: 0.4rem;
+  }
+  .wl-{{ section.id }} .wl-steps {
+    display: grid;
+    gap: 1.2rem;
+    counter-reset: wlstep;
+    list-style: none;
+    margin: 0 0 0.8rem;
+    padding: 0;
+  }
+  .wl-{{ section.id }} .wl-steps li {
+    list-style: none;
+    counter-increment: wlstep;
+    display: flex;
+    align-items: flex-start;
+    gap: 1.4rem;
+    background: #fff;
+    border-radius: 1.2rem;
+    padding: 1.6rem;
+    position: relative;
+  }
+  .wl-{{ section.id }} .wl-steps li:before {
+    content: counter(wlstep);
+    flex: 0 0 3.6rem;
+    width: 3.6rem;
+    height: 3.6rem;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--wl-cyan), var(--wl-purple));
+    color: #fff;
+    display: grid;
+    place-items: center;
+    font-weight: 800;
+    line-height: 1;
+  }
+  .wl-{{ section.id }} .wl-steps li span {
+    min-width: 0;
+    flex: 1;
+  }
+  .wl-{{ section.id }} .wl-ba-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  @media screen and (min-width: 750px) {
+    .wl-{{ section.id }} .wl-ba-grid { grid-template-columns: 1fr 1fr; }
+  }
+  @media screen and (min-width: 990px) {
+    .wl-{{ section.id }} .wl-ba-grid { grid-template-columns: 1fr 1fr 1fr; }
+  }
+  .wl-{{ section.id }} .wl-ba-card h3 {
+    margin: 1.2rem 0 0;
+    text-align: center;
+    font-size: 1.6rem;
+  }
+  .wl-{{ section.id }} .westmore-ba {
+    border-radius: 1.4rem;
+    overflow: hidden;
+  }
+  .wl-{{ section.id }} .icv__label {
+    font-size: 1.1rem !important;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  @media screen and (max-width: 749px) {
+    .wl-{{ section.id }} .wl-copy {
+      text-align: center;
+    }
+    .wl-{{ section.id }} .wl-btn {
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .wl-{{ section.id }} .wl-list li {
+      padding-left: 0;
+    }
+    .wl-{{ section.id }} .wl-list li:before {
+      position: static;
+      display: inline-block;
+      margin: 0 0.6rem 0 0;
+      vertical-align: -0.15rem;
+    }
+    .wl-{{ section.id }} .wl-steps li {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+    .wl-{{ section.id }} .wl-video-card p,
+    .wl-{{ section.id }} .wl-shade span {
+      text-align: center;
+    }
+  }
+{%- endstyle -%}
+
+<div class="wl-{{ section.id }}">
+  <div class="wl-wrap" style="padding: 5.6rem 1.6rem;">
+    <div class="wl-center">
+      <p class="wl-kicker">{{ shade_count }} Radiance shades</p>
+      <h2 class="wl-title">Find your perfect match</h2>
+      <p class="wl-lead">Experience buildable coverage that seamlessly blends with your natural skin tone. Simply tap a shade below to select your perfect match.</p>
+    </div>
+    <div class="wl-shades">
+      {%- for value in shade_option.values -%}
+        {%- liquid
+          assign shade_variant = nil
+          for variant in product.variants
+            if shade_option.position == 1 and variant.option1 == value
+              assign shade_variant = variant
+            elsif shade_option.position == 2 and variant.option2 == value
+              assign shade_variant = variant
+            elsif shade_option.position == 3 and variant.option3 == value
+              assign shade_variant = variant
+            endif
+            if shade_variant
+              break
+            endif
+          endfor
+          assign shade_key = value | split: '-' | first | downcase
+          case shade_key
+            when 'fair'
+              assign shade_title = 'Fair Radiance'
+              assign shade_note = 'Fair skin tones'
+            when 'light'
+              assign shade_title = 'Light Radiance'
+              assign shade_note = 'Fair to light skin tones'
+            when 'warm'
+              assign shade_title = 'Warm Radiance'
+              assign shade_note = 'Light to medium, warm undertones'
+            when 'natural'
+              assign shade_title = 'Natural Radiance'
+              assign shade_note = 'Light to medium skin tones'
+            when 'golden'
+              assign shade_title = 'Golden Radiance'
+              assign shade_note = 'Medium to tan skin tones'
+            when 'bronze'
+              assign shade_title = 'Bronze Radiance'
+              assign shade_note = 'Tan to deep skin tones'
+            else
+              assign shade_title = value
+              assign shade_note = ''
+          endcase
+          assign shade_image = shade_variant.featured_media.preview_image | default: shade_variant.image | default: product.featured_image
+        -%}
+        <button type="button" class="wl-shade" data-shade="{{ value | escape }}" aria-pressed="false">
+          <img
+            src="{{ shade_image | image_url: width: 600 }}"
+            alt="{{ shade_title | escape }}"
+            width="600"
+            height="800"
+            loading="lazy"
+          >
+          <span>{{ shade_title }}{%- if shade_note != blank -%}<small>{{ shade_note }}</small>{%- endif -%}</span>
+        </button>
+      {%- endfor -%}
+    </div>
+    <script>
+      (function () {
+        var root = document.currentScript.previousElementSibling;
+        if (!root || root.dataset.bound === 'true') return;
+        root.dataset.bound = 'true';
+        var shades = Array.prototype.slice.call(root.querySelectorAll('[data-shade]'));
+
+        function checkedColor() {
+          var picker = document.querySelector('variant-radios');
+          if (!picker) return null;
+          var checked = Array.prototype.slice.call(picker.querySelectorAll('input[type="radio"]:checked'));
+          for (var i = 0; i < checked.length; i++) {
+            var fieldset = checked[i].closest('fieldset');
+            if (fieldset && fieldset.querySelector('label.color-swatch')) return checked[i];
+          }
+          return null;
+        }
+
+        function matchShade(value) {
+          var key = (value || '').toLowerCase();
+          var found = null;
+          shades.forEach(function (shade) {
+            if ((shade.getAttribute('data-shade') || '').toLowerCase() === key) found = shade;
+          });
+          return found;
+        }
+
+        function syncFromPicker() {
+          var input = checkedColor();
+          var active = input ? matchShade(input.value) : null;
+          shades.forEach(function (shade) {
+            var on = shade === active;
+            shade.classList.toggle('is-selected', on);
+            shade.setAttribute('aria-pressed', on ? 'true' : 'false');
+          });
+        }
+
+        shades.forEach(function (shade) {
+          shade.addEventListener('click', function () {
+            var value = (shade.getAttribute('data-shade') || '').toLowerCase();
+            var picker = document.querySelector('variant-radios');
+            if (!picker || !value) return;
+            var radios = Array.prototype.slice.call(picker.querySelectorAll('input[type="radio"]')).filter(function (radio) {
+              var fieldset = radio.closest('fieldset');
+              return fieldset && fieldset.querySelector('label.color-swatch');
+            });
+            var input = radios.find(function (radio) {
+              return radio.value.toLowerCase() === value;
+            }) || null;
+            if (!input) return;
+            picker.variantChosenByUser = true;
+            if (!input.checked) {
+              input.checked = true;
+              input.dispatchEvent(new Event('change', { bubbles: true }));
+            }
+            syncFromPicker();
+          });
+        });
+
+        document.querySelectorAll('variant-radios').forEach(function (picker) {
+          picker.addEventListener('change', syncFromPicker);
+        });
+
+        function syncSoon() {
+          syncFromPicker();
+          requestAnimationFrame(function () {
+            requestAnimationFrame(syncFromPicker);
+          });
+        }
+
+        if (document.readyState === 'loading') {
+          document.addEventListener('DOMContentLoaded', syncSoon);
+        } else {
+          syncSoon();
+        }
+        window.addEventListener('load', syncFromPicker);
+      })();
+    </script>
+  </div>
+
+  <div class="wl-wrap">
+    <div class="wl-split">
+      <div class="wl-media">
+        <img
+          src="{{ 'volas-westmore-love.png' | asset_url }}"
+          alt="Why you'll love Westmore Beauty Body Coverage at Petova"
+          width="1080"
+          height="1440"
+          loading="lazy"
+        >
+      </div>
+      <div class="wl-copy">
+        <p class="wl-kicker">Why you'll love it</p>
+        <h2 class="wl-title">Cover what you want. Reveal what you love.</h2>
+        <p class="wl-lead">Tattoos, scars, stretch marks, veins, bruises or dark spots — Body Coverage Perfector camouflages them in seconds. The waterproof, transfer-resistant formula blends into skin for a natural, radiant finish that stays put through water, sweat and humidity.</p>
+        <ul class="wl-list">
+          <li>Waterproof formula — stays put through water, sweat &amp; humidity</li>
+          <li>Transfer resistant — won't rub off on clothes or fabrics</li>
+          <li>Full, buildable coverage with a smooth, natural finish</li>
+          <li>Long-lasting wear — all-day confidence that lasts</li>
+        </ul>
+        <a class="wl-btn" href="{{ product_url }}">Shop Body Coverage</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="wl-band">
+    <div class="wl-wrap">
+      <div class="wl-center">
+        <p class="wl-kicker">See it in action</p>
+        <h2 class="wl-title">Real coverage. Real time.</h2>
+        <p class="wl-lead">Watch how Body Coverage Perfector blends in seconds and stays put all day.</p>
+      </div>
+      <div class="wl-videos-carousel">
+        <div class="wl-videos">
+          <div class="wl-video-card">
+            <div class="wl-video-frame">
+              <video autoplay muted loop playsinline controls preload="metadata">
+                <source src="{{ 'volas-westmore-coverage.mp4' | asset_url }}" type="video/mp4">
+              </video>
+            </div>
+            <p>Buildable, natural-looking coverage</p>
+          </div>
+          <div class="wl-video-card">
+            <div class="wl-video-frame">
+              <video autoplay muted loop playsinline controls preload="metadata">
+                <source src="{{ 'volas-westmore-waterproof.mp4' | asset_url }}" type="video/mp4">
+              </video>
+            </div>
+            <p>Waterproof &amp; transfer-resistant</p>
+          </div>
+          <div class="wl-video-card">
+            <div class="wl-video-frame">
+              <video autoplay muted loop playsinline controls preload="metadata">
+                <source src="{{ 'volas-westmore-west-1.mp4' | asset_url }}" type="video/mp4">
+              </video>
+            </div>
+            <p>Blends onto skin in seconds</p>
+          </div>
+          <div class="wl-video-card">
+            <div class="wl-video-frame">
+              <video autoplay muted loop playsinline controls preload="metadata">
+                <source src="{{ 'volas-westmore-west-3.mp4' | asset_url }}" type="video/mp4">
+              </video>
+            </div>
+            <p>Covers redness and uneven tone</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="wl-band">
+    <div class="wl-wrap">
+      <div class="wl-split wl-split--flip">
+        <div class="wl-copy">
+          <p class="wl-kicker">How to use</p>
+          <h2 class="wl-title">Five simple steps to flawless skin</h2>
+          <p class="wl-lead">No tools, no training, no waiting around. Body Coverage Perfector goes on in under two minutes and stays put for the day.</p>
+          <ol class="wl-steps">
+            <li><span><strong>Clean &amp; dry skin</strong><br>Free from oils or lotions.</span></li>
+            <li><span><strong>Apply a small amount</strong><br>Onto your hand, brush or sponge.</span></li>
+            <li><span><strong>Blend evenly</strong><br>Upward, outward motions — layer for more coverage.</span></li>
+            <li><span><strong>Let it set</strong><br>A few minutes to lock in.</span></li>
+            <li><span><strong>Enjoy all-day coverage</strong><br>With confidence.</span></li>
+          </ol>
+          <a class="wl-btn" href="{{ product_url }}">Get yours now</a>
+        </div>
+        <div class="wl-media">
+          <img
+            src="{{ 'volas-westmore-howto.png' | asset_url }}"
+            alt="How to use Westmore Beauty Body Coverage"
+            width="1080"
+            height="1440"
+            loading="lazy"
+          >
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="wl-wrap">
+    <div class="wl-split">
+      <div class="wl-copy">
+        <p class="wl-kicker">Your confidence journey</p>
+        <h2 class="wl-title">Your skin. Your confidence. Your moment to shine.</h2>
+        <p class="wl-lead">From getting ready to confident all day, Westmore Beauty makes smooth, even-looking skin effortless. Customers choose it for the waterproof, long-lasting wear, the natural finish that looks like real skin, and the lightweight feel that never looks cakey.</p>
+        <a class="wl-btn" href="{{ product_url }}">Get yours now</a>
+      </div>
+      <div class="wl-media">
+        <img
+          src="{{ 'volas-westmore-journey.png' | asset_url }}"
+          alt="Your Petova confidence journey with Westmore Beauty"
+          width="1080"
+          height="1440"
+          loading="lazy"
+        >
+      </div>
+    </div>
+  </div>
+
+  <div class="wl-band">
+    <div class="wl-wrap">
+      <div class="wl-center">
+        <p class="wl-kicker">Before &amp; after</p>
+        <h2 class="wl-title">See the coverage on real skin</h2>
+        <p class="wl-lead">Drag the slider on each photo. These are the same body-part comparisons — tattoos, veins, spots, hands, calves, and uneven tone.</p>
+      </div>
+      <div class="wl-ba-grid">
+        {%- assign ba_pairs = 'tattoos:Tattoos,veins:Veins,calf:Calves,hands:Hands,spots:Dark spots,uneven:Uneven tone' | split: ',' -%}
+        {%- for pair in ba_pairs -%}
+          {%- assign parts = pair | split: ':' -%}
+          {%- assign key = parts[0] -%}
+          {%- assign label = parts[1] -%}
+          <div class="wl-ba-card">
+            <div class="westmore-ba">
+              <img src="{{ 'enarya-ba-' | append: key | append: '-before.png' | asset_url }}" alt="Before {{ label }}" width="900" height="1350" loading="lazy">
+              <img src="{{ 'enarya-ba-' | append: key | append: '-after.png' | asset_url }}" alt="After {{ label }}" width="900" height="1350" loading="lazy">
+            </div>
+            <h3>{{ label }}</h3>
+          </div>
+        {%- endfor -%}
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    if (typeof ImageCompare === 'undefined') return;
+    document.querySelectorAll('#shopify-section-{{ section.id }} .westmore-ba').forEach(function (el) {
+      new ImageCompare(el, {
+        controlColor: '#fb7f20',
+        controlShadow: true,
+        addCircle: true,
+        addCircleBlur: true,
+        showLabels: true,
+        labelBefore: 'Before',
+        labelAfter: 'After',
+        smoothing: true,
+        smoothingAmount: 80,
+        startingPoint: 50,
+        hoverStart: false,
+        verticalMode: false
+      }).mount();
+    });
+  });
+</script>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Westmore landing",
+  "tag": "section",
+  "class": "section",
+  "enabled_on": {
+    "templates": ["product"]
+  },
+  "settings": [
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Top padding",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Bottom padding",
+      "default": 0
+    }
+  ],
+  "presets": [
+    {
+      "name": "Westmore landing"
+    }
+  ]
+}
+{% endschema %}

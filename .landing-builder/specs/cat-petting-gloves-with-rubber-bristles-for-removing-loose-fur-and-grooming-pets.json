@@ -1,0 +1,133 @@
+{
+  "handle": "cat-petting-gloves-with-rubber-bristles-for-removing-loose-fur-and-grooming-pets",
+  "suffix": "lp-cat-petting-gloves-with-rubber-bristles-for-removing-loos",
+  "badge": "Right-hand only · Red or blue · Rubber grooming nubs",
+  "benefits": [
+    ["brush", "Rubber nubs pick up loose fur"],
+    ["hand", "Right-hand glove, red or blue"],
+    ["wash", "Can be used during a bath"],
+    ["paw", "Listed for cats and dogs"],
+    ["grip", "Black cuff at the wrist"],
+    ["box", "One glove in the box"]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "scheme-c8c05c75-1914-4148-9446-95aa92ade006",
+        "eyebrow": "Grooming glove",
+        "heading": "Pet with the palm, catch the loose fur.",
+        "text": "A right-hand rubber glove with soft nubs across the palm and fingers. The listing says those nubs collect loose hair while you stroke, and that you can use the glove in the bath. It comes in red or blue.",
+        "cta_label": "Choose red or blue",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 2,
+        "image_alt": "Blue right-hand grooming glove with a black wrist cuff and raised rubber nubs across the palm and fingers, on a white background",
+        "padding_top": 64,
+        "padding_bottom": 64
+      },
+      "blocks": [
+        {"type": "stat", "settings": {"value": "Right hand", "label": "only style listed"}},
+        {"type": "stat", "settings": {"value": "2 colors", "label": "red or blue palm"}},
+        {"type": "stat", "settings": {"value": "1 glove", "label": "in the box"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "background-1",
+        "image_position": "right",
+        "eyebrow": "What the nubs do",
+        "heading": "Loose hair stays on the rubber.",
+        "text": "The description calls this floating hair removal: the nubs gather loose coat as you brush. Photos show pale fur caught across the palm. The listing also calls the nubs a gentle massage. It does not claim a medical effect.",
+        "cta_label": "See both colors",
+        "product_image_index": 0,
+        "image_alt": "Hand holding a blue grooming glove covered with loose white fur, beside a fluffy gray and white cat",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "bullet", "settings": {"text": "Rubber palm and finger nubs"}},
+        {"type": "bullet", "settings": {"text": "Black fabric cuff at the wrist"}},
+        {"type": "bullet", "settings": {"text": "Also listed as a bathing aid"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-steps",
+      "settings": {
+        "color_scheme": "inverse",
+        "eyebrow": "How to use it",
+        "heading": "Right hand, short strokes.",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "step", "settings": {"title": "Put it on your right hand", "text": "Both colors are right-hand gloves. There is no left-hand option."}},
+        {"type": "step", "settings": {"title": "Stroke the coat", "text": "The manufacturer says the nubs collect loose hair as you groom."}},
+        {"type": "step", "settings": {"title": "Use it wet or dry", "text": "The listing says the glove can be used during a bath for scrubbing."}},
+        {"type": "step", "settings": {"title": "Clear the palm", "text": "Lift the gathered hair off the rubber, then rinse the glove."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "color_scheme": "accent-2",
+        "heading": "Built for a hand, not a brush handle.",
+        "columns": "3",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "feature", "settings": {"icon": "brush", "title": "Nubs, not metal pins", "text": "The palm and fingers are covered in flexible rubber tips."}},
+        {"type": "feature", "settings": {"icon": "hand", "title": "Right-hand shape", "text": "An ergonomic right-hand cut with a black wrist cuff, in red or blue."}},
+        {"type": "feature", "settings": {"icon": "wash", "title": "Bath use", "text": "The description lists it as a bathing aid for cleaning and scrubbing."}},
+        {"type": "feature", "settings": {"icon": "paw", "title": "Cats and dogs", "text": "Sold as a pet grooming glove. The product is tagged for cats and dogs."}},
+        {"type": "feature", "settings": {"icon": "feather", "title": "Flexible rubber", "text": "The listing describes the rubber as durable and flexible."}},
+        {"type": "feature", "settings": {"icon": "smile", "title": "Massage, as listed", "text": "The manufacturer calls the spikes a gentle massage. No health result is promised here."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "background-1",
+        "specs_heading": "Specifications",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Good to know",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "spec", "settings": {"label": "Type", "value": "Pet grooming glove"}},
+        {"type": "spec", "settings": {"label": "Material", "value": "Rubber"}},
+        {"type": "spec", "settings": {"label": "Hand", "value": "Right hand only"}},
+        {"type": "spec", "settings": {"label": "Colors", "value": "Red, Blue"}},
+        {"type": "spec", "settings": {"label": "Functions", "value": "Loose-hair removal and massage, as described by the manufacturer"}},
+        {"type": "spec", "settings": {"label": "In the box", "value": "1 pet grooming glove"}},
+        {"type": "note", "settings": {"text": "Stop if your pet’s skin is irritated. This glove is a grooming tool, not a treatment for skin or coat conditions."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "background-1",
+        "faq_heading": "Glove questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "Red palm or blue palm.",
+        "cta_text": "Same right-hand rubber glove. Pick the color you want.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Choose a color",
+        "padding_top": 64,
+        "padding_bottom": 72
+      },
+      "blocks": [
+        {"type": "faq", "settings": {"question": "Is there a left-hand glove?", "answer": "<p>No. Both options are right-hand: Red Right-Hand and Blue Right-Hand.</p>"}},
+        {"type": "faq", "settings": {"question": "What is it made of?", "answer": "<p>Rubber, with a black wrist cuff visible on the product photos.</p>"}},
+        {"type": "faq", "settings": {"question": "Can I use it in the bath?", "answer": "<p>Yes. The description lists it as a bathing aid for cleaning and scrubbing.</p>"}},
+        {"type": "faq", "settings": {"question": "What comes in the box?", "answer": "<p>One pet grooming glove.</p>"}},
+        {"type": "faq", "settings": {"question": "Will it work on dogs as well as cats?", "answer": "<p>The product is titled for cats and tagged for cats and dogs. It is a right-hand grooming glove with rubber nubs. Fit depends on your hand, not on the pet’s size.</p>"}},
+        {"type": "policies", "settings": {"question": "How do shipping and returns work?", "answer": "For the full details, see our {shipping_policy} and {refund_policy}.", "shipping_label": "shipping policy", "refund_label": "refund policy"}}
+      ]
+    },
+    {"from_default": "related-products"}
+  ]
+}

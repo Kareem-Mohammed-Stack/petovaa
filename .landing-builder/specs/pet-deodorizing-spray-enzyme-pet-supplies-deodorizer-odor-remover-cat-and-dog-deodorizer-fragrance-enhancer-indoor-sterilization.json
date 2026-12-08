@@ -1,0 +1,115 @@
+{
+  "handle": "pet-deodorizing-spray-enzyme-pet-supplies-deodorizer-odor-remover-cat-and-dog-deodorizer-fragrance-enhancer-indoor-sterilization",
+  "suffix": "lp-pet-deodorizing-spray-enzyme-pet-supplies-deodorizer-odor",
+  "badge": "250 ml or 500 ml · Liquid",
+  "benefits": [
+    ["droplet", "Liquid spray, 250 or 500 ml"],
+    ["layers", "Single bottle or a two-pack"],
+    ["home", "Listed for bedding and carpet"],
+    ["leaf", "Listing says enzyme formula"],
+    ["paw", "Tagged for cats and dogs"],
+    ["grip", "Trigger on the 500 ml photo"]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "background-1",
+        "eyebrow": "Pet spray",
+        "heading": "A 250 ml bottle or a 500 ml spray.",
+        "text": "The listing calls this a liquid enzyme deodorizing spray for cats and dogs. You can order 250 ml or 500 ml, as one bottle or a two-bottle pack. The photo shows a trigger on the larger bottle and a screw cap on the smaller one. Read the label before you spray.",
+        "cta_label": "Choose a size",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 0,
+        "image_alt": "White 16 fl oz trigger spray bottle beside a smaller 8 fl oz screw-cap bottle, both with blue labels reading deodorizing pet spray",
+        "padding_top": 64,
+        "padding_bottom": 64
+      },
+      "blocks": [
+        {"type": "stat", "settings": {"value": "2 sizes", "label": "250 ml and 500 ml"}},
+        {"type": "stat", "settings": {"value": "Liquid", "label": "listed form"}},
+        {"type": "stat", "settings": {"value": "1 or 2", "label": "bottles, by option"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "color_scheme": "accent-2",
+        "eyebrow": "From the listing",
+        "heading": "Enzyme spray, two fills.",
+        "text": "The overview names an enzyme formula, a fresh scent, and use on bedding, carpet, and furniture. It does not name the scent or the ingredients.",
+        "columns": "3",
+        "padding_top": 56,
+        "padding_bottom": 56
+      },
+      "blocks": [
+        {"type": "feature", "settings": {"icon": "leaf", "title": "Enzyme, as listed", "text": "The overview says the formula is enzyme-based and free from harsh chemicals."}},
+        {"type": "feature", "settings": {"icon": "home", "title": "Indoor surfaces", "text": "Bedding, carpets, furniture, and indoor spaces are the places named."}},
+        {"type": "feature", "settings": {"icon": "droplet", "title": "Two fills", "text": "250 ml and 500 ml, each as one bottle or two."}},
+        {"type": "feature", "settings": {"icon": "paw", "title": "Cats and dogs", "text": "The product is tagged for cats and dogs."}},
+        {"type": "feature", "settings": {"icon": "wind", "title": "Fragrance line", "text": "The specs list fragrance enhancement along with deodorization."}},
+        {"type": "feature", "settings": {"icon": "box", "title": "Pack line", "text": "The packing list says one spray. The two-bottle options are separate choices."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "scheme-15ab6c1a-5144-4b7d-a402-482fa31b8c04",
+        "specs_heading": "What you can order",
+        "footnote": "Specifications are provided by the manufacturer. Bottle style is from the product photo.",
+        "notes_heading": "Read the label",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "spec", "settings": {"label": "Form", "value": "Liquid"}},
+        {"type": "spec", "settings": {"label": "250 ml", "value": "One bottle, or a two-bottle option"}},
+        {"type": "spec", "settings": {"label": "500 ml", "value": "One bottle, or a two-bottle option"}},
+        {"type": "spec", "settings": {"label": "On the photo", "value": "500 ml has a trigger; 250 ml has a cap"}},
+        {"type": "spec", "settings": {"label": "Label volumes", "value": "16 fl oz and 8 fl oz"}},
+        {"type": "spec", "settings": {"label": "Listed efficacy", "value": "Deodorization, sterilization, fragrance"}},
+        {"type": "spec", "settings": {"label": "Listed surfaces", "value": "Pet bedding, carpets, furniture, indoor spaces"}},
+        {"type": "note", "settings": {"text": "The description says the formula is enzyme-based and free from harsh chemicals. It does not list ingredients, a scent name, or how long to leave it on a surface."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-steps",
+      "settings": {
+        "color_scheme": "inverse",
+        "eyebrow": "Before you spray",
+        "heading": "Pick the bottle, then follow the label.",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "step", "settings": {"title": "Choose the fill", "text": "250 ml or 500 ml. Each size is also offered as a two-bottle option."}},
+        {"type": "step", "settings": {"title": "Check the top", "text": "The product photo puts a trigger sprayer on the 500 ml bottle and a screw cap on the 250 ml bottle."}},
+        {"type": "step", "settings": {"title": "Use it where listed", "text": "The overview names pet bedding, carpets, furniture, and indoor spaces."}},
+        {"type": "step", "settings": {"title": "Read the bottle", "text": "The written listing does not give a spray amount or a wait time. Use what is printed on the bottle you receive."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "accent-2",
+        "faq_heading": "Spray questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "One bottle or two.",
+        "cta_text": "250 ml or 500 ml. The listing calls it an enzyme deodorizing spray.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Choose a bottle",
+        "padding_top": 64,
+        "padding_bottom": 72
+      },
+      "blocks": [
+        {"type": "faq", "settings": {"question": "What sizes are there?", "answer": "<p>250 ml and 500 ml. Each is sold alone or as a two-bottle option: 250 ml × 2 or 500 ml × 2.</p>"}},
+        {"type": "faq", "settings": {"question": "Do both bottles have a trigger?", "answer": "<p>In the product photo, the 500 ml bottle (marked 16 fl oz) has a trigger. The 250 ml bottle (marked 8 fl oz) has a screw cap.</p>"}},
+        {"type": "faq", "settings": {"question": "Where does the listing say to use it?", "answer": "<p>Pet bedding, carpets, furniture, and indoor spaces. It says those surfaces should not be damaged. It does not list a test or a certificate.</p>"}},
+        {"type": "faq", "settings": {"question": "What does the listing say it does?", "answer": "<p>The specifications list efficacy as deodorization, sterilization, and fragrance enhancement, and they call the formula enzyme-based. No ingredient list is included.</p>"}},
+        {"type": "policies", "settings": {"question": "How do shipping and returns work?", "answer": "For the full details, see our {shipping_policy} and {refund_policy}.", "shipping_label": "shipping policy", "refund_label": "refund policy"}}
+      ]
+    },
+    {"from_default": "related-products"}
+  ]
+}

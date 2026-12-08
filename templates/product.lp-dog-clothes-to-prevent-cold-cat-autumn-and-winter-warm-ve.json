@@ -1,0 +1,517 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "title_JizAxD": {
+          "type": "title",
+          "settings": {
+            "title_size": 28,
+            "title_height": 120,
+            "text_transform": "none"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "price_style": "price",
+            "price_size": 23,
+            "badge_text_1": 13,
+            "price_first": false,
+            "badge_bg_1": "#fb7f20",
+            "badge_price_1": "#ffffff",
+            "price_size_2": 1,
+            "badge_price": "#8b8d8f",
+            "price_bold_2": false,
+            "sale_price_color": "#fb7f20",
+            "regular_price_color": "#212121",
+            "price_bold": true,
+            "badge_hide": false,
+            "taxes_hide": true,
+            "shipping_hide": true,
+            "padding_top": 4,
+            "padding_bottom": 4
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "label_style": "body",
+            "font_size": 14,
+            "font_style": "normal",
+            "swatchType": "variantImage",
+            "optionName": "Color",
+            "swatchStyle": "square-round-corners",
+            "swatchSize": 48,
+            "swatchHeight": 48,
+            "size_trigger": "none",
+            "chart_id": "Size Chart",
+            "size_page": ""
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_full_button": true,
+            "lm_main_button": "#fb7f20",
+            "lm_main_button_gr": "linear-gradient(108deg, #fb7f20, #e06810 68%)",
+            "lm_main_text": "#ffffff",
+            "lm_button_animation": "glowing",
+            "show_gift_card_recipient": true,
+            "skip_cart": false,
+            "cart_text": ""
+          }
+        },
+        "payment_WzytkV": {
+          "type": "payment",
+          "settings": {
+            "original": "custom",
+            "payment_icon": "visa,master,paypal,apple_pay,shopify-pay,google-pay",
+            "payment_content_alignment": "center"
+          }
+        },
+        "icon_with_text": {
+          "type": "icon-with-text",
+          "settings": {
+            "layout": "horizontal",
+            "color_scheme": "accent-2",
+            "icon_font_size": 11,
+            "icon_1": "box",
+            "heading_1": "<strong>FREE SHIPPING WORLDWIDE</strong>",
+            "icon_2": "return",
+            "heading_2": "<strong>14 DAY RETURNS</strong>",
+            "icon_3": "chat_bubble",
+            "heading_3": "<strong>24/7 SUPPORT</strong>"
+          }
+        },
+        "collapsible_description_J7mCJj": {
+          "type": "collapsible_description",
+          "settings": {
+            "heading": "Description",
+            "icon": "none",
+            "content": "",
+            "page": ""
+          }
+        },
+        "tab_shipping": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Shipping Policy",
+            "icon": "none",
+            "content": "<p>Shipping takes around 14 business days. All orders include tracked shipping.</p>",
+            "page": ""
+          }
+        },
+        "tab_returns": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Return Policy",
+            "icon": "none",
+            "content": "<p>Your satisfaction is our priority. You may return eligible items within 14 days of delivery. Refunds are issued within 14 days after we receive and approve your return.</p>",
+            "page": ""
+          }
+        },
+        "tab_service": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Customer Service",
+            "icon": "none",
+            "content": "<p>Need help? Our friendly team is just an email away.</p><p><a href=\"mailto:petova.global@gmail.com\">petova.global@gmail.com</a></p>",
+            "page": ""
+          }
+        },
+        "pl_badge": {
+          "type": "text",
+          "settings": {
+            "text": "Plush sweater · S–XL · Warm Sun, green, or red",
+            "text_style": "body"
+          }
+        },
+        "pl_benefits": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{% render 'petovaa-pl-benefits', items: 'layers|Soft plush, striped in photos;;thermometer|Listed for autumn and winter;;ruler|Neck, bust, and back on chart;;paw|High neck, front legs out;;sun|Warm Sun, Forest Green, Red;;box|One sweater in the box' %}"
+          }
+        }
+      },
+      "block_order": [
+        "title_JizAxD",
+        "pl_badge",
+        "pl_benefits",
+        "price",
+        "variant_picker",
+        "buy_buttons",
+        "payment_WzytkV",
+        "icon_with_text",
+        "collapsible_description_J7mCJj",
+        "tab_shipping",
+        "tab_returns",
+        "tab_service"
+      ],
+      "custom_css": [],
+      "settings": {
+        "enable_sticky_info": true,
+        "show_feature_media": true,
+        "color_scheme": "",
+        "show_container": false,
+        "container_radius": 10,
+        "container_padding": 30,
+        "container_color": "#ffffff",
+        "container_border_color": "#87725d",
+        "container_text": "",
+        "container_text_bg": "#212121",
+        "container_text_txt": "#ffffff",
+        "show_container_mb": false,
+        "container_padding_mb": 20,
+        "container_radius_mb": 8,
+        "container_color_mb": "#ffffff",
+        "container_border_color_mb": "#87725d",
+        "media_size": "medium",
+        "constrain_to_viewport": false,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail",
+        "thumbnail_size": 70,
+        "thumbnail_radius": 4,
+        "media_position": "left",
+        "image_zoom": "none",
+        "mobile_thumbnails": "show",
+        "show_full_image": true,
+        "first_image_size": 100,
+        "second_image_size": 0,
+        "hide_variants": true,
+        "enable_video_looping": true,
+        "padding_top": 8,
+        "padding_bottom": 76,
+        "padding_top_mb": 0,
+        "padding_bottom_mb": 36
+      }
+    },
+    "pl_01_hero": {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "inverse",
+        "eyebrow": "Autumn and winter layer",
+        "heading": "A plush pullover with the legs out.",
+        "text": "The title calls this a vest. The description calls it a plush sweater with a wrap-style fit for dogs and cats in autumn and winter. Photos show a fuzzy high-neck pullover with stripes, and the front legs free. Colors listed: Warm Sun, Forest Green, and Red.",
+        "cta_label": "Choose color and size",
+        "note": "Specifications are provided by the manufacturer. Centimeter measurements below are from the Warm Sun size-chart photo.",
+        "product_image_index": 0,
+        "image_alt": "Brown dachshund sitting on a leather bench in a fuzzy mustard, cream, and white striped sweater with a high neck",
+        "padding_top": 64,
+        "padding_bottom": 64
+      },
+      "blocks": {
+        "stat_1": {
+          "type": "stat",
+          "settings": {
+            "value": "3 colors",
+            "label": "Warm Sun, green, red"
+          }
+        },
+        "stat_2": {
+          "type": "stat",
+          "settings": {
+            "value": "S–XL",
+            "label": "four sizes"
+          }
+        },
+        "stat_3": {
+          "type": "stat",
+          "settings": {
+            "value": "3–12 kg",
+            "label": "weight span on the chart"
+          }
+        }
+      },
+      "block_order": [
+        "stat_1",
+        "stat_2",
+        "stat_3"
+      ]
+    },
+    "pl_02_image_text": {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "background-1",
+        "image_position": "right",
+        "eyebrow": "How it sits",
+        "heading": "Torso covered, legs free.",
+        "text": "On the dog in the photos, the sweater has a ribbed high neck and a striped body. The front legs come out at the chest. The description says soft plush fabric and color-block stripes. No temperature rating is given.",
+        "cta_label": "Open the size chart",
+        "product_image_index": 3,
+        "image_alt": "Brown dachshund standing on its hind legs in a mustard and cream striped sleeveless sweater with a high neck",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": {
+        "bullet_1": {
+          "type": "bullet",
+          "settings": {
+            "text": "Listed for dogs and cats"
+          }
+        },
+        "bullet_2": {
+          "type": "bullet",
+          "settings": {
+            "text": "Daily wear and outdoor use, as described"
+          }
+        },
+        "bullet_3": {
+          "type": "bullet",
+          "settings": {
+            "text": "Packing list: 1 pet sweater"
+          }
+        }
+      },
+      "block_order": [
+        "bullet_1",
+        "bullet_2",
+        "bullet_3"
+      ]
+    },
+    "pl_03_specs": {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "scheme-c8c05c75-1914-4148-9446-95aa92ade006",
+        "specs_heading": "Size chart from the Warm Sun photo",
+        "footnote": "Neck, bust, and back length are centimeters. Weight is kilograms. The chart image is labeled Warm Sun Fluff. The written description lists the same weight bands.",
+        "notes_heading": "Good to know",
+        "padding_top": 64,
+        "padding_bottom": 64
+      },
+      "blocks": {
+        "spec_1": {
+          "type": "spec",
+          "settings": {
+            "label": "Material",
+            "value": "Soft plush fabric"
+          }
+        },
+        "spec_2": {
+          "type": "spec",
+          "settings": {
+            "label": "Colors",
+            "value": "Warm Sun, Forest Green, Red"
+          }
+        },
+        "spec_3": {
+          "type": "spec",
+          "settings": {
+            "label": "S",
+            "value": "Neck 30 cm, bust 40 cm, back 30 cm, about 3–5 kg"
+          }
+        },
+        "spec_4": {
+          "type": "spec",
+          "settings": {
+            "label": "M",
+            "value": "Neck 34 cm, bust 44 cm, back 35 cm, about 5–7 kg"
+          }
+        },
+        "spec_5": {
+          "type": "spec",
+          "settings": {
+            "label": "L",
+            "value": "Neck 38 cm, bust 48 cm, back 40 cm, about 7–10 kg"
+          }
+        },
+        "spec_6": {
+          "type": "spec",
+          "settings": {
+            "label": "XL",
+            "value": "Neck 42 cm, bust 54 cm, back 45 cm, about 10–12 kg"
+          }
+        },
+        "spec_7": {
+          "type": "spec",
+          "settings": {
+            "label": "Season",
+            "value": "Autumn and winter"
+          }
+        },
+        "spec_8": {
+          "type": "spec",
+          "settings": {
+            "label": "In the box",
+            "value": "1 pet sweater"
+          }
+        },
+        "note_9": {
+          "type": "note",
+          "settings": {
+            "text": "Weight bands meet at 5, 7, and 10 kg. Measure neck, bust, and back if your pet is near a boundary."
+          }
+        },
+        "note_10": {
+          "type": "note",
+          "settings": {
+            "text": "The centimeter chart photo is labeled for Warm Sun. Forest Green and Red use the same size names. A separate chart for those colors is not shown."
+          }
+        }
+      },
+      "block_order": [
+        "spec_1",
+        "spec_2",
+        "spec_3",
+        "spec_4",
+        "spec_5",
+        "spec_6",
+        "spec_7",
+        "spec_8",
+        "note_9",
+        "note_10"
+      ]
+    },
+    "pl_04_steps": {
+      "type": "petovaa-pl-steps",
+      "settings": {
+        "color_scheme": "accent-2",
+        "eyebrow": "Sizing",
+        "heading": "Measure, then match the chart.",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": {
+        "step_1": {
+          "type": "step",
+          "settings": {
+            "title": "Weigh your pet",
+            "text": "S is about 3–5 kg, M 5–7 kg, L 7–10 kg, XL 10–12 kg."
+          }
+        },
+        "step_2": {
+          "type": "step",
+          "settings": {
+            "title": "Measure in centimeters",
+            "text": "The chart lists neck circumference, bust, and back length for the Warm Sun photo."
+          }
+        },
+        "step_3": {
+          "type": "step",
+          "settings": {
+            "title": "Pick a color",
+            "text": "Warm Sun, Forest Green, or Red. The photos that show the garment are the mustard-and-cream Warm Sun stripe."
+          }
+        },
+        "step_4": {
+          "type": "step",
+          "settings": {
+            "title": "Legs stay out",
+            "text": "Photos show a high-neck pullover with the front legs free, not a full-leg suit."
+          }
+        }
+      },
+      "block_order": [
+        "step_1",
+        "step_2",
+        "step_3",
+        "step_4"
+      ]
+    },
+    "pl_05_faq_cta": {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "background-1",
+        "faq_heading": "Sweater questions",
+        "cta_scheme": "background-2",
+        "cta_heading": "Three colors, four sizes.",
+        "cta_text": "Plush pullover for autumn and winter. Check neck, bust, and back before you choose S through XL.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Choose color and size",
+        "padding_top": 64,
+        "padding_bottom": 72
+      },
+      "blocks": {
+        "faq_1": {
+          "type": "faq",
+          "settings": {
+            "question": "Is it a vest or a sweater?",
+            "answer": "<p>The product title says vest. The description and packing list say a pet sweater. Photos show a high-neck pullover with the front legs out.</p>"
+          }
+        },
+        "faq_2": {
+          "type": "faq",
+          "settings": {
+            "question": "What sizes are there?",
+            "answer": "<p>S about 3–5 kg, M 5–7 kg, L 7–10 kg, XL 10–12 kg. The Warm Sun chart photo also lists neck, bust, and back length in centimeters.</p>"
+          }
+        },
+        "faq_3": {
+          "type": "faq",
+          "settings": {
+            "question": "Which colors can I order?",
+            "answer": "<p>Warm Sun, Forest Green, and Red. The garment photos shown here are the Warm Sun stripe.</p>"
+          }
+        },
+        "faq_4": {
+          "type": "faq",
+          "settings": {
+            "question": "What is it made of?",
+            "answer": "<p>Soft plush fabric, described for autumn and winter. No temperature rating is given.</p>"
+          }
+        },
+        "faq_5": {
+          "type": "faq",
+          "settings": {
+            "question": "What is in the box?",
+            "answer": "<p>One pet sweater.</p>"
+          }
+        },
+        "policies_6": {
+          "type": "policies",
+          "settings": {
+            "question": "How do shipping and returns work?",
+            "answer": "For the full details, see our {shipping_policy} and {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      },
+      "block_order": [
+        "faq_1",
+        "faq_2",
+        "faq_3",
+        "faq_4",
+        "faq_5",
+        "policies_6"
+      ]
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "heading": "You may also like",
+        "heading_size": "h2",
+        "collection_text_alignment": "left",
+        "products_to_show": 8,
+        "columns_desktop": 4,
+        "color_scheme": "background-1",
+        "image_ratio": "adapt",
+        "image_no_crop": true,
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_quick_desc": false,
+        "quick_desc_legth": 90,
+        "quick_desc_size": 13,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    }
+  },
+  "order": [
+    "main",
+    "pl_01_hero",
+    "pl_02_image_text",
+    "pl_03_specs",
+    "pl_04_steps",
+    "pl_05_faq_cta",
+    "related-products"
+  ]
+}

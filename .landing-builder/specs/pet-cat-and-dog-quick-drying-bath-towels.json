@@ -1,0 +1,119 @@
+{
+  "handle": "pet-cat-and-dog-quick-drying-bath-towels",
+  "suffix": "lp-pet-cat-and-dog-quick-drying-bath-towels",
+  "badge": "Microfiber · Four sizes · One towel",
+  "benefits": [
+    ["layers", "Polyester microfiber"],
+    ["ruler", "Sizes from 35x75 to 70x140"],
+    ["paw", "Single or double paw stitch"],
+    ["droplet", "Listed absorption 26-30 s"],
+    ["wash", "No antibacterial treatment"],
+    ["box", "One towel in the pack"]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "inverse",
+        "eyebrow": "Bath towel",
+        "heading": "Plain-weave microfiber in four sizes.",
+        "text": "One polyester microfiber towel per order. The listing gives a plain weave, a gram weight of 170–200 g, and a water-absorption figure of 26–30 seconds. Colors include solid paw prints and double-paw prints. Antibacterial treatment is listed as no.",
+        "cta_label": "Choose color and size",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 2,
+        "image_alt": "Folded stack of pink, blue, and gray microfiber towels, with two brown embroidered paw prints on the pink towel",
+        "padding_top": 64,
+        "padding_bottom": 64
+      },
+      "blocks": [
+        {"type": "stat", "settings": {"value": "4 sizes", "label": "35x75 up to 70x140 cm"}},
+        {"type": "stat", "settings": {"value": "8 colors", "label": "including double paw"}},
+        {"type": "stat", "settings": {"value": "1 towel", "label": "in the pack"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "background-1",
+        "image_position": "right",
+        "eyebrow": "The stitch",
+        "heading": "Some towels have one paw. Some have two.",
+        "text": "A stack photo shows pink, blue, turquoise, and brown towels, each with one large embroidered paw. Another photo shows a pink towel with two smaller brown paws, which matches the double-paw color names: pink, light blue, and gray. Light gray is also listed.",
+        "cta_label": "See the size list",
+        "product_image_index": 0,
+        "image_alt": "Stack of four folded towels in mauve, blue, turquoise, and brown, each with one large embroidered paw print",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "bullet", "settings": {"text": "Solid colors with one paw print"}},
+        {"type": "bullet", "settings": {"text": "Double-paw options in three colors"}},
+        {"type": "bullet", "settings": {"text": "Embroidery is called out in the listing"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "scheme-15ab6c1a-5144-4b7d-a402-482fa31b8c04",
+        "specs_heading": "Fabric and sizes",
+        "footnote": "Specifications are provided by the manufacturer. Sizes are length by width in centimeters.",
+        "notes_heading": "What is not listed",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "spec", "settings": {"label": "Material", "value": "Polyester microfiber"}},
+        {"type": "spec", "settings": {"label": "Weave", "value": "Plain weave"}},
+        {"type": "spec", "settings": {"label": "Gram weight", "value": "170–200 g"}},
+        {"type": "spec", "settings": {"label": "Thickness", "value": "Medium"}},
+        {"type": "spec", "settings": {"label": "Absorption figure", "value": "26–30 seconds"}},
+        {"type": "spec", "settings": {"label": "Antibacterial", "value": "No"}},
+        {"type": "spec", "settings": {"label": "35 × 75 cm", "value": "Smallest size"}},
+        {"type": "spec", "settings": {"label": "40 × 80 cm", "value": "Second size"}},
+        {"type": "spec", "settings": {"label": "50 × 100 cm", "value": "Third size"}},
+        {"type": "spec", "settings": {"label": "70 × 140 cm", "value": "Largest size"}},
+        {"type": "note", "settings": {"text": "The listing does not include wash instructions. Not every color is offered in every size; the store lists 26 combinations."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-steps",
+      "settings": {
+        "color_scheme": "background-2",
+        "eyebrow": "After a bath",
+        "heading": "Pick the cut, then the paw print.",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "step", "settings": {"title": "Match the pet", "text": "Four cuts run from 35×75 cm to 70×140 cm. The listing calls the range face-towel size through a large wrap."}},
+        {"type": "step", "settings": {"title": "Choose the print", "text": "Pink, dark brown, blue, turquoise, or light gray, plus double-paw pink, light blue, or gray."}},
+        {"type": "step", "settings": {"title": "One towel", "text": "The packing list is a single pet towel."}},
+        {"type": "step", "settings": {"title": "Use it to dry", "text": "The description says the plain weave is meant to take up water and dry faster than a towel left damp. It does not claim an antibacterial finish."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "accent-2",
+        "faq_heading": "Towel questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "One towel. Four sizes.",
+        "cta_text": "Polyester microfiber, with a single paw or a double paw.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Choose a towel",
+        "padding_top": 64,
+        "padding_bottom": 72
+      },
+      "blocks": [
+        {"type": "faq", "settings": {"question": "What sizes can I order?", "answer": "<p>35×75 cm, 40×80 cm, 50×100 cm, and 70×140 cm.</p>"}},
+        {"type": "faq", "settings": {"question": "What is the double-paw option?", "answer": "<p>Three color names include double paw: pink, light blue, and gray. Photos of that style show two embroidered paws. The other colors show one larger paw.</p>"}},
+        {"type": "faq", "settings": {"question": "Is it treated to resist bacteria?", "answer": "<p>No. The specifications list antibacterial treatment as no.</p>"}},
+        {"type": "faq", "settings": {"question": "What is it made of?", "answer": "<p>Polyester microfiber, plain weave, listed at 170–200 g, medium thickness. The absorption figure is 26–30 seconds.</p>"}},
+        {"type": "faq", "settings": {"question": "How many towels are in the order?", "answer": "<p>One. The packing list says pet towel × 1.</p>"}},
+        {"type": "policies", "settings": {"question": "How do shipping and returns work?", "answer": "For the full details, see our {shipping_policy} and {refund_policy}.", "shipping_label": "shipping policy", "refund_label": "refund policy"}}
+      ]
+    },
+    {"from_default": "related-products"}
+  ]
+}

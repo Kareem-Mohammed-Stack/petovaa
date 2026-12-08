@@ -1,0 +1,99 @@
+{
+  "handle": "shear-for-pets-pet-hair-trimmer",
+  "suffix": "lp-shear-for-pets-pet-hair-trimmer",
+  "badge": "ABS clipper · 6500 RPM",
+  "benefits": [
+    ["battery", "600mAh, about 50 minutes"],
+    ["zap", "Listing speed: 6500 RPM"],
+    ["ruler", "20.5 × 14 × 6.5 cm"],
+    ["layers", "Four limit combs in the pack"],
+    ["scissors", "Some options add scissors"],
+    ["paw", "Listing: dogs and cats"]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "accent-2",
+        "eyebrow": "Pet clipper",
+        "heading": "An ABS clipper with four limit combs in the base pack.",
+        "text": "The listing gives a 180-type motor at 6500 RPM, a 600mAh battery, and about 50 minutes of use. The single-unit size is 20.5 × 14 × 6.5 cm and the listed weight is 293 g. Color names are Standard and Red. The shared packing list is one main unit, four limit combs, a manual, a small brush, a USB charging cable, and lubricating oil.",
+        "cta_label": "Compare the 10 options",
+        "note": "Specifications are provided by the manufacturer. Comb lengths below are printed on a product photo.",
+        "product_image_index": 3,
+        "image_alt": "Gold pet clipper with a dog outline on the blade, four black numbered combs, a USB cable, a small brush, a bottle of oil, and a retail box",
+        "padding_top": 48,
+        "padding_bottom": 48
+      },
+      "blocks": [
+        {"type": "stat", "settings": {"value": "6500 RPM", "label": "listed motor speed"}},
+        {"type": "stat", "settings": {"value": "~50 min", "label": "listed use time"}},
+        {"type": "stat", "settings": {"value": "293 g", "label": "listed unit weight"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "background-1",
+        "specs_heading": "Listed clipper specs",
+        "footnote": "A photo labels the four combs 3 mm, 6 mm, 9 mm, and 12 mm. The written packing list does not repeat those lengths.",
+        "notes_heading": "What changes by option",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "spec", "settings": {"label": "Material", "value": "ABS"}},
+        {"type": "spec", "settings": {"label": "Motor", "value": "180-type, 6500 RPM"}},
+        {"type": "spec", "settings": {"label": "Battery", "value": "600mAh"}},
+        {"type": "spec", "settings": {"label": "Usage time", "value": "About 50 minutes"}},
+        {"type": "spec", "settings": {"label": "Size", "value": "20.5 × 14 × 6.5 cm"}},
+        {"type": "spec", "settings": {"label": "Weight", "value": "293 g"}},
+        {"type": "spec", "settings": {"label": "Colors named", "value": "Standard and red"}},
+        {"type": "note", "settings": {"text": "Option names add a nail cap, a steel comb, black or steel flat scissors, a replacement head, or a pedicure head. Those extras are not in every option. The base packing list stays the main unit, four limit combs, manual, brush, USB cable, and oil."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "scheme-c8c05c75-1914-4148-9446-95aa92ade006",
+        "image_position": "right",
+        "eyebrow": "Kit photo",
+        "heading": "One photo shows scissors and a nail tool beside the clipper.",
+        "text": "That photo labels a charging cable, a brush, lubricating oil, black flat scissors, a steel comb, and a pink nail clipper with a file, plus four combs marked 3 mm, 6 mm, 9 mm, and 12 mm. The caption on the photo ties that set to the scissors option. A separate photo shows a red body. A photo also prints the words low-noise. No decibel number is in the listing.",
+        "cta_label": "Read the option names",
+        "product_image_index": 5,
+        "image_alt": "Gold clipper laid out with four combs, a charging cable, a brush, oil, black scissors, a steel comb, and a pink nail clipper",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "bullet", "settings": {"text": "Blade photo shows 0.8 and 1.4 marks"}},
+        {"type": "bullet", "settings": {"text": "Listing says dogs and cats"}},
+        {"type": "bullet", "settings": {"text": "No charge-time figure is listed"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "inverse",
+        "faq_heading": "Clipper questions",
+        "cta_scheme": "background-2",
+        "cta_heading": "Standard or red, with or without extra tools.",
+        "cta_text": "Ten named options. The base pack lists the clipper, four combs, and the small care items.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Choose an option",
+        "padding_top": 56,
+        "padding_bottom": 64
+      },
+      "blocks": [
+        {"type": "faq", "settings": {"question": "What is in every packing list?", "answer": "<p>One main unit, four limit combs, a user manual, a small brush, a USB charging cable, and lubricating oil.</p>"}},
+        {"type": "faq", "settings": {"question": "What do the option names add?", "answer": "<p>Names include a nail cap, a steel comb, black flat scissors, steel flat scissors, a replacement head, or a pedicure head, in Standard or Red. Check the name before adding it to the cart.</p>"}},
+        {"type": "faq", "settings": {"question": "What motor and battery figures are listed?", "answer": "<p>A 180-type motor at 6500 RPM, a 600mAh battery, and about 50 minutes of use. The listed unit is 20.5 × 14 × 6.5 cm and 293 g.</p>"}},
+        {"type": "faq", "settings": {"question": "Does the listing give a noise level?", "answer": "<p>No. A product photo is labeled low-noise, and it does not print a decibel number.</p>"}},
+        {"type": "policies", "settings": {"question": "How do shipping and returns work?", "answer": "For the full details, see our {shipping_policy} and {refund_policy}.", "shipping_label": "shipping policy", "refund_label": "refund policy"}}
+      ]
+    },
+    {"from_default": "related-products"}
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "handle": "non-slip-breathable-cotton-dog-socks-anti-dirt-paw-protectors-for-small-medium-large-pets-indoor-outdoor-use",
+  "suffix": "lp-non-slip-breathable-cotton-dog-socks-anti-dirt-paw-protec",
+  "badge": "4 socks · Cotton · XS to XL",
+  "benefits": [
+    ["grip", "Tiger-stripe grip sole"],
+    ["feather", "Soft cotton knit"],
+    ["ruler", "Foot width 4.5–8.6 cm"],
+    ["paw", "Four socks per set"],
+    ["box", "Storage bag or OPP bag"],
+    ["shield", "Listed for dirt and pavement"]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "scheme-c8c05c75-1914-4148-9446-95aa92ade006",
+        "eyebrow": "Dog paw socks",
+        "heading": "Four knit socks, sized by foot width.",
+        "text": "Each set has four cotton socks. The listing calls the pattern tiger claw. The product photo shows a gray sole with black stripes and a strap around the leg. Colors are black, pink, or green, packed in a storage bag or an OPP bag.",
+        "cta_label": "Choose size and color",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 3,
+        "image_alt": "Black knit dog sock with a gray tiger-stripe sole and a dark hook-and-loop strap, on a white background",
+        "padding_top": 64,
+        "padding_bottom": 64
+      },
+      "blocks": [
+        {"type": "stat", "settings": {"value": "4 socks", "label": "in every set"}},
+        {"type": "stat", "settings": {"value": "5 widths", "label": "4.5 to 8.6 cm"}},
+        {"type": "stat", "settings": {"value": "3 colors", "label": "black, pink, green"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "color_scheme": "accent-2",
+        "eyebrow": "From the listing",
+        "heading": "Cotton knit, a grip sole, and a strap.",
+        "text": "The description lists anti-slip soles, cotton, and coverage for dirt, mud, snow, and hot pavement. Photos show the striped sole and a strap that wraps the lower leg.",
+        "columns": "3",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "feature", "settings": {"icon": "grip", "title": "Striped sole", "text": "The product photo shows a gray sole with thick black tiger stripes."}},
+        {"type": "feature", "settings": {"icon": "feather", "title": "Cotton knit", "text": "The listing says the socks are soft, breathable cotton, weft knit and jacquard."}},
+        {"type": "feature", "settings": {"icon": "pin", "title": "Leg strap", "text": "Photos show a hook-and-loop strap around the cuff, not a button."}},
+        {"type": "feature", "settings": {"icon": "shield", "title": "Paw cover", "text": "The listing says they cover paws from dirt, mud, snow, and hot pavement."}},
+        {"type": "feature", "settings": {"icon": "home", "title": "Indoor floors", "text": "Anti-slip soles are listed for traction on smooth floors."}},
+        {"type": "feature", "settings": {"icon": "box", "title": "Two pack styles", "text": "Each color comes in a storage bag or a plain OPP bag."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "background-1",
+        "image_position": "left",
+        "eyebrow": "On a dog",
+        "heading": "The sole faces the floor. The strap sits on the leg.",
+        "text": "One photo shows a tan dog at a bowl with socks on the front and back paws. Another close-up shows the striped sole and a strap fastened above the paw. The listing also says the socks can help limit scratching on floors and furniture.",
+        "cta_label": "See the sizes",
+        "product_image_index": 1,
+        "image_alt": "Tan dog wearing black socks with striped soles on its front and back paws while eating from a bowl, with a loose sock shown beside it",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "bullet", "settings": {"text": "Grip pattern wraps the sides of the sole"}},
+        {"type": "bullet", "settings": {"text": "Strap closes around the lower leg"}},
+        {"type": "bullet", "settings": {"text": "Sold as a set of four"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "scheme-15ab6c1a-5144-4b7d-a402-482fa31b8c04",
+        "specs_heading": "Sizes and materials",
+        "footnote": "Specifications are provided by the manufacturer. Weight ranges are recommendations beside each foot width.",
+        "notes_heading": "Before you order",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "spec", "settings": {"label": "Material", "value": "Cotton, weft knit, jacquard"}},
+        {"type": "spec", "settings": {"label": "Pattern", "value": "Stripes, tiger claw style"}},
+        {"type": "spec", "settings": {"label": "In the set", "value": "4 socks"}},
+        {"type": "spec", "settings": {"label": "Colors", "value": "Black, pink, green"}},
+        {"type": "spec", "settings": {"label": "Packaging", "value": "Storage bag or OPP bag"}},
+        {"type": "spec", "settings": {"label": "XS", "value": "4.5 cm foot width · about 6–7.5 kg"}},
+        {"type": "spec", "settings": {"label": "S", "value": "5.5 cm foot width · about 7.5–12.5 kg"}},
+        {"type": "spec", "settings": {"label": "M", "value": "6.5 cm foot width · about 10–17.5 kg"}},
+        {"type": "spec", "settings": {"label": "L", "value": "7.5 cm foot width · about 17.5–22.5 kg"}},
+        {"type": "spec", "settings": {"label": "XL", "value": "8.6 cm foot width · about 22.5–30 kg"}},
+        {"type": "note", "settings": {"text": "Measure the foot width. The listing’s weight ranges overlap between sizes, so width is the number to match."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-steps",
+      "settings": {
+        "color_scheme": "background-2",
+        "eyebrow": "How to choose",
+        "heading": "Width first, then color and bag.",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "step", "settings": {"title": "Measure the foot", "text": "Sizes run from 4.5 cm (XS) to 8.6 cm (XL). The listing pairs each width with a suggested weight."}},
+        {"type": "step", "settings": {"title": "Pick color and pack", "text": "Black, pink, or green. Each color is offered in a storage bag or an OPP bag."}},
+        {"type": "step", "settings": {"title": "Pull a sock onto each paw", "text": "Photos show the knit cuff over the lower leg and the striped sole under the paw."}},
+        {"type": "step", "settings": {"title": "Close the strap", "text": "The product photos show a hook-and-loop strap around the leg so the sock stays on."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "inverse",
+        "faq_heading": "Sock questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "Match the width, then pick a color.",
+        "cta_text": "Five foot widths, three colors, and two ways to pack the set of four.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Choose your set",
+        "padding_top": 64,
+        "padding_bottom": 72
+      },
+      "blocks": [
+        {"type": "faq", "settings": {"question": "How many socks are in a set?", "answer": "<p>Four. The packing list says dog socks × 4.</p>"}},
+        {"type": "faq", "settings": {"question": "How do I pick a size?", "answer": "<p>Match the foot width. XS is 4.5 cm, S is 5.5 cm, M is 6.5 cm, L is 7.5 cm, and XL is 8.6 cm. The listing also suggests weight ranges, and those ranges overlap.</p>"}},
+        {"type": "faq", "settings": {"question": "What is the difference between the bag options?", "answer": "<p>Each color is sold two ways: a storage bag (called a premium bag in the option names) or an OPP bag. The sock count stays four.</p>"}},
+        {"type": "faq", "settings": {"question": "What are they made of?", "answer": "<p>The listing says cotton, weft knitting, and jacquard, with a tiger-claw stripe pattern. Photos show a hook-and-loop strap on the cuff.</p>"}},
+        {"type": "faq", "settings": {"question": "Are they only for indoor floors?", "answer": "<p>The title lists indoor and outdoor use. The description mentions smooth floors plus dirt, mud, snow, and hot pavement.</p>"}},
+        {"type": "policies", "settings": {"question": "How do shipping and returns work?", "answer": "For the full details, see our {shipping_policy} and {refund_policy}.", "shipping_label": "shipping policy", "refund_label": "refund policy"}}
+      ]
+    },
+    {"from_default": "related-products"}
+  ]
+}

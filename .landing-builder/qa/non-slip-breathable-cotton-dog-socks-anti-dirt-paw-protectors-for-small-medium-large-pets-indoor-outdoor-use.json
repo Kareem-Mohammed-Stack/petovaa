@@ -1,0 +1,61 @@
+{
+  "handle": "non-slip-breathable-cotton-dog-socks-anti-dirt-paw-protectors-for-small-medium-large-pets-indoor-outdoor-use",
+  "suffix": "lp-non-slip-breathable-cotton-dog-socks-anti-dirt-paw-protec",
+  "url": "http://127.0.0.1:9292/products/non-slip-breathable-cotton-dog-socks-anti-dirt-paw-protectors-for-small-medium-large-pets-indoor-outdoor-use?view=lp-non-slip-breathable-cotton-dog-socks-anti-dirt-paw-protec",
+  "at": "2026-11-29T08:04:57.635Z",
+  "pass": true,
+  "issues": [],
+  "viewports": {
+    "desktop": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "Non-Slip Breathable Cotton Dog Socks Anti-Dirt Paw Protectors for Small Medium Large Pets Indoor Outdoor Use",
+      "h1": 1,
+      "plSections": 7,
+      "benefits": 6,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 11,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    },
+    "mobile": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "Non-Slip Breathable Cotton Dog Socks Anti-Dirt Paw Protectors for Small Medium Large Pets Indoor Outdoor Use",
+      "h1": 1,
+      "plSections": 7,
+      "benefits": 6,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 11,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    }
+  },
+  "ctaScroll": true,
+  "variantSwitch": {
+    "before": "57023209865588",
+    "after": "57023209996660",
+    "changed": true
+  },
+  "atc": "sold out - button disabled (expected for unavailable variant)"
+}

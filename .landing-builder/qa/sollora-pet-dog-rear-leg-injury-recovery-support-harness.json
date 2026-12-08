@@ -1,0 +1,65 @@
+{
+  "handle": "sollora-pet-dog-rear-leg-injury-recovery-support-harness",
+  "suffix": "lp-sollora-pet-dog-rear-leg-injury-recovery-support-harness",
+  "url": "http://127.0.0.1:9292/products/sollora-pet-dog-rear-leg-injury-recovery-support-harness?view=lp-sollora-pet-dog-rear-leg-injury-recovery-support-harness",
+  "at": "2026-11-29T08:33:00.478Z",
+  "pass": true,
+  "issues": [
+    "note (pre-existing theme issue, not a landing error): related-products: Liquid error (snippets/card-image-swatches line 169): invalid url input)"
+  ],
+  "viewports": {
+    "desktop": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [
+        "related-products: Liquid error (snippets/card-image-swatches line 169): invalid url input)"
+      ],
+      "title": "petovaa Pet Dog Rear Leg Injury Recovery Support Harness",
+      "h1": 1,
+      "plSections": 6,
+      "benefits": 6,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 0,
+      "atcPresent": true,
+      "atcDisabled": false,
+      "atcText": "Add to cart",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    },
+    "mobile": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [
+        "related-products: Liquid error (snippets/card-image-swatches line 169): invalid url input)"
+      ],
+      "title": "petovaa Pet Dog Rear Leg Injury Recovery Support Harness",
+      "h1": 1,
+      "plSections": 6,
+      "benefits": 6,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 0,
+      "atcPresent": true,
+      "atcDisabled": false,
+      "atcText": "Add to cart",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    }
+  },
+  "ctaScroll": true,
+  "atc": {
+    "count": 1,
+    "drawer": true
+  }
+}

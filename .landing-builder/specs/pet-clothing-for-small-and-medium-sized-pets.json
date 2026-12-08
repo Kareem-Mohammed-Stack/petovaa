@@ -1,0 +1,117 @@
+{
+  "handle": "pet-clothing-for-small-and-medium-sized-pets",
+  "suffix": "lp-pet-clothing-for-small-and-medium-sized-pets",
+  "badge": "Fleece vest · XS to XXL",
+  "benefits": [
+    ["layers", "Fleece vest, two leg holes"],
+    ["ruler", "Sizes XS through XXL"],
+    ["paw", "Chart bust 27 to 52 cm"],
+    ["leaf", "Avocado, grape, watermelon"],
+    ["snowflake", "Listed for autumn and winter"],
+    ["box", "One garment in the pack"]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "inverse",
+        "eyebrow": "Dog vest",
+        "heading": "A two-leg fleece vest, XS to XXL.",
+        "text": "The listing calls this a pullover fleece vest for small and medium dogs, for autumn and winter. Hind legs stay out. Colors you can order are avocado green, grape pink, and watermelon red. The size chart says measurements were taken by hand, with a 3 cm margin.",
+        "cta_label": "Choose color and size",
+        "note": "Specifications are provided by the manufacturer. The chart below is from the product listing.",
+        "product_image_index": 2,
+        "image_alt": "Small white dog wearing a light green fleece vest with an avocado patch, standing on a round cushion",
+        "padding_top": 64,
+        "padding_bottom": 64
+      },
+      "blocks": [
+        {"type": "stat", "settings": {"value": "6 sizes", "label": "XS to XXL"}},
+        {"type": "stat", "settings": {"value": "3 colors", "label": "you can order"}},
+        {"type": "stat", "settings": {"value": "1 piece", "label": "in the pack"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "accent-2",
+        "specs_heading": "Size chart from the listing",
+        "footnote": "The chart says measurements were taken manually, with a margin of 3 cm. Weights are recommendations.",
+        "notes_heading": "Before you order",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "spec", "settings": {"label": "XS", "value": "Bust 27 cm · back 16 cm · about 0.5–1 kg"}},
+        {"type": "spec", "settings": {"label": "S", "value": "Bust 32 cm · back 20 cm · about 1–2 kg"}},
+        {"type": "spec", "settings": {"label": "M", "value": "Bust 37 cm · back 25 cm · about 2–3 kg"}},
+        {"type": "spec", "settings": {"label": "L", "value": "Bust 42 cm · back 30 cm · about 3–4 kg"}},
+        {"type": "spec", "settings": {"label": "XL", "value": "Bust 47 cm · back 35 cm · about 4–5 kg"}},
+        {"type": "spec", "settings": {"label": "XXL", "value": "Bust 52 cm · back 40 cm · about 5.5–6.5 kg"}},
+        {"type": "spec", "settings": {"label": "Material", "value": "Fleece"}},
+        {"type": "spec", "settings": {"label": "Cut", "value": "Two-legged vest, pullover"}},
+        {"type": "note", "settings": {"text": "Measure the chest. The chart’s own note allows about 3 cm of difference because the numbers were taken by hand."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "background-1",
+        "image_position": "left",
+        "eyebrow": "The cut",
+        "heading": "Sleeves for the front legs. An opening at the back.",
+        "text": "Photos show a ribbed neck, ribbed leg cuffs, and a ribbed hem with the belly open so the hind legs stay free. Avocado green has an avocado patch. Grape pink has a grape patch. Watermelon red has a watermelon patch. Some photos also show an orange vest, and orange is not one of the three options.",
+        "cta_label": "Check the chart",
+        "product_image_index": 1,
+        "image_alt": "Four views of fuzzy pet vests in green, pink, and orange, including the back with two leg openings and a ribbed hem",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "bullet", "settings": {"text": "Ribbed neck, cuffs, and hem"}},
+        {"type": "bullet", "settings": {"text": "Two front-leg holes"}},
+        {"type": "bullet", "settings": {"text": "Orderable colors: green, pink, red"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-steps",
+      "settings": {
+        "color_scheme": "background-2",
+        "eyebrow": "Putting it on",
+        "heading": "Measure the chest, then pull it over.",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "step", "settings": {"title": "Measure bust and back", "text": "Use the chart. Bust runs from 27 cm at XS to 52 cm at XXL. Allow the stated 3 cm margin."}},
+        {"type": "step", "settings": {"title": "Pick a color you can buy", "text": "Avocado green, grape pink, or watermelon red."}},
+        {"type": "step", "settings": {"title": "Pull it over the head", "text": "The listing calls it a pullover. Front legs go through the two holes."}},
+        {"type": "step", "settings": {"title": "Leave the hind legs out", "text": "The description says the vest-style cut leaves the hind legs free while covering the chest and back."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "scheme-15ab6c1a-5144-4b7d-a402-482fa31b8c04",
+        "faq_heading": "Vest questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "Three colors, six sizes.",
+        "cta_text": "Fleece pullover for small and medium dogs. One vest per order.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Choose a vest",
+        "padding_top": 64,
+        "padding_bottom": 72
+      },
+      "blocks": [
+        {"type": "faq", "settings": {"question": "What sizes are there?", "answer": "<p>XS, S, M, L, XL, and XXL. Bust goes from 27 cm to 52 cm. Back length goes from 16 cm to 40 cm. The chart says the numbers were measured by hand and can be off by about 3 cm.</p>"}},
+        {"type": "faq", "settings": {"question": "Which colors can I order?", "answer": "<p>Avocado green, grape pink, and watermelon red. Some photos also show an orange vest. Orange is not an option.</p>"}},
+        {"type": "faq", "settings": {"question": "Is it a full-body suit?", "answer": "<p>No. It is a two-legged vest. The front legs go through the sleeves. The hind legs stay out.</p>"}},
+        {"type": "faq", "settings": {"question": "What is it made of?", "answer": "<p>Fleece. The listing calls the style casual and lists it for autumn and winter, for small and medium dogs.</p>"}},
+        {"type": "faq", "settings": {"question": "How many are in the pack?", "answer": "<p>One. The packing list says pet clothes × 1.</p>"}},
+        {"type": "policies", "settings": {"question": "How do shipping and returns work?", "answer": "For the full details, see our {shipping_policy} and {refund_policy}.", "shipping_label": "shipping policy", "refund_label": "refund policy"}}
+      ]
+    },
+    {"from_default": "related-products"}
+  ]
+}

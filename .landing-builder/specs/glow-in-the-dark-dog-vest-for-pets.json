@@ -1,0 +1,119 @@
+{
+  "handle": "glow-in-the-dark-dog-vest-for-pets",
+  "suffix": "lp-glow-in-the-dark-dog-vest-for-pets",
+  "badge": "LED vest · USB cable included",
+  "benefits": [
+    ["light", "LED flashing lights listed"],
+    ["sun", "Reflective strips on the vest"],
+    ["refresh", "USB charging, cable included"],
+    ["layers", "Polyester, mesh in the photos"],
+    ["ruler", "Sizes S, M, and L"],
+    ["paw", "Listed for dogs under 10 kg"]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "inverse",
+        "eyebrow": "Night walk vest",
+        "heading": "A mesh vest with a flashing light.",
+        "text": "The listing is a polyester dog vest with LED flashing lights and reflective strips, charged by USB. Colors are fluorescent green, red, and blue. Sizes are S, M, and L. The written weight line says small dogs under 10 kg. The box is one vest and one USB cable. Photos show a mesh harness with a buckle, a metal D-ring, and a round button on the chest.",
+        "cta_label": "See colors and sizes",
+        "note": "Specifications are provided by the manufacturer. No chest or back measurements are listed.",
+        "product_image_index": 1,
+        "image_alt": "Fluorescent green mesh dog harness with black trim, a round black button, a metal D-ring, and a buckle strap",
+        "padding_top": 64,
+        "padding_bottom": 56
+      },
+      "blocks": [
+        {"type": "stat", "settings": {"value": "3", "label": "colors"}},
+        {"type": "stat", "settings": {"value": "S M L", "label": "listed sizes"}},
+        {"type": "stat", "settings": {"value": "USB", "label": "charging"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "background-1",
+        "image_position": "left",
+        "eyebrow": "Three colors",
+        "heading": "Green, red, and blue, same shape.",
+        "text": "A product photo lines up a blue, a fluorescent green, and a red version. Each has mesh panels, a glossy strip, black edging, a round button, and a strap with a buckle. The title says vest. The photos look like a harness.",
+        "cta_label": "How to charge it",
+        "product_image_index": 0,
+        "image_alt": "Blue, fluorescent green, and red mesh dog harnesses with straps, set on a white board outdoors",
+        "padding_top": 56,
+        "padding_bottom": 56
+      },
+      "blocks": [
+        {"type": "bullet", "settings": {"text": "LED flashing is the listed light type"}},
+        {"type": "bullet", "settings": {"text": "Reflective strips are listed for night walks"}},
+        {"type": "bullet", "settings": {"text": "Straps are described as adjustable and retractable"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-steps",
+      "settings": {
+        "color_scheme": "background-2",
+        "eyebrow": "Using it",
+        "heading": "Charge it, then set the straps.",
+        "padding_top": 56,
+        "padding_bottom": 56
+      },
+      "blocks": [
+        {"type": "step", "settings": {"title": "Pick color and size", "text": "Fluorescent green, red, or blue, in S, M, or L. The listing does not give chest, neck, or length numbers for those letters."}},
+        {"type": "step", "settings": {"title": "Charge with the USB cable", "text": "Power is USB charging. The packing list includes one USB cable. No run time is stated."}},
+        {"type": "step", "settings": {"title": "Adjust the straps", "text": "The description says retractable straps so the vest can be fitted without restricting movement."}},
+        {"type": "step", "settings": {"title": "Check the weight line", "text": "Applicable weight is written as a small dog under 10 kg, even though three sizes are sold."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "scheme-15ab6c1a-5144-4b7d-a402-482fa31b8c04",
+        "specs_heading": "Specifications",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Good to know",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "spec", "settings": {"label": "Material", "value": "Polyester"}},
+        {"type": "spec", "settings": {"label": "Light", "value": "LED flashing"}},
+        {"type": "spec", "settings": {"label": "Also listed", "value": "Reflective strips"}},
+        {"type": "spec", "settings": {"label": "Power", "value": "USB charging"}},
+        {"type": "spec", "settings": {"label": "Colors", "value": "Fluorescent green, red, blue"}},
+        {"type": "spec", "settings": {"label": "Sizes", "value": "S, M, L"}},
+        {"type": "spec", "settings": {"label": "Listed weight", "value": "Small dog, less than 10 kg"}},
+        {"type": "spec", "settings": {"label": "Straps", "value": "Adjustable / retractable"}},
+        {"type": "spec", "settings": {"label": "In the box", "value": "Pet vest × 1, USB cable × 1"}},
+        {"type": "note", "settings": {"text": "S, M, and L have no measurements in the description. The only size guidance is “small size dog (less than 10 kg).”"}},
+        {"type": "note", "settings": {"text": "Photos show a mesh harness with a D-ring and a buckle. The product title calls it a vest. No glow duration is listed."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "background-1",
+        "faq_heading": "Vest questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "Three colors. S, M, or L. A USB cable in the box.",
+        "cta_text": "Polyester vest with LED flashing lights and reflective strips.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Choose color and size",
+        "padding_top": 64,
+        "padding_bottom": 68
+      },
+      "blocks": [
+        {"type": "faq", "settings": {"question": "What sizes are there?", "answer": "<p>S, M, and L, in fluorescent green, red, or blue. The description does not list chest, neck, or back measurements. It says the vest is for a small dog under 10 kg.</p>"}},
+        {"type": "faq", "settings": {"question": "How does it charge?", "answer": "<p>USB charging. One USB cable is in the packing list. No battery life or glow time is given.</p>"}},
+        {"type": "faq", "settings": {"question": "Does it only light up, or is it reflective too?", "answer": "<p>Both are listed: LED flashing lights and reflective strips.</p>"}},
+        {"type": "faq", "settings": {"question": "What is in the box?", "answer": "<p>One pet vest and one USB cable.</p>"}},
+        {"type": "faq", "settings": {"question": "Is it a vest or a harness?", "answer": "<p>The title and packing list say vest. The photos show mesh, straps, a buckle, and a metal D-ring, which is a harness shape.</p>"}},
+        {"type": "policies", "settings": {"question": "How do shipping and returns work?", "answer": "For the full details, see our {shipping_policy} and {refund_policy}.", "shipping_label": "shipping policy", "refund_label": "refund policy"}}
+      ]
+    },
+    {"from_default": "related-products"}
+  ]
+}

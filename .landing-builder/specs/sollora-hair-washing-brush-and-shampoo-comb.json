@@ -1,0 +1,116 @@
+{
+  "handle": "sollora-hair-washing-brush-and-shampoo-comb",
+  "suffix": "lp-sollora-hair-washing-brush-and-shampoo-comb",
+  "badge": "Vacuum kit · Five heads shown",
+  "benefits": [
+    ["wind", "Listing says it uses vacuum"],
+    ["scissors", "Electric clipper in the photos"],
+    ["brush", "Brush, rake, and nozzle heads"],
+    ["layers", "Photo shows five tool heads"],
+    ["paw", "Listed for cats and dogs"],
+    ["volume", "Listing calls operation quiet"]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "accent-2",
+        "eyebrow": "Grooming kit",
+        "heading": "A vacuum base, a hose, and five tool heads.",
+        "text": "The listing calls this an all-in-one grooming kit with vacuum suction, trimming tools, and quiet operation for cats, dogs, and other pets. Photos show a white base with a clear collection bin, a corrugated hose, and a handheld piece with a teal ring. A photo lines up five heads: a grooming brush, an electric clipper, a rake, a cleaning brush, and a cleaning nozzle. No suction strength or decibel level is given.",
+        "cta_label": "See the kit",
+        "note": "The product title includes another company’s name. This page describes the item and does not claim a brand partnership. Specifications are provided by the manufacturer.",
+        "product_image_index": 1,
+        "image_alt": "White grooming vacuum with a clear bin and coiled gray hose, plus five white tool heads in a row above it",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "stat", "settings": {"value": "5 heads", "label": "shown in photos"}},
+        {"type": "stat", "settings": {"value": "1 kit", "label": "single variant"}},
+        {"type": "stat", "settings": {"value": "No dB", "label": "noise figure listed"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "background-1",
+        "image_position": "left",
+        "eyebrow": "What the photos label",
+        "heading": "Brush, clip, rake, sweep, and nozzle.",
+        "text": "A collage labels the heads Grooming Brush, Electric Clipper, Rake Tool, Cleaning Brush, and Cleaning Nozzle. Another photo groups them as daily brush, weekly deshed, seasonal trim, and collect as needed. Those are labels on the image, not a schedule measured for a specific pet.",
+        "cta_label": "Look at the heads",
+        "product_image_index": 0,
+        "image_alt": "White and gray vacuum base with a clear dust bin, coiled metal hose, and a handheld tool resting in front",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "bullet", "settings": {"text": "Clear bin on the vacuum base"}},
+        {"type": "bullet", "settings": {"text": "Hose connects to the handpiece"}},
+        {"type": "bullet", "settings": {"text": "Clipper head is shown on fur"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "color_scheme": "scheme-15ab6c1a-5144-4b7d-a402-482fa31b8c04",
+        "eyebrow": "From the listing",
+        "heading": "Vacuum, trim, and a quiet claim.",
+        "text": "The written description is five lines. It does not list wattage, bin capacity, hose length, or a noise number.",
+        "columns": "3",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "feature", "settings": {"icon": "wind", "title": "Vacuum", "text": "The listing says the kit uses strong vacuum power. It does not give a suction rating."}},
+        {"type": "feature", "settings": {"icon": "scissors", "title": "Trimming", "text": "The listing says the tools are for trimming and styling. Photos show a clipper head."}},
+        {"type": "feature", "settings": {"icon": "volume", "title": "Quiet, unmeasured", "text": "The listing calls operation quiet. No decibel figure is printed in the text."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "accent-1",
+        "specs_heading": "Listed and shown",
+        "footnote": "Tool names come from labels printed on product photos. The written description does not repeat them.",
+        "notes_heading": "Name on the title",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "spec", "settings": {"label": "Pets in the listing", "value": "Cats, dogs, and other pets"}},
+        {"type": "spec", "settings": {"label": "Heads in the photos", "value": "Brush, clipper, rake, cleaning brush, nozzle"}},
+        {"type": "spec", "settings": {"label": "Base", "value": "White body with a clear collection bin"}},
+        {"type": "spec", "settings": {"label": "Connection", "value": "Corrugated hose to a handheld piece"}},
+        {"type": "spec", "settings": {"label": "Options", "value": "One variant"}},
+        {"type": "spec", "settings": {"label": "Noise or power", "value": "Not given as a number"}},
+        {"type": "note", "settings": {"text": "The store title includes the name Neakasa. Photos also print that name on the housing. This page does not claim the store is that brand or an authorized partner."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "inverse",
+        "faq_heading": "Kit questions",
+        "cta_scheme": "background-2",
+        "cta_heading": "One grooming vacuum kit.",
+        "cta_text": "Five heads are labeled in the photos. The listing does not give suction or noise numbers.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "View the kit",
+        "padding_top": 56,
+        "padding_bottom": 68
+      },
+      "blocks": [
+        {"type": "faq", "settings": {"question": "Which tools do the photos show?", "answer": "<p>A grooming brush, an electric clipper, a rake tool, a cleaning brush, and a cleaning nozzle, plus the vacuum base and hose.</p>"}},
+        {"type": "faq", "settings": {"question": "Does the listing give power or noise numbers?", "answer": "<p>No. It says the kit has strong vacuum power and quiet operation, without watts, airflow, or decibels.</p>"}},
+        {"type": "faq", "settings": {"question": "Which pets are listed?", "answer": "<p>Cats, dogs, and other pets. There is no size or coat-type chart.</p>"}},
+        {"type": "faq", "settings": {"question": "Why does the title name another brand?", "answer": "<p>The product title includes the name Neakasa, and that word is printed on the housing in the photos. This store is not stating a partnership or affiliation.</p>"}},
+        {"type": "policies", "settings": {"question": "How do shipping and returns work?", "answer": "For the full details, see our {shipping_policy} and {refund_policy}.", "shipping_label": "shipping policy", "refund_label": "refund policy"}}
+      ]
+    },
+    {"from_default": "product-landing-images"},
+    {"from_default": "related-products"}
+  ]
+}

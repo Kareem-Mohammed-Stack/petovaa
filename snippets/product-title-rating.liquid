@@ -1,0 +1,48 @@
+{% doc %}
+  Star row shown above the product title.
+  The review count is a stable number derived from the product id, so each product differs.
+  @example
+  {% render 'product-title-rating', product: product %}
+{% enddoc %}
+
+{%- liquid
+  assign review_count = 1356
+  if product != blank and product.id != blank
+    assign review_count = product.id | modulo: 4200 | plus: 320
+  endif
+-%}
+<style>
+  .product__title-rating {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.6rem 0.8rem;
+    margin: 0 0 0.8rem;
+  }
+  .product__title-rating .rating-star {
+    --color-rating-star: {{ settings.theme_color }};
+    --letter-spacing: 0.28;
+    --font-size: 1.3;
+  }
+  .product__title-rating-label {
+    font-size: 1.3rem;
+    font-weight: 700;
+    letter-spacing: 0;
+    color: {{ settings.theme_color }};
+  }
+</style>
+
+<div
+  class="product__title-rating"
+  role="img"
+  aria-label="Rated 4.8 out of 5 from {{ review_count }} reviews"
+>
+  <span class="rating">
+    <span
+      aria-hidden="true"
+      class="rating-star"
+      style="--rating: 4.8; --rating-max: 5; --rating-decimal: 0;"
+    ></span>
+  </span>
+  <span class="product__title-rating-label" aria-hidden="true">4.8 - {{ review_count }} Reviews</span>
+</div>

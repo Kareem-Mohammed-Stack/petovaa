@@ -1,0 +1,116 @@
+{
+  "handle": "vostara-round-fluffy-plush-pet-bed",
+  "suffix": "lp-vostara-round-fluffy-plush-pet-bed",
+  "badge": "Four colors · Round nest",
+  "benefits": [
+    ["bed", "Round bolster with long pile"],
+    ["paw", "Listing: cats and small dogs"],
+    ["layers", "Photo prints faux fur"],
+    ["grip", "Listing says non-slip bottom"],
+    ["smile", "Gray, brown, beige, or green"],
+    ["shield", "Photo prints OEKO-TEX 100"]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "scheme-15ab6c1a-5144-4b7d-a402-482fa31b8c04",
+        "eyebrow": "Round pet bed",
+        "heading": "A donut-shaped bed with a long-pile rim.",
+        "text": "The listing calls this a plush round nest for cats and small dogs, with a non-slip bottom. Checkout colors are gray, brown, beige, and green. Photos show a raised fluffy ring and a lower center. A photo labels the surface faux fur and prints OEKO-TEX Standard 100. The description mentions various sizes, but there is no size option.",
+        "cta_label": "Choose a color",
+        "note": "Specifications are provided by the manufacturer. The OEKO-TEX line is printed on a product photo.",
+        "product_image_index": 1,
+        "image_alt": "Orange cat curled in a round gray long-pile bed with a raised rim, on a white background",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "stat", "settings": {"value": "4 colors", "label": "gray, brown, beige, green"}},
+        {"type": "stat", "settings": {"value": "Round", "label": "raised rim, low center"}},
+        {"type": "stat", "settings": {"value": "No size", "label": "menu at checkout"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "color_scheme": "background-2",
+        "eyebrow": "From the listing",
+        "heading": "Plush top, round shape, non-slip claim.",
+        "text": "The written description is five lines. It does not give a diameter, a fill weight, or a washing method.",
+        "columns": "3",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "feature", "settings": {"icon": "bed", "title": "Nest shape", "text": "Photos show a round bolster. Cats and small dogs are lying inside the ring."}},
+        {"type": "feature", "settings": {"icon": "layers", "title": "Long pile", "text": "A photo calls the surface faux fur. The listing says ultra-soft plush."}},
+        {"type": "feature", "settings": {"icon": "grip", "title": "Bottom", "text": "The listing says the bottom is non-slip. The photos do not show the underside."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "background-1",
+        "image_position": "left",
+        "eyebrow": "Colors in the photos",
+        "heading": "Gray, brown, beige, and green.",
+        "text": "A gray bed holds a cat, a brown bed holds a beagle-type puppy, a green bed holds a French bulldog, and a beige bed is shown with a small fluffy dog. One lifestyle photo also includes a long-pile throw on a person. The product options are the round bed colors only.",
+        "cta_label": "Compare the colors",
+        "product_image_index": 4,
+        "image_alt": "White and black French bulldog resting in a round light-green long-pile bed on a wood floor",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "bullet", "settings": {"text": "Gray, brown, beige, and green"}},
+        {"type": "bullet", "settings": {"text": "Raised ring around a lower well"}},
+        {"type": "bullet", "settings": {"text": "Throw in one photo is not an option"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "inverse",
+        "specs_heading": "What is stated",
+        "footnote": "No centimeter diameter is printed in the description or on the images reviewed.",
+        "notes_heading": "Size wording",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "spec", "settings": {"label": "Shape", "value": "Round nesting bed"}},
+        {"type": "spec", "settings": {"label": "Surface", "value": "Plush; a photo says faux fur"}},
+        {"type": "spec", "settings": {"label": "Bottom", "value": "Listing says non-slip"}},
+        {"type": "spec", "settings": {"label": "Pets listed", "value": "Cats and small dogs"}},
+        {"type": "spec", "settings": {"label": "Colors", "value": "Gray, brown, beige, green"}},
+        {"type": "spec", "settings": {"label": "Photo mark", "value": "OEKO-TEX Standard 100"}},
+        {"type": "note", "settings": {"text": "The description says the bed is available in various sizes. This product’s only options are the four colors. No diameter or pet-weight chart is provided, so “various sizes” is not something you can select here."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "accent-2",
+        "faq_heading": "Bed questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "Gray, brown, beige, or green.",
+        "cta_text": "Same round long-pile bed in each color. No size is listed to choose.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Pick a color",
+        "padding_top": 56,
+        "padding_bottom": 68
+      },
+      "blocks": [
+        {"type": "faq", "settings": {"question": "Which colors can I buy?", "answer": "<p>Gray, brown, beige, and green. Each is shown as a round long-pile bed.</p>"}},
+        {"type": "faq", "settings": {"question": "What size is it?", "answer": "<p>The description says various sizes, but checkout has no size option and no diameter is printed. Fit for a specific pet is not specified beyond cats and small dogs.</p>"}},
+        {"type": "faq", "settings": {"question": "What does the photo say the fabric is?", "answer": "<p>Faux fur. It also prints OEKO-TEX Standard 100. The written description says ultra-soft plush and does not repeat that mark.</p>"}},
+        {"type": "faq", "settings": {"question": "Is the bottom shown?", "answer": "<p>No. The listing says it is non-slip. The photos show the top and the outer rim only.</p>"}},
+        {"type": "policies", "settings": {"question": "How do shipping and returns work?", "answer": "For the full details, see our {shipping_policy} and {refund_policy}.", "shipping_label": "shipping policy", "refund_label": "refund policy"}}
+      ]
+    },
+    {"from_default": "product-landing-images"},
+    {"from_default": "related-products"}
+  ]
+}

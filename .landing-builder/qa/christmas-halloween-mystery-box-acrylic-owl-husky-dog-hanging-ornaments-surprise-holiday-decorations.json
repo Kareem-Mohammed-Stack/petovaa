@@ -1,0 +1,68 @@
+{
+  "handle": "christmas-halloween-mystery-box-acrylic-owl-husky-dog-hanging-ornaments-surprise-holiday-decorations",
+  "suffix": "lp-christmas-halloween-mystery-box-acrylic-owl-husky-dog-han",
+  "url": "http://127.0.0.1:9292/products/christmas-halloween-mystery-box-acrylic-owl-husky-dog-hanging-ornaments-surprise-holiday-decorations?view=lp-christmas-halloween-mystery-box-acrylic-owl-husky-dog-han",
+  "at": "2026-11-29T00:37:40.676Z",
+  "pass": true,
+  "issues": [
+    "note (pre-existing theme issue, not a landing error): related-products: Liquid error (snippets/card-image-swatches line 169): invalid url input)",
+    "note: variant id unchanged after clicking last option (may be same variant or unavailable combo)"
+  ],
+  "viewports": {
+    "desktop": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [
+        "related-products: Liquid error (snippets/card-image-swatches line 169): invalid url input)"
+      ],
+      "title": "Christmas Halloween Mystery Box Acrylic Owl Husky Dog Hanging Ornaments Surprise Holiday Decorations",
+      "h1": 1,
+      "plSections": 6,
+      "benefits": 6,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 2,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    },
+    "mobile": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [
+        "related-products: Liquid error (snippets/card-image-swatches line 169): invalid url input)"
+      ],
+      "title": "Christmas Halloween Mystery Box Acrylic Owl Husky Dog Hanging Ornaments Surprise Holiday Decorations",
+      "h1": 1,
+      "plSections": 6,
+      "benefits": 6,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 2,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    }
+  },
+  "ctaScroll": true,
+  "variantSwitch": {
+    "before": "57025317306740",
+    "after": "57025317306740",
+    "changed": false
+  },
+  "atc": "sold out - button disabled (expected for unavailable variant)"
+}

@@ -1,0 +1,88 @@
+{{ 'petovaa-pl.css' | asset_url | stylesheet_tag }}
+<div
+  id="pl-features-{{ section.id }}"
+  class="pl pl-features gradient color-{{ section.settings.color_scheme }}"
+  style="--pl-pt: {{ section.settings.padding_top }}px; --pl-pb: {{ section.settings.padding_bottom }}px;"
+>
+  <div class="pl-wrap">
+    {%- if section.settings.heading != blank or section.settings.text != blank -%}
+      <div class="pl-head pl-reveal">
+        {%- if section.settings.eyebrow != blank -%}
+          <p class="pl-eyebrow">{{ section.settings.eyebrow | escape }}</p>
+        {%- endif -%}
+        {%- if section.settings.heading != blank -%}
+          <h2 class="pl-h2">{{ section.settings.heading | escape }}</h2>
+        {%- endif -%}
+        {%- if section.settings.text != blank -%}
+          <div class="pl-lead">{{ section.settings.text | escape | newline_to_br }}</div>
+        {%- endif -%}
+      </div>
+    {%- endif -%}
+    {%- if section.blocks.size > 0 -%}
+      <ul class="pl-grid pl-grid--{{ section.settings.columns }}">
+        {%- for block in section.blocks -%}
+          <li class="pl-card pl-reveal" {{ block.shopify_attributes }}>
+            {%- if block.settings.icon != blank -%}
+              <span class="pl-card__icon">{% render 'petovaa-pl-icon', name: block.settings.icon %}</span>
+            {%- else -%}
+              <span class="pl-card__n" aria-hidden="true">{{ forloop.index | prepend: '0' }}</span>
+            {%- endif -%}
+            {%- if block.settings.title != blank -%}
+              <h3 class="pl-h3">{{ block.settings.title | escape }}</h3>
+            {%- endif -%}
+            {%- if block.settings.text != blank -%}
+              <p>{{ block.settings.text | escape | newline_to_br }}</p>
+            {%- endif -%}
+          </li>
+        {%- endfor -%}
+      </ul>
+    {%- endif -%}
+  </div>
+</div>
+
+<script src="{{ 'petovaa-pl.js' | asset_url }}" defer="defer"></script>
+
+{% schema %}
+{
+  "name": "PL: Benefits grid",
+  "tag": "section",
+  "class": "section",
+  "enabled_on": { "templates": ["product"] },
+  "settings": [
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "background-1" },
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Section heading" },
+    { "type": "textarea", "id": "text", "label": "Intro text" },
+    {
+      "type": "select",
+      "id": "columns",
+      "label": "Columns on desktop",
+      "options": [
+        { "value": "2", "label": "2" },
+        { "value": "3", "label": "3" },
+        { "value": "4", "label": "4" }
+      ],
+      "default": "4"
+    },
+    { "type": "range", "id": "padding_top", "min": 0, "max": 140, "step": 4, "unit": "px", "label": "Top padding", "default": 72 },
+    { "type": "range", "id": "padding_bottom", "min": 0, "max": 140, "step": 4, "unit": "px", "label": "Bottom padding", "default": 72 }
+  ],
+  "blocks": [
+    {
+      "type": "feature",
+      "name": "Benefit",
+      "settings": [
+        { "type": "text", "id": "icon", "label": "Icon name (optional)", "info": "e.g. battery, paw, leaf, droplet, shield. Leave blank to show the number. Full list in snippets/petovaa-pl-icon.liquid" },
+        { "type": "text", "id": "title", "label": "Title", "default": "Benefit title" },
+        { "type": "textarea", "id": "text", "label": "Text", "default": "Describe this benefit." }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "PL: Benefits grid",
+      "blocks": [{ "type": "feature" }, { "type": "feature" }, { "type": "feature" }, { "type": "feature" }]
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,115 @@
+{
+  "handle": "dog-pet-toys",
+  "suffix": "lp-dog-pet-toys",
+  "badge": "Oxford cloth · 125 g · Treats not included",
+  "benefits": [
+    ["puzzle", "Hide treats in a cloth pouch"],
+    ["layers", "Oxford cloth, about 125 g"],
+    ["bone", "Cloth strip pulls out"],
+    ["paw", "Listed as a sniffing toy"],
+    ["box", "One toy, treats not included"],
+    ["smile", "Pouch printed Blue House"]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "scheme-c8c05c75-1914-4148-9446-95aa92ade006",
+        "eyebrow": "Sniffing toy",
+        "heading": "A pouch that hides the treat.",
+        "text": "The listing calls this a food-hiding tissue-box toy made of Oxford cloth, about 125 g. Photos show a soft blue and yellow pouch printed Blue House, with cartoon dogs and a cloth strip that pulls out. You add the treats. The box contains the toy only.",
+        "cta_label": "See how it works",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 3,
+        "image_alt": "Blue and yellow fabric pouch printed Blue House with two cartoon dogs, and a white cloth strip with colorful dots lying above it",
+        "padding_top": 64,
+        "padding_bottom": 64
+      },
+      "blocks": [
+        {"type": "stat", "settings": {"value": "125 g", "label": "listed weight"}},
+        {"type": "stat", "settings": {"value": "Oxford", "label": "listed cloth"}},
+        {"type": "stat", "settings": {"value": "1 toy", "label": "in the box"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "background-1",
+        "image_position": "right",
+        "eyebrow": "In use",
+        "heading": "Pull the cloth, find the snack.",
+        "text": "Photos show a small white dog tugging the cloth out of the pouch. The description says the toy hides and releases treats, and that sniffing is part of the play. Treats shown in photos are not listed in the packing list.",
+        "cta_label": "Read the specs",
+        "product_image_index": 2,
+        "image_alt": "Small white dog pulling a dotted cloth strip from a blue and yellow Blue House pouch on a rug",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "bullet", "settings": {"text": "Described as a sniffing and problem-solving toy"}},
+        {"type": "bullet", "settings": {"text": "Oxford cloth, listed as able to take biting"}},
+        {"type": "bullet", "settings": {"text": "Tagged for cats and dogs; packing list says dog sniffing toy"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-steps",
+      "settings": {
+        "color_scheme": "inverse",
+        "eyebrow": "Using it",
+        "heading": "Add a treat, then let them work.",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "step", "settings": {"title": "Add your own treats", "text": "The packing list is one dog sniffing toy. Food is not included."}},
+        {"type": "step", "settings": {"title": "Tuck them in the pouch", "text": "The listing says the toy hides treats and releases them during play. Photos show a cloth strip coming out of the pouch."}},
+        {"type": "step", "settings": {"title": "Let them sniff and pull", "text": "The description frames this as sniffing, problem-solving, and boredom relief."}},
+        {"type": "step", "settings": {"title": "Stay nearby", "text": "It is a cloth toy meant to be chewed and pulled. Supervise, and skip treats your pet should not have."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "accent-2",
+        "specs_heading": "Specifications",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Good to know",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "spec", "settings": {"label": "Category", "value": "Pet toy, dog sniffing toy"}},
+        {"type": "spec", "settings": {"label": "Material", "value": "Oxford cloth"}},
+        {"type": "spec", "settings": {"label": "Weight", "value": "125 g"}},
+        {"type": "spec", "settings": {"label": "Option", "value": "Food hiding tissue box toy"}},
+        {"type": "spec", "settings": {"label": "Print on the photos", "value": "Blue House, with two cartoon dogs"}},
+        {"type": "spec", "settings": {"label": "In the box", "value": "Dog sniffing toy x 1"}},
+        {"type": "note", "settings": {"text": "The listing calls the shape a tissue box. The photos look like a soft wipe-style pouch with a pull-out cloth, not a rigid box."}},
+        {"type": "note", "settings": {"text": "No dimensions are given. Treats are not included."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "background-1",
+        "faq_heading": "Toy questions",
+        "cta_scheme": "background-2",
+        "cta_heading": "One pouch. You bring the treats.",
+        "cta_text": "Oxford cloth, about 125 g, with a cloth strip that pulls out.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Add the sniffing toy",
+        "padding_top": 64,
+        "padding_bottom": 72
+      },
+      "blocks": [
+        {"type": "faq", "settings": {"question": "Are treats included?", "answer": "<p>No. The packing list is one dog sniffing toy. The listing says you hide treats in it.</p>"}},
+        {"type": "faq", "settings": {"question": "What is it made of, and how heavy is it?", "answer": "<p>Oxford cloth, listed at 125 g.</p>"}},
+        {"type": "faq", "settings": {"question": "Is it a hard tissue box?", "answer": "<p>The description says a tissue-box appearance. Photos show a soft blue and yellow pouch printed Blue House, with a cloth strip.</p>"}},
+        {"type": "faq", "settings": {"question": "Can a cat use it?", "answer": "<p>The product is tagged for cats and dogs. The packing list calls it a dog sniffing toy.</p>"}},
+        {"type": "policies", "settings": {"question": "How do shipping and returns work?", "answer": "For the full details, see our {shipping_policy} and {refund_policy}.", "shipping_label": "shipping policy", "refund_label": "refund policy"}}
+      ]
+    },
+    {"from_default": "related-products"}
+  ]
+}

@@ -1,0 +1,54 @@
+{% if product.handle == 'westmore-beauty-body-coverage' %}
+  {{ 'westmore-bundle-funnel.css' | asset_url | stylesheet_tag }}
+  <script src="{{ 'westmore-bundle-funnel.js' | asset_url }}" defer></script>
+
+  {%- liquid
+    assign unit_price = product.selected_or_first_available_variant.price
+    assign sub_price = unit_price
+    if product.selected_or_first_available_variant.selling_plan_allocations.size > 0
+      assign sub_price = product.selected_or_first_available_variant.selling_plan_allocations.first.price
+    endif
+  -%}
+
+  <script type="application/json" id="WestmoreBundleOfferData">
+    {
+      "productId": {{ product.id | json }},
+      "currency": {{ cart.currency.iso_code | json }},
+      "moneyFormat": {{ shop.money_format | json }},
+      "pack2Percent": 10,
+      "pack3Percent": 20,
+      "unitPrice": {{ unit_price | json }},
+      "subscriptionPrice": {{ sub_price | json }},
+      "variants": [
+        {%- for variant in product.variants -%}
+          {
+            "id": {{ variant.id | json }},
+            "title": {{ variant.option1 | default: variant.title | json }},
+            "available": {{ variant.available | json }},
+            "price": {{ variant.price | json }},
+            "subscriptionPrice": {% if variant.selling_plan_allocations.size > 0 %}{{ variant.selling_plan_allocations.first.price | json }}{% else %}{{ variant.price | json }}{% endif %},
+            "image": {% if variant.featured_image %}{{ variant.featured_image | image_url: width: 80 | json }}{% elsif product.featured_image %}{{ product.featured_image | image_url: width: 80 | json }}{% else %}null{% endif %}
+          }{% unless forloop.last %},{% endunless %}
+        {%- endfor -%}
+      ]
+    }
+  </script>
+
+  <westmore-bundle-offer>
+    <div class="wbo-overlay" data-wbo-close aria-hidden="true">&nbsp;</div>
+    <div class="wbo-dialog" role="dialog" aria-modal="true" aria-labelledby="WestmoreBundleOfferTitle">
+      <div class="wbo-dialog__inner">
+        <button type="button" class="wbo-close" data-wbo-close aria-label="Close">&times;</button>
+        <p class="wbo-kicker">Bundle & save</p>
+        <h2 class="wbo-title" id="WestmoreBundleOfferTitle">You unlocked extra savings</h2>
+        <p class="wbo-copy">Add another piece and save more — pick shades for each, or continue with one.</p>
+        <div class="wbo-packs" data-wbo-packs></div>
+        <p class="wbo-error" data-wbo-error></p>
+        <div class="wbo-actions">
+          <button type="button" class="wbo-add" data-wbo-add>Add bundle to cart</button>
+          <button type="button" class="wbo-skip" data-wbo-skip>No thanks, continue with 1</button>
+        </div>
+      </div>
+    </div>
+  </westmore-bundle-offer>
+{% endif %}

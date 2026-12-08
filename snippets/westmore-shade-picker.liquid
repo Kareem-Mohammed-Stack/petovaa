@@ -1,0 +1,96 @@
+{%- comment -%}
+  Westmore shade picker — matches product page variant image swatches.
+  Accepts:
+  - product: {Object}
+  - selected_variant_id: {Number|String}
+  - picker_id: {String} unique prefix for input ids
+{%- endcomment -%}
+
+{%- liquid
+  assign picker_id = picker_id | default: 'wbc'
+  assign swatch_size = 48
+  assign shade_option = product.options_with_values.first
+  assign variants_available_arr = product.variants | map: 'available'
+  assign variants_option1_arr = product.variants | map: 'option1'
+-%}
+
+<div class="wbc-shade-picker" data-wbc-shade-picker>
+  <p class="wbc-shade-picker__legend">
+    {{ shade_option.name }}:
+    <span class="wbc-shade-picker__selected" data-wbc-shade-label>
+      {%- if selected_variant_id != blank -%}
+        {%- for variant in product.variants -%}
+          {%- if variant.id == selected_variant_id -%}
+            {{- variant.option1 | default: variant.title -}}
+          {%- endif -%}
+        {%- endfor -%}
+      {%- else -%}
+        Select
+      {%- endif -%}
+    </span>
+  </p>
+
+  <input
+    type="hidden"
+    data-wbc-variant
+    value="{{ selected_variant_id }}"
+  >
+
+  <fieldset class="wbc-shade-picker__swatches product-form__input">
+    {%- for value in shade_option.values -%}
+      {%- liquid
+        assign option_disabled = true
+        assign matched_variant = null
+
+        for option1_name in variants_option1_arr
+          if variants_option1_arr[forloop.index0] == value and variants_available_arr[forloop.index0]
+            assign option_disabled = false
+          endif
+        endfor
+
+        for variant in product.variants
+          if variant.option1 == value
+            assign matched_variant = variant
+            break
+          endif
+        endfor
+      -%}
+
+      {%- if matched_variant != null -%}
+        {%- liquid
+          assign swatch_image = matched_variant.featured_media.preview_image | default: matched_variant.image
+          assign swatch_image_url = swatch_image | image_url: width: 144
+          assign input_id = picker_id | append: '-shade-' | append: forloop.index0
+          assign is_selected = false
+          if matched_variant.id == selected_variant_id
+            assign is_selected = true
+          endif
+        -%}
+
+        <input
+          type="radio"
+          id="{{ input_id }}"
+          name="{{ picker_id }}-shade"
+          value="{{ matched_variant.id }}"
+          data-wbc-shade-radio
+          data-shade-value="{{ value | escape }}"
+          {% if is_selected %}
+            checked
+          {% endif %}
+          {% if option_disabled %}
+            class="disabled"
+            disabled
+          {% endif %}
+        >
+        <label
+          class="color-swatch variant-swatch round-corners wbc-shade-picker__swatch"
+          for="{{ input_id }}"
+          data-shade-value="{{ value | escape }}"
+          style="background-image:url({{ swatch_image_url }});"
+        >
+          <span class="visually-hidden">{{ value }}</span>
+        </label>
+      {%- endif -%}
+    {%- endfor -%}
+  </fieldset>
+</div>

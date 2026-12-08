@@ -1,0 +1,120 @@
+{
+  "handle": "cute-strawberry-pattern-pet-t-shirt-soft-polyester-two-legged-dog-cat-clothes-spring-autumn-apparel",
+  "suffix": "lp-cute-strawberry-pattern-pet-t-shirt-soft-polyester-two-le",
+  "badge": "Polyester · White or pink · Two sleeves",
+  "benefits": [
+    ["layers", "Polyester shirt, ribbed in photos"],
+    ["gift", "Strawberry print, white or pink"],
+    ["paw", "Sleeves for the front legs"],
+    ["ruler", "XS to XL by pet weight"],
+    ["sun", "Listed for spring and autumn"],
+    ["box", "One shirt in the box"]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "accent-2",
+        "eyebrow": "Two-legged pet shirt",
+        "heading": "Strawberries, two sleeves, five weights.",
+        "text": "A polyester shirt with a strawberry print, sold in white or pink. Photos show a ribbed body, a ruffled neckline with red trim, and sleeves for the front legs. Sizes XS through XL are recommended by pet weight for small dogs, puppies, and kittens.",
+        "cta_label": "Choose color and size",
+        "note": "Specifications are provided by the manufacturer. The chart skips some weights between sizes.",
+        "product_image_index": 6,
+        "image_alt": "Small white dog held in a person’s arms, wearing a white ribbed shirt printed with red strawberries and a red-trimmed ruffle at the neck",
+        "padding_top": 64,
+        "padding_bottom": 64
+      },
+      "blocks": [
+        {"type": "stat", "settings": {"value": "2 colors", "label": "white or pink"}},
+        {"type": "stat", "settings": {"value": "XS–XL", "label": "five weight bands"}},
+        {"type": "stat", "settings": {"value": "1 shirt", "label": "in the box"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "background-1",
+        "image_position": "right",
+        "eyebrow": "White and pink",
+        "heading": "Same cut, two grounds.",
+        "text": "Laid flat, both shirts show strawberries, a ribbed knit, and a ruffled collar edged in red. A small crochet pouch sits beside them in some photos. The packing list is one pet shirt, so the pouch is not listed as included.",
+        "cta_label": "Check the weight chart",
+        "product_image_index": 1,
+        "image_alt": "White and pink ribbed pet shirts with strawberry prints and red ruffled collars, laid flat next to a small pink crochet pouch",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "bullet", "settings": {"text": "Listed material is polyester"}},
+        {"type": "bullet", "settings": {"text": "Category: two-legged clothes"}},
+        {"type": "bullet", "settings": {"text": "Item number 763 strawberry"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "scheme-c8c05c75-1914-4148-9446-95aa92ade006",
+        "specs_heading": "Size by weight",
+        "footnote": "These are the manufacturer’s recommended weights. No chest, neck, or back length is given.",
+        "notes_heading": "Gaps in the chart",
+        "padding_top": 64,
+        "padding_bottom": 64
+      },
+      "blocks": [
+        {"type": "spec", "settings": {"label": "Material", "value": "Polyester"}},
+        {"type": "spec", "settings": {"label": "Style", "value": "Two-legged shirt, cute style"}},
+        {"type": "spec", "settings": {"label": "Colors", "value": "White, Pink"}},
+        {"type": "spec", "settings": {"label": "XS", "value": "0.50–1.00 kg"}},
+        {"type": "spec", "settings": {"label": "S", "value": "1.50–2.00 kg"}},
+        {"type": "spec", "settings": {"label": "M", "value": "2.50–3.00 kg"}},
+        {"type": "spec", "settings": {"label": "L", "value": "3.50–5.00 kg"}},
+        {"type": "spec", "settings": {"label": "XL", "value": "5.50–8.00 kg"}},
+        {"type": "spec", "settings": {"label": "For", "value": "Small dogs, puppies, and kittens; spring and autumn"}},
+        {"type": "spec", "settings": {"label": "In the box", "value": "Pet shirt x 1"}},
+        {"type": "note", "settings": {"text": "Weights between the bands are not listed. For example, 1.00–1.50 kg, 2.00–2.50 kg, 3.00–3.50 kg, and 5.00–5.50 kg have no size."}},
+        {"type": "note", "settings": {"text": "Listed as general, not a male or female cut. Photos show sleeves for the front legs and an open back is not described."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-steps",
+      "settings": {
+        "color_scheme": "inverse",
+        "eyebrow": "Sizing",
+        "heading": "Weigh your pet, then stay inside a band.",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "step", "settings": {"title": "Weigh in kilograms", "text": "The only guide is body weight. There is no length chart."}},
+        {"type": "step", "settings": {"title": "Find a band that contains that weight", "text": "XS 0.50–1.00, S 1.50–2.00, M 2.50–3.00, L 3.50–5.00, XL 5.50–8.00 kg."}},
+        {"type": "step", "settings": {"title": "If you fall in a gap", "text": "The listing does not recommend a size for the weights between those bands."}},
+        {"type": "step", "settings": {"title": "Pick white or pink", "text": "Both colors are the same strawberry shirt. Season listed: spring and autumn."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "background-1",
+        "faq_heading": "Shirt questions",
+        "cta_scheme": "background-2",
+        "cta_heading": "White strawberries or pink.",
+        "cta_text": "Same two-sleeve polyester shirt. Match the weight band before you pick the color.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Choose color and size",
+        "padding_top": 64,
+        "padding_bottom": 72
+      },
+      "blocks": [
+        {"type": "faq", "settings": {"question": "Does it cover all four legs?", "answer": "<p>No. The category is two-legged clothes. Photos show sleeves for the front legs.</p>"}},
+        {"type": "faq", "settings": {"question": "What are the sizes?", "answer": "<p>XS 0.50–1.00 kg, S 1.50–2.00 kg, M 2.50–3.00 kg, L 3.50–5.00 kg, XL 5.50–8.00 kg. Some weights between those bands are not listed.</p>"}},
+        {"type": "faq", "settings": {"question": "Is the little pouch included?", "answer": "<p>It appears in some photos. The packing list is one pet shirt only.</p>"}},
+        {"type": "faq", "settings": {"question": "What is it made of, and who is it for?", "answer": "<p>Polyester. The listing says small dogs, puppies, and kittens, for spring and autumn.</p>"}},
+        {"type": "faq", "settings": {"question": "Are there other colors?", "answer": "<p>White and pink only.</p>"}},
+        {"type": "policies", "settings": {"question": "How do shipping and returns work?", "answer": "For the full details, see our {shipping_policy} and {refund_policy}.", "shipping_label": "shipping policy", "refund_label": "refund policy"}}
+      ]
+    },
+    {"from_default": "related-products"}
+  ]
+}

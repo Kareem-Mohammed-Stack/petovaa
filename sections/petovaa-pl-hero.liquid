@@ -1,0 +1,98 @@
+{{ 'petovaa-pl.css' | asset_url | stylesheet_tag }}
+{%- liquid
+  assign short_mf = product.metafields.custom.short_description
+-%}
+<div
+  id="pl-hero-{{ section.id }}"
+  class="pl pl-hero gradient color-{{ section.settings.color_scheme }}"
+  style="--pl-pt: {{ section.settings.padding_top }}px; --pl-pb: {{ section.settings.padding_bottom }}px;"
+>
+  <div class="pl-wrap">
+    <div class="pl-hero__grid">
+      <div class="pl-hero__text pl-reveal">
+        {%- if section.settings.eyebrow != blank -%}
+          <p class="pl-eyebrow">{{ section.settings.eyebrow | escape }}</p>
+        {%- endif -%}
+        {%- if section.settings.heading != blank -%}
+          <h2 class="pl-h2">{{ section.settings.heading | escape }}</h2>
+        {%- endif -%}
+        {%- if short_mf != blank -%}
+          <div class="pl-lead">{{ short_mf | metafield_tag }}</div>
+        {%- elsif section.settings.text != blank -%}
+          <div class="pl-lead">{{ section.settings.text | escape | newline_to_br }}</div>
+        {%- endif -%}
+        {%- if section.blocks.size > 0 -%}
+          <ul class="pl-chips">
+            {%- for block in section.blocks -%}
+              <li class="pl-chip" {{ block.shopify_attributes }}>
+                <span class="pl-chip__value">{{ block.settings.value | escape }}</span>
+                <span class="pl-chip__label">{{ block.settings.label | escape }}</span>
+              </li>
+            {%- endfor -%}
+          </ul>
+        {%- endif -%}
+        {%- if section.settings.cta_label != blank -%}
+          <a class="pl-btn" href="#" data-pl-scroll>{{ section.settings.cta_label | escape }}</a>
+        {%- endif -%}
+        {%- if section.settings.note != blank -%}
+          <p class="pl-note">{{ section.settings.note | escape }}</p>
+        {%- endif -%}
+      </div>
+      <div class="pl-hero__media pl-reveal">
+        {%- render 'petovaa-pl-image',
+          product_ref: product,
+          img_index: section.settings.product_image_index,
+          img_override: section.settings.image,
+          alt_text: section.settings.image_alt,
+          loading: 'lazy',
+          sizes: '(min-width: 1200px) 560px, (min-width: 900px) 46vw, 100vw',
+          css_class: 'pl-media'
+        -%}
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="{{ 'petovaa-pl.js' | asset_url }}" defer="defer"></script>
+
+{% schema %}
+{
+  "name": "PL: Story hero",
+  "tag": "section",
+  "class": "section",
+  "enabled_on": { "templates": ["product"] },
+  "max_blocks": 4,
+  "settings": [
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "accent-2" },
+    { "type": "header", "content": "Text" },
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "Eyebrow text" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Section heading" },
+    { "type": "textarea", "id": "text", "label": "Short text (fallback for metafield short_description)" },
+    { "type": "text", "id": "cta_label", "label": "Button label (scrolls to the buy box)", "default": "Choose your option" },
+    { "type": "text", "id": "note", "label": "Small note" },
+    { "type": "header", "content": "Image" },
+    { "type": "number", "id": "product_image_index", "label": "Product image position (0 = first product image)", "default": 0 },
+    { "type": "image_picker", "id": "image", "label": "Image override (optional)" },
+    { "type": "text", "id": "image_alt", "label": "Image alt text (falls back to the image's own alt)" },
+    { "type": "header", "content": "Spacing" },
+    { "type": "range", "id": "padding_top", "min": 0, "max": 140, "step": 4, "unit": "px", "label": "Top padding", "default": 72 },
+    { "type": "range", "id": "padding_bottom", "min": 0, "max": 140, "step": 4, "unit": "px", "label": "Bottom padding", "default": 72 }
+  ],
+  "blocks": [
+    {
+      "type": "stat",
+      "name": "Stat chip",
+      "settings": [
+        { "type": "text", "id": "value", "label": "Value", "default": "Value" },
+        { "type": "text", "id": "label", "label": "Label", "default": "Label" }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "PL: Story hero",
+      "blocks": [{ "type": "stat" }, { "type": "stat" }]
+    }
+  ]
+}
+{% endschema %}

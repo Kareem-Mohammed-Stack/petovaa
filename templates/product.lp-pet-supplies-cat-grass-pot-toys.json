@@ -1,0 +1,530 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "title_JizAxD": {
+          "type": "title",
+          "settings": {
+            "title_size": 28,
+            "title_height": 120,
+            "text_transform": "none"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "price_style": "price",
+            "price_size": 23,
+            "badge_text_1": 13,
+            "price_first": false,
+            "badge_bg_1": "#fb7f20",
+            "badge_price_1": "#ffffff",
+            "price_size_2": 1,
+            "badge_price": "#8b8d8f",
+            "price_bold_2": false,
+            "sale_price_color": "#fb7f20",
+            "regular_price_color": "#212121",
+            "price_bold": true,
+            "badge_hide": false,
+            "taxes_hide": true,
+            "shipping_hide": true,
+            "padding_top": 4,
+            "padding_bottom": 4
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "label_style": "body",
+            "font_size": 14,
+            "font_style": "normal",
+            "swatchType": "variantImage",
+            "optionName": "Color",
+            "swatchStyle": "square-round-corners",
+            "swatchSize": 48,
+            "swatchHeight": 48,
+            "size_trigger": "Size",
+            "chart_id": "Size Chart",
+            "size_page": ""
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_full_button": true,
+            "lm_main_button": "#fb7f20",
+            "lm_main_button_gr": "linear-gradient(108deg, #fb7f20, #e06810 68%)",
+            "lm_main_text": "#ffffff",
+            "lm_button_animation": "glowing",
+            "show_gift_card_recipient": true,
+            "skip_cart": false,
+            "cart_text": ""
+          }
+        },
+        "payment_WzytkV": {
+          "type": "payment",
+          "settings": {
+            "original": "custom",
+            "payment_icon": "visa,master,paypal,apple_pay,shopify-pay,google-pay",
+            "payment_content_alignment": "center"
+          }
+        },
+        "icon_with_text": {
+          "type": "icon-with-text",
+          "settings": {
+            "layout": "horizontal",
+            "color_scheme": "accent-2",
+            "icon_font_size": 11,
+            "icon_1": "box",
+            "heading_1": "<strong>FREE SHIPPING WORLDWIDE</strong>",
+            "icon_2": "return",
+            "heading_2": "<strong>14 DAY RETURNS</strong>",
+            "icon_3": "chat_bubble",
+            "heading_3": "<strong>24/7 SUPPORT</strong>"
+          }
+        },
+        "collapsible_description_J7mCJj": {
+          "type": "collapsible_description",
+          "settings": {
+            "heading": "Description",
+            "icon": "none",
+            "content": "",
+            "page": ""
+          }
+        },
+        "tab_shipping": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Shipping Policy",
+            "icon": "none",
+            "content": "<p>Shipping takes around 14 business days. All orders include tracked shipping.</p>",
+            "page": ""
+          }
+        },
+        "tab_returns": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Return Policy",
+            "icon": "none",
+            "content": "<p>Your satisfaction is our priority. You may return eligible items within 14 days of delivery. Refunds are issued within 14 days after we receive and approve your return.</p>",
+            "page": ""
+          }
+        },
+        "tab_service": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Customer Service",
+            "icon": "none",
+            "content": "<p>Need help? Our friendly team is just an email away.</p><p><a href=\"mailto:petova.global@gmail.com\">petova.global@gmail.com</a></p>",
+            "page": ""
+          }
+        },
+        "pl_badge": {
+          "type": "text",
+          "settings": {
+            "text": "Four colors · Plastic pot",
+            "text_style": "body"
+          }
+        },
+        "pl_benefits": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{% render 'petovaa-pl-benefits', items: 'leaf|Soilless cat grass planter;;layers|Plant tray lifts off the base;;droplet|Photo shows an overflow hole;;paw|Ivory, green, blue, or pink;;box|Pack lists one pot only;;wash|Listing says easy to clean' %}"
+          }
+        }
+      },
+      "block_order": [
+        "title_JizAxD",
+        "pl_badge",
+        "pl_benefits",
+        "price",
+        "variant_picker",
+        "buy_buttons",
+        "payment_WzytkV",
+        "icon_with_text",
+        "collapsible_description_J7mCJj",
+        "tab_shipping",
+        "tab_returns",
+        "tab_service"
+      ],
+      "custom_css": [],
+      "settings": {
+        "enable_sticky_info": true,
+        "show_feature_media": true,
+        "color_scheme": "",
+        "show_container": false,
+        "container_radius": 10,
+        "container_padding": 30,
+        "container_color": "#ffffff",
+        "container_border_color": "#87725d",
+        "container_text": "",
+        "container_text_bg": "#212121",
+        "container_text_txt": "#ffffff",
+        "show_container_mb": false,
+        "container_padding_mb": 20,
+        "container_radius_mb": 8,
+        "container_color_mb": "#ffffff",
+        "container_border_color_mb": "#87725d",
+        "media_size": "medium",
+        "constrain_to_viewport": false,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail",
+        "thumbnail_size": 70,
+        "thumbnail_radius": 4,
+        "media_position": "left",
+        "image_zoom": "none",
+        "mobile_thumbnails": "show",
+        "show_full_image": true,
+        "first_image_size": 100,
+        "second_image_size": 0,
+        "hide_variants": true,
+        "enable_video_looping": true,
+        "padding_top": 8,
+        "padding_bottom": 76,
+        "padding_top_mb": 0,
+        "padding_bottom_mb": 36
+      }
+    },
+    "pl_01_hero": {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "background-1",
+        "eyebrow": "Cat grass pot",
+        "heading": "A ribbed plastic pot for growing cat grass.",
+        "text": "The listing calls this a plastic cat grass planter that also works as a chew toy. Colors are ivory white, grass green, lake blue, and pink. Photos show a two-layer pot: a colored tray with a grate, and a lighter base underneath. The packing list is one pot. Seeds and soil are not listed.",
+        "cta_label": "Choose a pot color",
+        "note": "Specifications are provided by the manufacturer. Growing steps below are printed on a product image.",
+        "product_image_index": 0,
+        "image_alt": "Gray and white cat beside a green ribbed pot of tall grass, with cut blades on a wooden board and a plate",
+        "padding_top": 56,
+        "padding_bottom": 56
+      },
+      "blocks": {
+        "stat_1": {
+          "type": "stat",
+          "settings": {
+            "value": "4 colors",
+            "label": "ivory, green, blue, pink"
+          }
+        },
+        "stat_2": {
+          "type": "stat",
+          "settings": {
+            "value": "2 layers",
+            "label": "tray over a base"
+          }
+        },
+        "stat_3": {
+          "type": "stat",
+          "settings": {
+            "value": "1 pot",
+            "label": "in the packing list"
+          }
+        }
+      },
+      "block_order": [
+        "stat_1",
+        "stat_2",
+        "stat_3"
+      ]
+    },
+    "pl_02_image_text": {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "inverse",
+        "image_position": "right",
+        "eyebrow": "What the photos show",
+        "heading": "The tray lifts off the water base.",
+        "text": "One photo pulls a clear, perforated tray of roots up out of a white ribbed pot. Another photo labels the pot a soilless hydroponic grass box. Empty pots in green, ivory, lake blue, and pink each show a slotted grate on top and a translucent lower ring.",
+        "cta_label": "See the four colors",
+        "product_image_index": 4,
+        "image_alt": "Four empty ribbed pots in green, ivory, lake blue, and pink, each with a slotted grate on top",
+        "padding_top": 56,
+        "padding_bottom": 56
+      },
+      "blocks": {
+        "bullet_1": {
+          "type": "bullet",
+          "settings": {
+            "text": "Grated tray sits on a lower base"
+          }
+        },
+        "bullet_2": {
+          "type": "bullet",
+          "settings": {
+            "text": "Photo shows roots when the tray lifts"
+          }
+        },
+        "bullet_3": {
+          "type": "bullet",
+          "settings": {
+            "text": "A photo prints an overflow hole"
+          }
+        }
+      },
+      "block_order": [
+        "bullet_1",
+        "bullet_2",
+        "bullet_3"
+      ]
+    },
+    "pl_03_steps": {
+      "type": "petovaa-pl-steps",
+      "settings": {
+        "color_scheme": "accent-2",
+        "eyebrow": "Printed growing method",
+        "heading": "Four steps printed on a product image.",
+        "padding_top": 56,
+        "padding_bottom": 56
+      },
+      "blocks": {
+        "step_1": {
+          "type": "step",
+          "settings": {
+            "title": "Soak seeds 8 hours",
+            "text": "The image says to soak seeds in water for 8 hours. Seeds are not in the packing list."
+          }
+        },
+        "step_2": {
+          "type": "step",
+          "settings": {
+            "title": "Spread them on the tray",
+            "text": "Spread seeds evenly on the tray and do not stack them."
+          }
+        },
+        "step_3": {
+          "type": "step",
+          "settings": {
+            "title": "Fill to the overflow hole",
+            "text": "Add water until it overflows from the hole, which the image says means the water has reached the seeds. It also says to add water daily."
+          }
+        },
+        "step_4": {
+          "type": "step",
+          "settings": {
+            "title": "Change water after sprouting",
+            "text": "After germination, the image says to change the water every 1–2 days."
+          }
+        }
+      },
+      "block_order": [
+        "step_1",
+        "step_2",
+        "step_3",
+        "step_4"
+      ]
+    },
+    "pl_04_specs": {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "scheme-c8c05c75-1914-4148-9446-95aa92ade006",
+        "specs_heading": "What the listing states",
+        "footnote": "The written weight is labeled an estimate, so it is left off this page. No pot diameter is given.",
+        "notes_heading": "Read this before you plant",
+        "padding_top": 56,
+        "padding_bottom": 56
+      },
+      "blocks": {
+        "spec_1": {
+          "type": "spec",
+          "settings": {
+            "label": "Material",
+            "value": "Plastic, described as non-toxic"
+          }
+        },
+        "spec_2": {
+          "type": "spec",
+          "settings": {
+            "label": "Colors",
+            "value": "Ivory White, Grass Green, Lake Blue, Pink"
+          }
+        },
+        "spec_3": {
+          "type": "spec",
+          "settings": {
+            "label": "Product type",
+            "value": "Chew toy with a grass planter"
+          }
+        },
+        "spec_4": {
+          "type": "spec",
+          "settings": {
+            "label": "Packing list",
+            "value": "Cat grass pot toy × 1"
+          }
+        },
+        "spec_5": {
+          "type": "spec",
+          "settings": {
+            "label": "Growing style on photos",
+            "value": "Soilless hydroponic"
+          }
+        },
+        "spec_6": {
+          "type": "spec",
+          "settings": {
+            "label": "Water change on the image",
+            "value": "Every 1–2 days after germination"
+          }
+        },
+        "note_7": {
+          "type": "note",
+          "settings": {
+            "text": "A description image prints health phrases about vitamins, fiber, and hairballs. Those are not repeated here. One image also says “fresh catnip,” while the title calls it cat grass. The pot does not include seeds."
+          }
+        }
+      },
+      "block_order": [
+        "spec_1",
+        "spec_2",
+        "spec_3",
+        "spec_4",
+        "spec_5",
+        "spec_6",
+        "note_7"
+      ]
+    },
+    "pl_05_features": {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "color_scheme": "background-2",
+        "eyebrow": "On the pot",
+        "heading": "Four colors, one shape.",
+        "text": "Each color is the same ribbed pot with a grated top tray and a lighter base. The listing says it is light enough to move and easy to clean.",
+        "columns": "3",
+        "padding_top": 56,
+        "padding_bottom": 56
+      },
+      "blocks": {
+        "feature_1": {
+          "type": "feature",
+          "settings": {
+            "icon": "layers",
+            "title": "Two pieces",
+            "text": "A photo separates the plant tray from the water base so you can change water or trim grass."
+          }
+        },
+        "feature_2": {
+          "type": "feature",
+          "settings": {
+            "icon": "droplet",
+            "title": "Overflow hole",
+            "text": "The growing-method image tells you to stop filling when water spills from the hole."
+          }
+        },
+        "feature_3": {
+          "type": "feature",
+          "settings": {
+            "icon": "leaf",
+            "title": "Grass, not included",
+            "text": "Lifestyle photos show tall blades. The packing list is the empty pot."
+          }
+        }
+      },
+      "block_order": [
+        "feature_1",
+        "feature_2",
+        "feature_3"
+      ]
+    },
+    "pl_06_faq_cta": {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "scheme-15ab6c1a-5144-4b7d-a402-482fa31b8c04",
+        "faq_heading": "Pot questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "Ivory, green, lake blue, or pink.",
+        "cta_text": "Same plastic pot in each color. The pack lists one pot and no seeds.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Pick a color",
+        "padding_top": 60,
+        "padding_bottom": 72
+      },
+      "blocks": {
+        "faq_1": {
+          "type": "faq",
+          "settings": {
+            "question": "What is in the box?",
+            "answer": "<p>The packing list is one cat grass pot toy. Seeds, soil, and a growing kit are not listed.</p>"
+          }
+        },
+        "faq_2": {
+          "type": "faq",
+          "settings": {
+            "question": "Which colors can I choose?",
+            "answer": "<p>Ivory White, Grass Green, Lake Blue, and Pink. Photos show the same ribbed shape in each color.</p>"
+          }
+        },
+        "faq_3": {
+          "type": "faq",
+          "settings": {
+            "question": "How does the photo say to grow grass?",
+            "answer": "<p>Soak seeds for 8 hours, spread them on the tray without stacking, fill water to the overflow hole, and change the water every 1–2 days after germination. You supply the seeds.</p>"
+          }
+        },
+        "faq_4": {
+          "type": "faq",
+          "settings": {
+            "question": "Is a weight or size listed?",
+            "answer": "<p>The description writes “13g” and then says that figure is estimated, so it is not treated as a specification. No diameter or height is given for the pot. One photo prints “4 cm” next to grass being cut.</p>"
+          }
+        },
+        "policies_5": {
+          "type": "policies",
+          "settings": {
+            "question": "How do shipping and returns work?",
+            "answer": "For the full details, see our {shipping_policy} and {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      },
+      "block_order": [
+        "faq_1",
+        "faq_2",
+        "faq_3",
+        "faq_4",
+        "policies_5"
+      ]
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "heading": "You may also like",
+        "heading_size": "h2",
+        "collection_text_alignment": "left",
+        "products_to_show": 8,
+        "columns_desktop": 4,
+        "color_scheme": "background-1",
+        "image_ratio": "adapt",
+        "image_no_crop": true,
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_quick_desc": false,
+        "quick_desc_legth": 90,
+        "quick_desc_size": 13,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    }
+  },
+  "order": [
+    "main",
+    "pl_01_hero",
+    "pl_02_image_text",
+    "pl_03_steps",
+    "pl_04_specs",
+    "pl_05_features",
+    "pl_06_faq_cta",
+    "related-products"
+  ]
+}

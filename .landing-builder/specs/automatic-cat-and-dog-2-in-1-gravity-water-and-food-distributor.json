@@ -1,0 +1,365 @@
+{
+  "handle": "automatic-cat-and-dog-2-in-1-gravity-water-and-food-distributor",
+  "suffix": "lp-automatic-cat-and-dog-2-in-1-gravity-water-and-food-distr",
+  "badge": "2-in-1 food and water station · For cats and small-to-medium dogs",
+  "benefits": [
+    [
+      "droplet",
+      "Gravity water refill, no overflow"
+    ],
+    [
+      "bowl",
+      "Food and water in one unit"
+    ],
+    [
+      "box",
+      "Top-opening hopper, easy refills"
+    ],
+    [
+      "paw",
+      "Cats and small-to-medium dogs"
+    ],
+    [
+      "wash",
+      "Easy-clean, scratch-resistant plastic"
+    ],
+    [
+      "clock",
+      "Up to 3300 ml on the Luxury model"
+    ]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "accent-2",
+        "eyebrow": "Cat and dog feeder",
+        "heading": "Food and water, ready all day.",
+        "text": "One compact base holds a gravity-fed food hopper and a water bottle, so your pet always has fresh supplies within reach, even when you are out or away overnight.",
+        "cta_label": "Choose your model",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 0,
+        "image_alt": "White 2-in-1 pet feeder with a gray lid, a water bottle on the left and a dry food hopper on the right, on a light floor",
+        "padding_top": 72,
+        "padding_bottom": 72
+      },
+      "blocks": [
+        {
+          "type": "stat",
+          "settings": {
+            "value": "2-in-1",
+            "label": "food and water in one unit"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": "3 models",
+            "label": "Basic, Flagship and Luxury"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": "Up to 3300 ml",
+            "label": "Luxury model capacity"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "color_scheme": "background-1",
+        "heading": "What it does for your pet",
+        "columns": "4",
+        "padding_top": 72,
+        "padding_bottom": 72
+      },
+      "blocks": [
+        {
+          "type": "feature",
+          "settings": {
+            "title": "Gravity does the work",
+            "text": "Dry food slides down from the hopper as your pet eats, and the water bottle refills the bowl as it empties. No power or batteries needed."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "title": "Water without the spill",
+            "text": "The siphon-style bottle tops up the water bowl and stops once it is full, so it does not overflow."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "title": "Space-saving",
+            "text": "Food and water share one base, which means one footprint on your floor instead of two separate stations."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "title": "Pick your setup",
+            "text": "Models range from a basic style to a flagship with adjustable flow control and a filter bowl, up to a Luxury model with up to 3300 ml capacity."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "inverse",
+        "image_position": "right",
+        "eyebrow": "Fresh water",
+        "heading": "A water bottle that tops itself up",
+        "text": "Fill the bottle, flip it onto the base and let the siphon do the rest. The bowl stays full as your pet drinks, and the flagship and Luxury models add a filter bowl to help keep the water clean.",
+        "cta_label": "",
+        "product_image_index": 3,
+        "image_alt": "Clear water bottle being turned over above the base of the pet feeder next to a bowl of dry food",
+        "padding_top": 72,
+        "padding_bottom": 72
+      },
+      "blocks": [
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Siphon refill that stops when the bowl is full"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Filter bowl on Flagship and Luxury models"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Clear bottle so you can see the water level"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "background-1",
+        "image_position": "left",
+        "eyebrow": "Dry food",
+        "heading": "Fill from the top, serve from the front",
+        "text": "The food hopper opens at the top, so refilling takes a scoop and a few seconds. Food drops into the bowl by gravity and the flagship model lets you control the output, which helps with portions and spills.",
+        "cta_label": "",
+        "product_image_index": 2,
+        "image_alt": "Scoop pouring dry food into the top opening of the hopper on the white pet feeder",
+        "padding_top": 72,
+        "padding_bottom": 72
+      },
+      "blocks": [
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Top-opening hopper for quick refills"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Adjustable flow control on the Flagship model"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Dual-bowl layout for cats and small-to-medium dogs"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-steps",
+      "settings": {
+        "color_scheme": "accent-2",
+        "heading": "Set up in three steps",
+        "padding_top": 72,
+        "padding_bottom": 72
+      },
+      "blocks": [
+        {
+          "type": "step",
+          "settings": {
+            "title": "Fill the hopper",
+            "text": "Open the lid on top and pour in dry food."
+          }
+        },
+        {
+          "type": "step",
+          "settings": {
+            "title": "Fill the bottle",
+            "text": "Fill the water bottle, then flip it onto the base so it can refill the bowl."
+          }
+        },
+        {
+          "type": "step",
+          "settings": {
+            "title": "Let them help themselves",
+            "text": "Food and water are replenished as your pet eats and drinks. Check both regularly."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "background-1",
+        "specs_heading": "Specifications",
+        "footnote": "Specifications are provided by the manufacturer and vary by model.",
+        "notes_heading": "Good to know",
+        "padding_top": 72,
+        "padding_bottom": 72
+      },
+      "blocks": [
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Material",
+            "value": "Plastic"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Models",
+            "value": "Basic Style, Flagship Model, Luxury Model"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Capacity",
+            "value": "Up to 3300 ml (Luxury Model)"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Features",
+            "value": "Integrated water and grain dispensing, controllable output, filter bowl (Flagship / Luxury)"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Colors",
+            "value": "Gray, Blue, Pink, Yellow, Lemon Yellow, Ocean Blue, Vibrant Orange"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Weight",
+            "value": "Approx. 500 g (varies by model)"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Suitable for",
+            "value": "Cats and dogs"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "In the box",
+            "value": "Pet feeder set x 1"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Features such as adjustable output and the filter bowl depend on the model. Check the option name before you order."
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Gravity feeders give constant access to food. If your pet needs measured portions, ask your vet whether free feeding suits them."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "background-1",
+        "faq_heading": "Frequently asked questions",
+        "cta_scheme": "inverse",
+        "cta_heading": "One station for food and water.",
+        "cta_text": "Choose your model and color, and give your pet a feeder that keeps going while you are away.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Choose your model",
+        "padding_top": 72,
+        "padding_bottom": 72
+      },
+      "blocks": [
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Does it need electricity or batteries?",
+            "answer": "<p>No. It is gravity-fed, so food and water are dispensed without power.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Is it suitable for both cats and dogs?",
+            "answer": "<p>Yes. It is designed for cats and for small-to-medium sized dogs with its dual-bowl structure.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What capacity does it hold?",
+            "answer": "<p>Up to 3300 ml on the Luxury model. Capacity varies by model.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Does it come with a water filter?",
+            "answer": "<p>A filter bowl is included on the Flagship and Luxury models, not on the Basic style.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What is it made of and how do I clean it?",
+            "answer": "<p>It is made of plastic that is easy to clean and resistant to scratches.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What is in the box?",
+            "answer": "<p>One pet feeder set.</p>"
+          }
+        },
+        {
+          "type": "policies",
+          "settings": {
+            "question": "How do shipping and returns work?",
+            "answer": "For the full details, see our {shipping_policy} and {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      ]
+    },
+    {
+      "from_default": "related-products"
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{{ 'petovaa-studio.css' | asset_url | stylesheet_tag }}
+
+{%- style -%}
+  .vps-{{ section.id }} {
+    --vps-primary: {{ section.settings.primary_color }};
+    --vps-secondary: {{ section.settings.secondary_color }};
+    padding-top: {{ section.settings.padding_top | times: 0.6 | round }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.6 | round }}px;
+  }
+  @media screen and (min-width: 750px) {
+    .vps-{{ section.id }} {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+{%- endstyle -%}
+
+{%- capture category_handles -%}
+  {%- for collection in section.settings.categories -%}
+    {{- collection.handle }}{% unless forloop.last %},{% endunless -%}
+  {%- endfor -%}
+{%- endcapture -%}
+
+<div class="vps-{{ section.id }} color-{{ section.settings.color_scheme }} gradient">
+  <petovaa-pet-studio
+    class="vps page-width"
+    data-panel="shop"
+    data-species="{{ section.settings.default_species }}"
+    data-breed="{{ section.settings.default_breed | default: 'labrador' }}"
+    data-pet-name="{{ section.settings.pet_name | escape }}"
+    data-primary="{{ section.settings.primary_color }}"
+    data-secondary="{{ section.settings.secondary_color }}"
+    data-categories="{{ category_handles | strip }}"
+    data-source="{{ routes.all_products_collection_url }}"
+    data-cart-add="{{ routes.cart_add_url }}"
+    data-cart-url="{{ routes.cart_url }}"
+    data-three="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js"
+    data-gltf-loader="{{ 'petovaa-three-gltf-loader.js' | asset_url }}"
+    data-skeleton-utils="{{ 'petovaa-three-skeleton-utils.js' | asset_url }}"
+    data-meshopt="https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/libs/meshopt_decoder.module.js"
+    data-model="{{ 'petovaa-studio-model.js' | asset_url }}"
+    data-model-dog="{{ 'petovaa-pet-dog.glb' | asset_url }}"
+    data-model-cat="{{ 'petovaa-pet-cat.glb' | asset_url }}"
+    data-catalog="{{ 'petovaa-studio-catalog.js' | asset_url }}"
+    data-kit="{{ 'petovaa-studio-kit.js' | asset_url }}"
+    data-pet="{{ 'petovaa-studio-pet.js' | asset_url }}"
+    data-props="{{ 'petovaa-studio-props.js' | asset_url }}"
+    data-scene="{{ 'petovaa-studio-scene.js' | asset_url }}"
+  >
+    <header class="vps__header">
+      {%- if section.settings.kicker != blank -%}
+        <p class="vps__kicker">{{ section.settings.kicker | escape }}</p>
+      {%- endif -%}
+      <h2 class="vps__heading h1">{{ section.settings.heading | escape }}</h2>
+      {%- if section.settings.subheading != blank -%}
+        <p class="vps__sub">{{ section.settings.subheading | escape }}</p>
+      {%- endif -%}
+    </header>
+
+    <noscript><p class="vps__sub">Please enable JavaScript to use the pet studio.</p></noscript>
+
+    <div class="vps__app">
+      <div class="vps__main">
+        <div class="vps__stage" data-stage>
+          <canvas data-canvas role="img" aria-label="Interactive 3D room with your pet. Drag to look around, tap the pet to say hello, or tap the floor to call your pet over."></canvas>
+          <div class="vps__loading"><span class="vps__spinner" aria-hidden="true"></span><span data-loading-label>Setting up the studio…</span></div>
+          <div class="vps__failed">
+            <strong>The 3D room can't run on this device.</strong>
+            <span>You can still browse the products and add them to your cart.</span>
+          </div>
+          <p class="vps__caption" data-caption aria-live="polite"></p>
+          <div class="vps__camera" role="group" aria-label="Camera">
+            <button type="button" data-do="turn-left" aria-label="Turn view left">⟲</button>
+            <button type="button" data-do="turn-right" aria-label="Turn view right">⟳</button>
+            <button type="button" data-do="zoom-in" aria-label="Zoom in">+</button>
+            <button type="button" data-do="zoom-out" aria-label="Zoom out">−</button>
+            <button type="button" data-do="reset-view" aria-label="Reset view">⌂</button>
+          </div>
+          <span class="vps__badge">Stylised 3D preview</span>
+          <div class="vps__quick" data-quick hidden></div>
+        </div>
+
+        <div class="vps__actions" role="group" aria-label="Interact with your pet">
+          <button type="button" data-do="love"><span aria-hidden="true">♥</span>Pet</button>
+          <button type="button" data-do="walk"><span aria-hidden="true">🐾</span>Walk</button>
+          <button type="button" data-do="play"><span aria-hidden="true">🎾</span>Play</button>
+          <button type="button" data-do="feed"><span aria-hidden="true">🍖</span>Feed</button>
+          <button type="button" data-do="nap"><span aria-hidden="true">🌙</span>Nap</button>
+          <button type="button" data-do="trick"><span aria-hidden="true">✨</span>Trick</button>
+        </div>
+
+        <div class="vps__tabs" role="tablist" aria-label="Studio panels">
+          <button type="button" role="tab" data-panel-tab="shop" aria-selected="true">Shop &amp; try</button>
+          <button type="button" role="tab" data-panel-tab="pet" aria-selected="false">Design <span data-pet-label></span></button>
+        </div>
+
+        <div class="vps__custom">
+          <div class="vps__custom-head">
+            <label class="vps__name">
+              <span>Pet name</span>
+              <input type="text" maxlength="16" autocomplete="off" data-name>
+            </label>
+            <div class="vps__segment" data-species role="group" aria-label="Pet type"></div>
+          </div>
+          <div class="vps__custom-tabs" role="tablist" aria-label="Customise your pet">
+            <button type="button" role="tab" data-custom-tab="look" aria-selected="true">Breed &amp; size</button>
+            <button type="button" role="tab" data-custom-tab="fur" aria-selected="false">Fur colour</button>
+            <button type="button" role="tab" data-custom-tab="extras" aria-selected="false">Accessories</button>
+          </div>
+          <div data-custom-pane="look">
+            <div class="vps__row" data-breed role="group" aria-label="Breed"></div>
+            <div class="vps__row" data-size role="group" aria-label="Size"></div>
+          </div>
+          <div data-custom-pane="fur" hidden>
+            <div class="vps__row" data-fur role="group" aria-label="Fur colour"></div>
+          </div>
+          <div data-custom-pane="extras" hidden>
+            <div class="vps__row" data-accessories role="group" aria-label="Accessories"></div>
+            <div class="vps__row" data-accessory-color role="group" aria-label="Accessory colour"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="vps__side">
+        <div class="vps__shop" data-shop>
+          <div data-browse>
+            <div class="vps__shop-head">
+              <h3>Try it with <span data-pet-label></span></h3>
+              <span data-count aria-live="polite"></span>
+              <input type="search" data-search placeholder="Search products" aria-label="Search products">
+              <div class="vps__filters" data-filters role="group" aria-label="Categories"></div>
+            </div>
+            <ul class="vps__list" data-list role="list" aria-busy="true">
+              {%- for i in (1..6) -%}<li class="vps__skeleton" aria-hidden="true"></li>{%- endfor -%}
+            </ul>
+            <button type="button" class="vps__btn vps__btn--ghost vps__more" data-more hidden>Show more products</button>
+          </div>
+          <div class="vps__detail" data-detail hidden></div>
+        </div>
+      </div>
+    </div>
+  </petovaa-pet-studio>
+</div>
+
+<script type="module" src="{{ 'petovaa-studio.js' | asset_url }}"></script>
+
+{% schema %}
+{
+  "name": "My Virtual Pet Studio",
+  "tag": "section",
+  "class": "section",
+  "limit": 1,
+  "disabled_on": {
+    "groups": ["header", "footer", "custom.popup"]
+  },
+  "settings": [
+    { "type": "text", "id": "kicker", "label": "Kicker", "default": "Interactive experience" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "My Virtual Pet Studio" },
+    { "type": "text", "id": "subheading", "label": "Subheading", "default": "Design your pet, then watch them try our products in 3D." },
+    {
+      "type": "select",
+      "id": "default_species",
+      "label": "Pet shown first",
+      "options": [
+        { "value": "dog", "label": "Dog" },
+        { "value": "cat", "label": "Cat" }
+      ],
+      "default": "dog"
+    },
+    {
+      "type": "select",
+      "id": "default_breed",
+      "label": "Dog breed shown first",
+      "options": [
+        { "value": "labrador", "label": "Labrador Retriever" },
+        { "value": "corgi", "label": "Corgi" },
+        { "value": "golden", "label": "Golden Retriever" },
+        { "value": "husky", "label": "Husky" },
+        { "value": "pug", "label": "Pug" },
+        { "value": "poodle", "label": "Poodle" },
+        { "value": "dachshund", "label": "Dachshund" }
+      ],
+      "default": "labrador"
+    },
+    { "type": "text", "id": "pet_name", "label": "Default pet name", "default": "Buddy" },
+    { "type": "collection_list", "id": "categories", "label": "Category filters", "info": "Leave empty to list every collection.", "limit": 12 },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "background-1" },
+    { "type": "color", "id": "primary_color", "label": "Primary color", "default": "#03265c" },
+    { "type": "color", "id": "secondary_color", "label": "Secondary color", "default": "#fb7f20" },
+    { "type": "header", "content": "Padding" },
+    { "type": "range", "id": "padding_top", "label": "Top padding", "min": 0, "max": 100, "step": 4, "unit": "px", "default": 48 },
+    { "type": "range", "id": "padding_bottom", "label": "Bottom padding", "min": 0, "max": 100, "step": 4, "unit": "px", "default": 48 }
+  ],
+  "presets": [{ "name": "My Virtual Pet Studio" }]
+}
+{% endschema %}

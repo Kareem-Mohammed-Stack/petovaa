@@ -1,0 +1,115 @@
+{
+  "handle": "parasite-cleanse-drops-for-pets",
+  "suffix": "lp-parasite-cleanse-drops-for-pets",
+  "badge": "60 ml · Dropper bottle",
+  "benefits": [
+    ["droplet", "60 ml glass dropper bottle"],
+    ["leaf", "Walnut, wormwood, Oregon grape"],
+    ["bowl", "Label says duck flavored"],
+    ["paw", "Label says all breeds"],
+    ["box", "One bottle in the pack"],
+    ["clock", "Label prints a 21-day line"]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "background-1",
+        "eyebrow": "Liquid drops",
+        "heading": "A 60 ml bottle with a dropper.",
+        "text": "This is a liquid pet supplement in an amber bottle. The label lists black walnut, wormwood, and Oregon grape, and it says duck flavored. The only size is 60 ml. Check with your vet before you use it.",
+        "cta_label": "See the bottle details",
+        "note": "Check with your vet before use. Specifications are provided by the manufacturer.",
+        "product_image_index": 0,
+        "image_alt": "Amber glass dropper bottle with a green label reading Parasite Cleanse Drops, beside a glass dropper holding brown liquid",
+        "padding_top": 64,
+        "padding_bottom": 64
+      },
+      "blocks": [
+        {"type": "stat", "settings": {"value": "60 ml", "label": "only size listed"}},
+        {"type": "stat", "settings": {"value": "Dropper", "label": "black cap in the photo"}},
+        {"type": "stat", "settings": {"value": "1 bottle", "label": "in the pack"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "accent-2",
+        "image_position": "left",
+        "eyebrow": "On the label",
+        "heading": "Three plants are named on the bottle.",
+        "text": "The green label lists black walnut, wormwood, and Oregon grape. It also prints “duck flavored” and “all breeds,” and a line that says natural 21-day gut cleanse. The product description calls it a liquid supplement and says the ingredients are natural. It does not list a dose.",
+        "cta_label": "Read the specs",
+        "product_image_index": 0,
+        "image_alt": "Close view of an amber dropper bottle and a separate glass dropper with brown liquid on a white background",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "bullet", "settings": {"text": "Black walnut, wormwood, Oregon grape"}},
+        {"type": "bullet", "settings": {"text": "Duck flavored, printed on the label"}},
+        {"type": "bullet", "settings": {"text": "No dose is listed in the description"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-steps",
+      "settings": {
+        "color_scheme": "inverse",
+        "eyebrow": "Before you open it",
+        "heading": "Ask your vet, then follow the label.",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "step", "settings": {"title": "Check with your vet", "text": "This is sold as a liquid supplement. A vet should confirm whether it fits your pet."}},
+        {"type": "step", "settings": {"title": "Read the bottle", "text": "The label names the plants, says duck flavored, and prints a 21-day line. The description does not add a dose."}},
+        {"type": "step", "settings": {"title": "Use the dropper", "text": "The photo shows a glass dropper with a black bulb next to the amber bottle."}},
+        {"type": "step", "settings": {"title": "One size only", "text": "The only option is 60 ml, which the label also prints as 2 fl oz."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "scheme-15ab6c1a-5144-4b7d-a402-482fa31b8c04",
+        "specs_heading": "What is listed",
+        "footnote": "Specifications are provided by the manufacturer. Ingredient names are printed on the bottle label.",
+        "notes_heading": "Check with your vet",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "spec", "settings": {"label": "Type", "value": "Liquid pet supplement"}},
+        {"type": "spec", "settings": {"label": "Volume", "value": "60 ml (label also says 2 fl oz)"}},
+        {"type": "spec", "settings": {"label": "On the label", "value": "Black walnut, wormwood, Oregon grape"}},
+        {"type": "spec", "settings": {"label": "Flavor line", "value": "Duck flavored"}},
+        {"type": "spec", "settings": {"label": "Breed line", "value": "All breeds, printed on the label"}},
+        {"type": "spec", "settings": {"label": "Store tags", "value": "Cats"}},
+        {"type": "spec", "settings": {"label": "In the box", "value": "1 bottle"}},
+        {"type": "note", "settings": {"text": "Check with your vet before use. This page does not give a dose, and it does not describe this product as a treatment."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "background-1",
+        "faq_heading": "Drop questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "One 60 ml bottle.",
+        "cta_text": "Dropper top, as shown. Ask your vet before you give it.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "View the 60 ml bottle",
+        "padding_top": 64,
+        "padding_bottom": 72
+      },
+      "blocks": [
+        {"type": "faq", "settings": {"question": "What size is the bottle?", "answer": "<p>60 ml. That is the only option. The label also prints 2 fl oz.</p>"}},
+        {"type": "faq", "settings": {"question": "What is listed on the label?", "answer": "<p>Black walnut, wormwood, and Oregon grape. The label also says duck flavored and all breeds, and it includes the words natural 21-day gut cleanse.</p>"}},
+        {"type": "faq", "settings": {"question": "How much do I give?", "answer": "<p>The product description does not list a dose. Check with your vet before use.</p>"}},
+        {"type": "faq", "settings": {"question": "Is it only for cats?", "answer": "<p>The store tags this product for cats. The bottle label says all breeds. Ask your vet which animals it is appropriate for.</p>"}},
+        {"type": "policies", "settings": {"question": "How do shipping and returns work?", "answer": "For the full details, see our {shipping_policy} and {refund_policy}.", "shipping_label": "shipping policy", "refund_label": "refund policy"}}
+      ]
+    },
+    {"from_default": "related-products"}
+  ]
+}

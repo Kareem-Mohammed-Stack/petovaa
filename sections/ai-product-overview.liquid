@@ -1,0 +1,451 @@
+{%- liquid
+  assign overview_data = product.metafields.custom.ai_overview.value | default: product.metafields.custom.ai_overview
+  assign overview_meta = product.metafields.custom.ai_overview_meta.value | default: product.metafields.custom.ai_overview_meta
+-%}
+
+{%- if overview_data != blank and overview_meta.status != 'needs_review' and overview_meta.status != 'failed' -%}
+  {{ 'section-main-product.css' | asset_url | stylesheet_tag }}
+
+  {%- style -%}
+    .ai-overview-section-{{ section.id }} {
+      padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+      padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+    }
+
+    @media screen and (min-width: 750px) {
+      .ai-overview-section-{{ section.id }} {
+        padding-top: {{ section.settings.padding_top }}px;
+        padding-bottom: {{ section.settings.padding_bottom }}px;
+      }
+    }
+
+    .ai-overview-container {
+      max-width: var(--page-width, 1200px);
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    .ai-overview-card {
+      background: {{ section.settings.card_bg | default: '#ffffff' }};
+      border: 1px solid {{ section.settings.border_color | default: 'rgba(122, 37, 154, 0.15)' }};
+      border-radius: 16px;
+      padding: 2.5rem;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .ai-overview-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, #03265c 0%, #fb7f20 100%);
+    }
+
+    .ai-overview-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+      padding-bottom: 1.25rem;
+      border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+    }
+
+    .ai-overview-badge-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .ai-overview-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.35rem 0.85rem;
+      background: rgba(122, 37, 154, 0.08);
+      border: 1px solid rgba(122, 37, 154, 0.2);
+      border-radius: 9999px;
+      font-size: 0.825rem;
+      font-weight: 600;
+      color: #fb7f20;
+      letter-spacing: 0.02em;
+      width: fit-content;
+    }
+
+    .ai-overview-badge svg {
+      width: 14px;
+      height: 14px;
+      fill: #fb7f20;
+    }
+
+    .ai-overview-title {
+      margin: 0;
+      font-size: 1.75rem;
+      font-weight: 700;
+      color: #1a1a1a;
+      line-height: 1.25;
+    }
+
+    .ai-overview-disclosure {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      background: rgba(2, 217, 253, 0.07);
+      border: 1px solid rgba(2, 217, 253, 0.3);
+      padding: 0.6rem 1rem;
+      border-radius: 8px;
+      font-size: 0.825rem;
+      color: #333333;
+      line-height: 1.4;
+      max-width: 480px;
+    }
+
+    .ai-overview-disclosure svg {
+      flex-shrink: 0;
+      width: 18px;
+      height: 18px;
+      color: #0288a8;
+    }
+
+    .ai-overview-intro {
+      font-size: 1.05rem;
+      line-height: 1.65;
+      color: #444444;
+      margin-bottom: 2rem;
+    }
+
+    .ai-overview-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+      margin-bottom: 2rem;
+    }
+
+    @media screen and (min-width: 750px) {
+      .ai-overview-grid-2col {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .ai-overview-subcard {
+      background: rgba(248, 249, 250, 0.7);
+      border: 1px solid rgba(0, 0, 0, 0.06);
+      border-radius: 12px;
+      padding: 1.5rem;
+    }
+
+    .ai-overview-subcard-title {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: #222222;
+      margin: 0 0 1rem 0;
+    }
+
+    .ai-overview-subcard-title svg {
+      width: 18px;
+      height: 18px;
+      color: #fb7f20;
+    }
+
+    .ai-overview-features-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.85rem;
+      margin-bottom: 2rem;
+    }
+
+    @media screen and (min-width: 750px) {
+      .ai-overview-features-list {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      }
+    }
+
+    .ai-overview-feature-item {
+      background: #ffffff;
+      border: 1px solid rgba(0, 0, 0, 0.07);
+      border-radius: 10px;
+      padding: 1rem 1.15rem;
+      display: flex;
+      gap: 0.75rem;
+      align-items: flex-start;
+    }
+
+    .ai-overview-feature-icon {
+      flex-shrink: 0;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: rgba(122, 37, 154, 0.1);
+      color: #fb7f20;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 2px;
+    }
+
+    .ai-overview-feature-icon svg {
+      width: 12px;
+      height: 12px;
+    }
+
+    .ai-overview-feature-text strong {
+      display: block;
+      font-size: 0.95rem;
+      color: #1a1a1a;
+      margin-bottom: 0.2rem;
+    }
+
+    .ai-overview-feature-text p {
+      margin: 0;
+      font-size: 0.875rem;
+      color: #555555;
+      line-height: 1.45;
+    }
+
+    .ai-overview-bullet-list {
+      margin: 0;
+      padding-left: 1.25rem;
+      color: #444444;
+      font-size: 0.925rem;
+      line-height: 1.6;
+    }
+
+    .ai-overview-bullet-list li {
+      margin-bottom: 0.5rem;
+    }
+
+    .ai-overview-bullet-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    .ai-overview-verdict {
+      background: linear-gradient(135deg, rgba(122, 37, 154, 0.05) 0%, rgba(2, 217, 253, 0.05) 100%);
+      border: 1px solid rgba(122, 37, 154, 0.12);
+      border-radius: 12px;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .ai-overview-verdict-title {
+      font-size: 0.95rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #fb7f20;
+      margin: 0;
+    }
+
+    .ai-overview-verdict-text {
+      margin: 0;
+      font-size: 1rem;
+      line-height: 1.6;
+      color: #2b2b2b;
+    }
+
+    .ai-overview-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 1.5rem;
+      padding-top: 1rem;
+      border-top: 1px solid rgba(0, 0, 0, 0.05);
+      font-size: 0.775rem;
+      color: #888888;
+    }
+  {%- endstyle -%}
+  <section 
+    class="ai-overview-section-{{ section.id }} color-{{ section.settings.color_scheme }} gradient" 
+    aria-label="{{ section.settings.heading | default: 'AI Product Overview' | escape }}"
+  >
+    <div class="ai-overview-container">
+      <article class="ai-overview-card">
+        
+        <header class="ai-overview-header">
+          <div class="ai-overview-badge-wrap">
+            <span class="ai-overview-badge">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 2L14.39 8.26L21 9.27L16.5 14.14L17.77 21L12 17.77L6.23 21L7.5 14.14L3 9.27L9.61 8.26L12 2Z"/>
+              </svg>
+              <span>{{ section.settings.badge_text | default: 'Editorial Analysis' }}</span>
+            </span>
+            <h2 class="ai-overview-title">{{ section.settings.heading | default: 'AI Product Overview' }}</h2>
+          </div>
+
+          <div class="ai-overview-disclosure" role="note">
+            <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+              <path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"/>
+            </svg>
+            <span><strong>Disclosure:</strong> AI-generated summary based on product information. Not a customer review.</span>
+          </div>
+        </header>
+
+        {%- if overview_data.introduction != blank -%}
+          <div class="ai-overview-intro">
+            {{ overview_data.introduction | escape }}
+          </div>
+        {%- endif -%}
+
+        {%- if overview_data.key_features != blank -%}
+          <div class="ai-overview-features-list">
+            {%- for feature in overview_data.key_features -%}
+              <div class="ai-overview-feature-item">
+                <div class="ai-overview-feature-icon" aria-hidden="true">
+                  <svg viewBox="0 0 20 20" fill="currentColor">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                  </svg>
+                </div>
+                <div class="ai-overview-feature-text">
+                  <strong>{{ feature.title | escape }}</strong>
+                  <p>{{ feature.detail | escape }}</p>
+                </div>
+              </div>
+            {%- endfor -%}
+          </div>
+        {%- endif -%}
+
+        {%- assign has_best_for = false -%}
+        {%- assign has_considerations = false -%}
+        {%- if overview_data.best_for.points.size > 0 or overview_data.best_for != blank -%}
+          {%- assign has_best_for = true -%}
+        {%- endif -%}
+        {%- if overview_data.considerations.points.size > 0 or overview_data.considerations != blank -%}
+          {%- assign has_considerations = true -%}
+        {%- endif -%}
+
+        {%- if has_best_for or has_considerations -%}
+          <div class="ai-overview-grid{% if has_best_for and has_considerations %} ai-overview-grid-2col{% endif %}">
+            {%- if has_best_for -%}
+              <div class="ai-overview-subcard">
+                <h3 class="ai-overview-subcard-title">
+                  <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                    <path fill-rule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z" clip-rule="evenodd"/>
+                  </svg>
+                  <span>{{ overview_data.best_for.title | default: "Who It's Best For" | escape }}</span>
+                </h3>
+                <ul class="ai-overview-bullet-list">
+                  {%- if overview_data.best_for.points -%}
+                    {%- for point in overview_data.best_for.points -%}
+                      <li>{{ point | escape }}</li>
+                    {%- endfor -%}
+                  {%- else -%}
+                    <li>{{ overview_data.best_for | escape }}</li>
+                  {%- endif -%}
+                </ul>
+              </div>
+            {%- endif -%}
+
+            {%- if has_considerations -%}
+              <div class="ai-overview-subcard">
+                <h3 class="ai-overview-subcard-title">
+                  <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                    <path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7 4a1 1 0 11-2 0 1 1 0 012 0zm-1-9a1 1 0 00-1 1v4a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/>
+                  </svg>
+                  <span>{{ overview_data.considerations.title | default: "Practical Considerations" | escape }}</span>
+                </h3>
+                <ul class="ai-overview-bullet-list">
+                  {%- if overview_data.considerations.points -%}
+                    {%- for point in overview_data.considerations.points -%}
+                      <li>{{ point | escape }}</li>
+                    {%- endfor -%}
+                  {%- else -%}
+                    <li>{{ overview_data.considerations | escape }}</li>
+                  {%- endif -%}
+                </ul>
+              </div>
+            {%- endif -%}
+          </div>
+        {%- endif -%}
+
+        {%- if overview_data.verdict != blank -%}
+          <div class="ai-overview-verdict">
+            <h4 class="ai-overview-verdict-title">Product Summary &amp; Verdict</h4>
+            <p class="ai-overview-verdict-text">{{ overview_data.verdict | escape }}</p>
+          </div>
+        {%- endif -%}
+
+        <footer class="ai-overview-footer">
+          <span>Synthesized from verified manufacturer &amp; product specifications.</span>
+          <span>Version {{ overview_meta.version | default: '1.0' }}</span>
+        </footer>
+
+      </article>
+    </div>
+  </section>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "AI Product Overview",
+  "tag": "section",
+  "class": "section-ai-product-overview",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "AI Product Overview"
+    },
+    {
+      "type": "text",
+      "id": "badge_text",
+      "label": "Badge Text",
+      "default": "Editorial Analysis"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "Color Scheme",
+      "default": "background-1"
+    },
+    {
+      "type": "color",
+      "id": "card_bg",
+      "label": "Card Background",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "border_color",
+      "label": "Border Color",
+      "default": "rgba(122, 37, 154, 0.15)"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Padding Top",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Padding Bottom",
+      "default": 36
+    }
+  ],
+  "presets": [
+    {
+      "name": "AI Product Overview"
+    }
+  ]
+}
+{% endschema %}

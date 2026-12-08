@@ -1,0 +1,61 @@
+{
+  "handle": "automatic-cat-and-dog-2-in-1-gravity-water-and-food-distributor",
+  "suffix": "lp-automatic-cat-and-dog-2-in-1-gravity-water-and-food-distr",
+  "url": "http://127.0.0.1:9292/products/automatic-cat-and-dog-2-in-1-gravity-water-and-food-distributor?view=lp-automatic-cat-and-dog-2-in-1-gravity-water-and-food-distr",
+  "at": "2026-11-29T00:24:44.587Z",
+  "pass": true,
+  "issues": [],
+  "viewports": {
+    "desktop": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "Automatic Cat and Dog 2-in-1 Gravity Water and Food Distributor",
+      "h1": 1,
+      "plSections": 8,
+      "benefits": 6,
+      "genericLabels": false,
+      "imgs": 3,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 12,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 2,
+      "canonicalOk": true,
+      "jsErrors": []
+    },
+    "mobile": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "Automatic Cat and Dog 2-in-1 Gravity Water and Food Distributor",
+      "h1": 1,
+      "plSections": 8,
+      "benefits": 6,
+      "genericLabels": false,
+      "imgs": 3,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 12,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 2,
+      "canonicalOk": true,
+      "jsErrors": []
+    }
+  },
+  "ctaScroll": true,
+  "variantSwitch": {
+    "before": "57023675203956",
+    "after": "57023675531636",
+    "changed": true
+  },
+  "atc": "sold out - button disabled (expected for unavailable variant)"
+}

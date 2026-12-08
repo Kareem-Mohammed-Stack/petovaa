@@ -1,0 +1,596 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "title_JizAxD": {
+          "type": "title",
+          "settings": {
+            "title_size": 28,
+            "title_height": 120,
+            "text_transform": "none"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "price_style": "price",
+            "price_size": 23,
+            "badge_text_1": 13,
+            "price_first": false,
+            "badge_bg_1": "#fb7f20",
+            "badge_price_1": "#ffffff",
+            "price_size_2": 1,
+            "badge_price": "#8b8d8f",
+            "price_bold_2": false,
+            "sale_price_color": "#fb7f20",
+            "regular_price_color": "#212121",
+            "price_bold": true,
+            "badge_hide": false,
+            "taxes_hide": true,
+            "shipping_hide": true,
+            "padding_top": 4,
+            "padding_bottom": 4
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "label_style": "body",
+            "font_size": 14,
+            "font_style": "normal",
+            "swatchType": "variantImage",
+            "optionName": "Color",
+            "swatchStyle": "square-round-corners",
+            "swatchSize": 48,
+            "swatchHeight": 48,
+            "size_trigger": "Size",
+            "chart_id": "Size Chart",
+            "size_page": ""
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_full_button": true,
+            "lm_main_button": "#fb7f20",
+            "lm_main_button_gr": "linear-gradient(108deg, #fb7f20, #e06810 68%)",
+            "lm_main_text": "#ffffff",
+            "lm_button_animation": "glowing",
+            "show_gift_card_recipient": true,
+            "skip_cart": false,
+            "cart_text": ""
+          }
+        },
+        "payment_WzytkV": {
+          "type": "payment",
+          "settings": {
+            "original": "custom",
+            "payment_icon": "visa,master,paypal,apple_pay,shopify-pay,google-pay",
+            "payment_content_alignment": "center"
+          }
+        },
+        "icon_with_text": {
+          "type": "icon-with-text",
+          "settings": {
+            "layout": "horizontal",
+            "color_scheme": "accent-2",
+            "icon_font_size": 11,
+            "icon_1": "box",
+            "heading_1": "<strong>FREE SHIPPING WORLDWIDE</strong>",
+            "icon_2": "return",
+            "heading_2": "<strong>14 DAY RETURNS</strong>",
+            "icon_3": "chat_bubble",
+            "heading_3": "<strong>24/7 SUPPORT</strong>"
+          }
+        },
+        "collapsible_description_J7mCJj": {
+          "type": "collapsible_description",
+          "settings": {
+            "heading": "Description",
+            "icon": "none",
+            "content": "",
+            "page": ""
+          }
+        },
+        "tab_shipping": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Shipping Policy",
+            "icon": "none",
+            "content": "<p>Shipping takes around 14 business days. All orders include tracked shipping.</p>",
+            "page": ""
+          }
+        },
+        "tab_returns": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Return Policy",
+            "icon": "none",
+            "content": "<p>Your satisfaction is our priority. You may return eligible items within 14 days of delivery. Refunds are issued within 14 days after we receive and approve your return.</p>",
+            "page": ""
+          }
+        },
+        "tab_service": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Customer Service",
+            "icon": "none",
+            "content": "<p>Need help? Our friendly team is just an email away.</p><p><a href=\"mailto:petova.global@gmail.com\">petova.global@gmail.com</a></p>",
+            "page": ""
+          }
+        },
+        "pl_badge": {
+          "type": "text",
+          "settings": {
+            "text": "9 g ABS tag · iOS and Android · Cat or dog style",
+            "text_style": "body"
+          }
+        },
+        "pl_benefits": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{% render 'petovaa-pl-benefits', items: 'weight|About 9 g on a collar;;ruler|32 x 32 x 9 mm mini tag;;battery|230 mAh battery, charge cable;;target|Bluetooth tracking, iOS and Android;;bell|Tracking and anti-loss alerts;;paw|Cat style or dog style face' %}"
+          }
+        }
+      },
+      "block_order": [
+        "title_JizAxD",
+        "pl_badge",
+        "pl_benefits",
+        "price",
+        "variant_picker",
+        "buy_buttons",
+        "payment_WzytkV",
+        "icon_with_text",
+        "collapsible_description_J7mCJj",
+        "tab_shipping",
+        "tab_returns",
+        "tab_service"
+      ],
+      "custom_css": [],
+      "settings": {
+        "enable_sticky_info": true,
+        "show_feature_media": true,
+        "color_scheme": "",
+        "show_container": false,
+        "container_radius": 10,
+        "container_padding": 30,
+        "container_color": "#ffffff",
+        "container_border_color": "#87725d",
+        "container_text": "",
+        "container_text_bg": "#212121",
+        "container_text_txt": "#ffffff",
+        "show_container_mb": false,
+        "container_padding_mb": 20,
+        "container_radius_mb": 8,
+        "container_color_mb": "#ffffff",
+        "container_border_color_mb": "#87725d",
+        "media_size": "medium",
+        "constrain_to_viewport": false,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail",
+        "thumbnail_size": 70,
+        "thumbnail_radius": 4,
+        "media_position": "left",
+        "image_zoom": "none",
+        "mobile_thumbnails": "show",
+        "show_full_image": true,
+        "first_image_size": 100,
+        "second_image_size": 0,
+        "hide_variants": true,
+        "enable_video_looping": true,
+        "padding_top": 8,
+        "padding_bottom": 76,
+        "padding_top_mb": 0,
+        "padding_bottom_mb": 36
+      }
+    },
+    "pl_01_hero": {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "background-2",
+        "eyebrow": "Collar tracker",
+        "heading": "A 9 gram tag for the collar.",
+        "text": "A round ABS locator with a metal ring, small enough to hang from a pet collar, a key ring, or a bag. The listing describes Bluetooth pairing with iOS and Android, plus GPS location tracking and anti-loss alerts.",
+        "cta_label": "Choose cat or dog style",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 4,
+        "image_alt": "Round white tracker with a metal ring and a cartoon black-and-white cat printed on the face, on a plain white background",
+        "padding_top": 68,
+        "padding_bottom": 68
+      },
+      "blocks": {
+        "stat_1": {
+          "type": "stat",
+          "settings": {
+            "value": "9 g",
+            "label": "listed weight"
+          }
+        },
+        "stat_2": {
+          "type": "stat",
+          "settings": {
+            "value": "32 mm",
+            "label": "square face, 9 mm thick"
+          }
+        },
+        "stat_3": {
+          "type": "stat",
+          "settings": {
+            "value": "230 mAh",
+            "label": "battery capacity"
+          }
+        }
+      },
+      "block_order": [
+        "stat_1",
+        "stat_2",
+        "stat_3"
+      ]
+    },
+    "pl_02_image_text": {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "scheme-c8c05c75-1914-4148-9446-95aa92ade006",
+        "image_position": "right",
+        "eyebrow": "On the collar",
+        "heading": "Light enough to leave on.",
+        "text": "The tag is listed at about 9 grams, with a metal loop so it can hang from a collar the way a pet ID does. There are no physical buttons on the device.",
+        "cta_label": "See cat and dog styles",
+        "product_image_index": 1,
+        "image_alt": "Gray and white cat outdoors wearing a black paw-print collar with a round cartoon-cat tracker hanging from it",
+        "padding_top": 64,
+        "padding_bottom": 64
+      },
+      "blocks": {
+        "bullet_1": {
+          "type": "bullet",
+          "settings": {
+            "text": "Listed size 32 x 32 x 9 mm"
+          }
+        },
+        "bullet_2": {
+          "type": "bullet",
+          "settings": {
+            "text": "ABS body, described as durable"
+          }
+        },
+        "bullet_3": {
+          "type": "bullet",
+          "settings": {
+            "text": "Also listed for keys and bags"
+          }
+        }
+      },
+      "block_order": [
+        "bullet_1",
+        "bullet_2",
+        "bullet_3"
+      ]
+    },
+    "pl_03_steps": {
+      "type": "petovaa-pl-steps",
+      "settings": {
+        "color_scheme": "inverse",
+        "eyebrow": "Setup",
+        "heading": "Charge, pair, clip on.",
+        "padding_top": 64,
+        "padding_bottom": 64
+      },
+      "blocks": {
+        "step_1": {
+          "type": "step",
+          "settings": {
+            "title": "Charge the tag",
+            "text": "Use the charging cable that comes in the box. Battery capacity is listed as 230 mAh."
+          }
+        },
+        "step_2": {
+          "type": "step",
+          "settings": {
+            "title": "Pair with your phone",
+            "text": "The listing says it connects over Bluetooth to iOS and Android. There is no physical button on the tracker."
+          }
+        },
+        "step_3": {
+          "type": "step",
+          "settings": {
+            "title": "Clip it on",
+            "text": "Hang the metal ring from a collar, a key ring, or a bag."
+          }
+        },
+        "step_4": {
+          "type": "step",
+          "settings": {
+            "title": "Check location from the phone",
+            "text": "The manufacturer describes real-time tracking and alerts if the tag is separated from you."
+          }
+        }
+      },
+      "block_order": [
+        "step_1",
+        "step_2",
+        "step_3",
+        "step_4"
+      ]
+    },
+    "pl_04_features": {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "color_scheme": "background-1",
+        "eyebrow": "What the listing includes",
+        "heading": "Tracking in a tag this small.",
+        "text": "Details below come from the product description. Range, map accuracy, and how long a charge lasts are not stated.",
+        "columns": "3",
+        "padding_top": 64,
+        "padding_bottom": 64
+      },
+      "blocks": {
+        "feature_1": {
+          "type": "feature",
+          "settings": {
+            "icon": "target",
+            "title": "GPS, as listed",
+            "text": "The description says the tag supports worldwide location tracking with GPS."
+          }
+        },
+        "feature_2": {
+          "type": "feature",
+          "settings": {
+            "icon": "pin",
+            "title": "Bluetooth to the phone",
+            "text": "It pairs with iOS and Android over Bluetooth. No app name is given in the listing."
+          }
+        },
+        "feature_3": {
+          "type": "feature",
+          "settings": {
+            "icon": "bell",
+            "title": "Anti-loss alerts",
+            "text": "The listing describes real-time tracking and alerts to help you find a pet or an item."
+          }
+        },
+        "feature_4": {
+          "type": "feature",
+          "settings": {
+            "icon": "feather",
+            "title": "9 gram ABS body",
+            "text": "A compact plastic tag with a metal hanging ring, listed at 9 g."
+          }
+        },
+        "feature_5": {
+          "type": "feature",
+          "settings": {
+            "icon": "battery",
+            "title": "230 mAh cell",
+            "text": "A charging cable is included. Runtime between charges is not specified."
+          }
+        },
+        "feature_6": {
+          "type": "feature",
+          "settings": {
+            "icon": "smile",
+            "title": "Cat or dog face",
+            "text": "Choose a cartoon cat or cartoon dog printed on the white face."
+          }
+        }
+      },
+      "block_order": [
+        "feature_1",
+        "feature_2",
+        "feature_3",
+        "feature_4",
+        "feature_5",
+        "feature_6"
+      ]
+    },
+    "pl_05_specs": {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "accent-2",
+        "specs_heading": "Specifications",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Good to know",
+        "padding_top": 64,
+        "padding_bottom": 64
+      },
+      "blocks": {
+        "spec_1": {
+          "type": "spec",
+          "settings": {
+            "label": "Weight",
+            "value": "9 g"
+          }
+        },
+        "spec_2": {
+          "type": "spec",
+          "settings": {
+            "label": "Dimensions",
+            "value": "32 x 32 x 9 mm"
+          }
+        },
+        "spec_3": {
+          "type": "spec",
+          "settings": {
+            "label": "Battery",
+            "value": "230 mAh"
+          }
+        },
+        "spec_4": {
+          "type": "spec",
+          "settings": {
+            "label": "Material",
+            "value": "ABS"
+          }
+        },
+        "spec_5": {
+          "type": "spec",
+          "settings": {
+            "label": "Connectivity",
+            "value": "Bluetooth; GPS location as described by the manufacturer"
+          }
+        },
+        "spec_6": {
+          "type": "spec",
+          "settings": {
+            "label": "Phones",
+            "value": "iOS and Android"
+          }
+        },
+        "spec_7": {
+          "type": "spec",
+          "settings": {
+            "label": "Controls",
+            "value": "No physical buttons"
+          }
+        },
+        "spec_8": {
+          "type": "spec",
+          "settings": {
+            "label": "Styles",
+            "value": "Cat style, Dog style"
+          }
+        },
+        "spec_9": {
+          "type": "spec",
+          "settings": {
+            "label": "In the box",
+            "value": "Micro locator tracker, charging cable, user manual"
+          }
+        },
+        "note_10": {
+          "type": "note",
+          "settings": {
+            "text": "The manufacturer does not state tracking range, location accuracy, or hours per charge. Follow the included manual for pairing."
+          }
+        },
+        "note_11": {
+          "type": "note",
+          "settings": {
+            "text": "This is a small hanging tag. It is not a substitute for supervision, a collar ID, or a microchip."
+          }
+        }
+      },
+      "block_order": [
+        "spec_1",
+        "spec_2",
+        "spec_3",
+        "spec_4",
+        "spec_5",
+        "spec_6",
+        "spec_7",
+        "spec_8",
+        "spec_9",
+        "note_10",
+        "note_11"
+      ]
+    },
+    "pl_06_faq_cta": {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "background-1",
+        "faq_heading": "Questions about the tag",
+        "cta_scheme": "accent-1",
+        "cta_heading": "Cat face or dog face.",
+        "cta_text": "Same 9 gram tracker, two printed styles. Pick the one that matches your pet.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Choose a style",
+        "padding_top": 64,
+        "padding_bottom": 72
+      },
+      "blocks": {
+        "faq_1": {
+          "type": "faq",
+          "settings": {
+            "question": "Will it work with an iPhone and with Android?",
+            "answer": "<p>The listing says it works with both iOS and Android over Bluetooth. It does not name a specific app.</p>"
+          }
+        },
+        "faq_2": {
+          "type": "faq",
+          "settings": {
+            "question": "How big and heavy is it?",
+            "answer": "<p>The written specifications list 32 x 32 x 9 mm and a weight of 9 g.</p>"
+          }
+        },
+        "faq_3": {
+          "type": "faq",
+          "settings": {
+            "question": "Does it have buttons?",
+            "answer": "<p>No. The description lists no physical buttons.</p>"
+          }
+        },
+        "faq_4": {
+          "type": "faq",
+          "settings": {
+            "question": "How do I charge it?",
+            "answer": "<p>A charging cable is included. Battery capacity is listed as 230 mAh. Runtime is not stated.</p>"
+          }
+        },
+        "faq_5": {
+          "type": "faq",
+          "settings": {
+            "question": "What comes in the box?",
+            "answer": "<p>One micro locator tracker, one charging cable, and one user manual.</p>"
+          }
+        },
+        "policies_6": {
+          "type": "policies",
+          "settings": {
+            "question": "How do shipping and returns work?",
+            "answer": "For the full details, see our {shipping_policy} and {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      },
+      "block_order": [
+        "faq_1",
+        "faq_2",
+        "faq_3",
+        "faq_4",
+        "faq_5",
+        "policies_6"
+      ]
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "heading": "You may also like",
+        "heading_size": "h2",
+        "collection_text_alignment": "left",
+        "products_to_show": 8,
+        "columns_desktop": 4,
+        "color_scheme": "background-1",
+        "image_ratio": "adapt",
+        "image_no_crop": true,
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_quick_desc": false,
+        "quick_desc_legth": 90,
+        "quick_desc_size": 13,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    }
+  },
+  "order": [
+    "main",
+    "pl_01_hero",
+    "pl_02_image_text",
+    "pl_03_steps",
+    "pl_04_features",
+    "pl_05_specs",
+    "pl_06_faq_cta",
+    "related-products"
+  ]
+}

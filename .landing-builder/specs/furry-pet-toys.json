@@ -1,0 +1,118 @@
+{
+  "handle": "furry-pet-toys",
+  "suffix": "lp-furry-pet-toys",
+  "badge": "Plush · Squeaker · No battery",
+  "benefits": [
+    ["volume", "Squeaker makes a duck call"],
+    ["feather", "Yellow plush duck in four sizes"],
+    ["bone", "Also a bone-shaped chicken leg"],
+    ["battery", "No battery, nothing to charge"],
+    ["paw", "Listed for non-aggressive dogs"],
+    ["layers", "Plush, one toy in the box"]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "scheme-c8c05c75-1914-4148-9446-95aa92ade006",
+        "eyebrow": "Plush chew toy",
+        "heading": "A yellow duck that squeaks when squeezed.",
+        "text": "The listing is a plush toy with a squeaker described as a duck call. Duck options are mini, small, medium, and large. A fifth option is a bone-shaped chicken leg. Photos show a yellow corduroy-style duck with an orange bill and feet, and a separate brown plush bone. No battery. The box is one plush dog toy. The listing names the duck sizes Psyduck; that name is the supplier’s wording, not a claim of affiliation.",
+        "cta_label": "See the shapes",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 4,
+        "image_alt": "Three yellow plush ducks of different sizes with orange bills and feet on a white background",
+        "padding_top": 64,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "stat", "settings": {"value": "4", "label": "duck sizes"}},
+        {"type": "stat", "settings": {"value": "1", "label": "bone option"}},
+        {"type": "stat", "settings": {"value": "No battery", "label": "listed power"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "background-1",
+        "image_position": "right",
+        "eyebrow": "The other option",
+        "heading": "Or a bone-shaped chicken leg.",
+        "text": "One photo is a brown plush piece with white bone-shaped ends and a stitched crosshatch on the middle. The option is named Bone Chicken Leg. The written toy type says “ring-shaped chew toy,” which does not match the duck or the bone in the photos. You get one toy, the option you select.",
+        "cta_label": "How the squeaker works",
+        "product_image_index": 9,
+        "image_alt": "Brown plush toy with white bone-shaped ends and dark stitched lines on the middle",
+        "padding_top": 56,
+        "padding_bottom": 56
+      },
+      "blocks": [
+        {"type": "bullet", "settings": {"text": "Material listed as plush"}},
+        {"type": "bullet", "settings": {"text": "Squeaker is a simulated duck call"}},
+        {"type": "bullet", "settings": {"text": "Listed for non-aggressive dogs, all life stages"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-steps",
+      "settings": {
+        "color_scheme": "accent-2",
+        "eyebrow": "Using it",
+        "heading": "Pick a size, then squeeze.",
+        "padding_top": 56,
+        "padding_bottom": 56
+      },
+      "blocks": [
+        {"type": "step", "settings": {"title": "Choose duck or bone", "text": "Mini, small, medium, or large duck, or the bone-shaped chicken leg. No dimensions are listed for those sizes."}},
+        {"type": "step", "settings": {"title": "Nothing to charge", "text": "The specification says no battery and no electronic parts."}},
+        {"type": "step", "settings": {"title": "Squeeze for the squeaker", "text": "The listing says the toy makes a duck call when squeezed."}},
+        {"type": "step", "settings": {"title": "Match it to the dog", "text": "It is listed for non-aggressive dogs, all life stages. Tags also mention cats. Supervise chewing."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "inverse",
+        "specs_heading": "Specifications",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Good to know",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": [
+        {"type": "spec", "settings": {"label": "Material", "value": "Plush"}},
+        {"type": "spec", "settings": {"label": "Sound", "value": "Simulated duck call (squeaker)"}},
+        {"type": "spec", "settings": {"label": "Battery", "value": "None"}},
+        {"type": "spec", "settings": {"label": "Listed for", "value": "Non-aggressive dogs, all life stages"}},
+        {"type": "spec", "settings": {"label": "Duck options", "value": "Mini, small, medium, large"}},
+        {"type": "spec", "settings": {"label": "Other option", "value": "Bone-shaped chicken leg"}},
+        {"type": "spec", "settings": {"label": "Written toy type", "value": "Ring-shaped chew toy"}},
+        {"type": "spec", "settings": {"label": "In the box", "value": "Plush dog toy × 1"}},
+        {"type": "note", "settings": {"text": "The photos show a duck and a bone, not a ring. The “ring-shaped” line is only in the written specifications."}},
+        {"type": "note", "settings": {"text": "No measurements are given for mini, small, medium, or large. The listing uses the name Psyduck for the duck sizes. This page does not claim any brand affiliation."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "background-1",
+        "faq_heading": "Toy questions",
+        "cta_scheme": "background-2",
+        "cta_heading": "Duck or chicken-leg bone. One plush toy.",
+        "cta_text": "Squeaker, no battery. Four duck sizes plus a bone-shaped option.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Choose a toy",
+        "padding_top": 64,
+        "padding_bottom": 68
+      },
+      "blocks": [
+        {"type": "faq", "settings": {"question": "Does it need batteries?", "answer": "<p>No. The specification says no battery and no electronic parts.</p>"}},
+        {"type": "faq", "settings": {"question": "What sound does it make?", "answer": "<p>A squeaker described as a simulated duck call when the toy is squeezed.</p>"}},
+        {"type": "faq", "settings": {"question": "What are the options?", "answer": "<p>Mini, small, medium, and large duck, plus a bone-shaped chicken leg. The box contains one plush dog toy. Dimensions are not listed.</p>"}},
+        {"type": "faq", "settings": {"question": "Is it a ring?", "answer": "<p>The written toy type says ring-shaped. The photos and option names show a yellow duck and a bone-shaped chicken leg.</p>"}},
+        {"type": "faq", "settings": {"question": "Which dogs is it listed for?", "answer": "<p>Non-aggressive dogs, all life stages. The product is also tagged for cats. The packing list calls it a plush dog toy.</p>"}},
+        {"type": "policies", "settings": {"question": "How do shipping and returns work?", "answer": "For the full details, see our {shipping_policy} and {refund_policy}.", "shipping_label": "shipping policy", "refund_label": "refund policy"}}
+      ]
+    },
+    {"from_default": "related-products"}
+  ]
+}

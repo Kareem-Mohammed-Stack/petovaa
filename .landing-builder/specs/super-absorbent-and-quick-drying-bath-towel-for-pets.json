@@ -1,0 +1,98 @@
+{
+  "handle": "super-absorbent-and-quick-drying-bath-towel-for-pets",
+  "suffix": "lp-super-absorbent-and-quick-drying-bath-towel-for-pets",
+  "badge": "Fiber towel · one per pack",
+  "benefits": [
+    ["droplet", "Title says super absorbent"],
+    ["ruler", "Named sizes 25×60 and 35×80"],
+    ["layers", "Options say thick or thin"],
+    ["paw", "Paw embroidery in photos"],
+    ["home", "Photo shows a hanging loop"],
+    ["box", "Packing list: one towel"]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "background-1",
+        "eyebrow": "Bath towel",
+        "heading": "A hooded fiber towel with a hanging loop.",
+        "text": "The listing says the material is fiber and names the towel super absorbent and quick-drying. Option names include 25 × 60 cm and 35 × 80 cm, in thick or thin, plus a few sizes with no centimeter printed. Photos show a long towel with a hood, a lower pocket, and a loop at the top. The pack is one pet bath towel.",
+        "cta_label": "Compare the 12 options",
+        "note": "A product photo prints “1 second” and “7×” absorption and cites a laboratory. Those figures are not in the written specifications, so they are not listed as specs here.",
+        "product_image_index": 4,
+        "image_alt": "Brown hooded pet towel hanging by a loop, with a yellow border, a paw on the hood, a ribbed center, and a pocket with another paw",
+        "padding_top": 48,
+        "padding_bottom": 48
+      },
+      "blocks": [
+        {"type": "stat", "settings": {"value": "25×60", "label": "cm on medium names"}},
+        {"type": "stat", "settings": {"value": "35×80", "label": "cm on large names"}},
+        {"type": "stat", "settings": {"value": "1 towel", "label": "in the packing list"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "scheme-c8c05c75-1914-4148-9446-95aa92ade006",
+        "image_position": "left",
+        "eyebrow": "Prints in the photos",
+        "heading": "Paws, an avocado, and a gray towel marked LUCKY.",
+        "text": "Hanging photos show brown with paws, green with an avocado character, blue with a small character and pink trim, and gray with a paw and the word LUCKY on the pocket. A close photo shows a nubby strip side. A photo says to hang the towel to dry and prints a line about reducing bacteria. That line is not in the written specifications.",
+        "cta_label": "Read the size names",
+        "product_image_index": 8,
+        "image_alt": "Green hooded pet towel hanging from a loop, with an avocado character on the hood and on the lower pocket",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "bullet", "settings": {"text": "Hood, pocket, and hanging loop"}},
+        {"type": "bullet", "settings": {"text": "Listing colors: brown, green, blue, grey"}},
+        {"type": "bullet", "settings": {"text": "One towel in the pack"}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "accent-2",
+        "specs_heading": "Names on the options",
+        "footnote": "Green Apothea, Green avocado, Green Aocado, and Brown Bear are option names. Only some of them include centimeters.",
+        "notes_heading": "Shared listing lines",
+        "padding_top": 52,
+        "padding_bottom": 52
+      },
+      "blocks": [
+        {"type": "spec", "settings": {"label": "Material", "value": "Fiber"}},
+        {"type": "spec", "settings": {"label": "Medium names", "value": "25 × 60 cm"}},
+        {"type": "spec", "settings": {"label": "Large names", "value": "35 × 80 cm"}},
+        {"type": "spec", "settings": {"label": "Thick colors", "value": "Lomi brown, Tien green, Bondi blue"}},
+        {"type": "spec", "settings": {"label": "Thin color", "value": "Milo gray"}},
+        {"type": "spec", "settings": {"label": "Other names", "value": "Avocado, Apothea, Brown Bear"}},
+        {"type": "note", "settings": {"text": "Every variant’s second option is the same line: cats and dogs, universal, super absorbent. The title also says quick-drying. No dry time is printed in the specification list."}}
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "inverse",
+        "faq_heading": "Towel questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "Twelve named towels. The pack is one.",
+        "cta_text": "Centimeter sizes appear on the thick and thin color names. A few options only name a size in words.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Choose a towel",
+        "padding_top": 56,
+        "padding_bottom": 64
+      },
+      "blocks": [
+        {"type": "faq", "settings": {"question": "Which sizes are printed in centimeters?", "answer": "<p>Medium names say 25 × 60 cm and large names say 35 × 80 cm, for Lomi brown, Tien green, Bondi blue, and Milo gray. Gray is marked thin. The others are marked thick.</p>"}},
+        {"type": "faq", "settings": {"question": "What about the other option names?", "answer": "<p>Green Apothea (small), Green avocado (medium), Green Aocado (large), and Brown Bear (small) do not print centimeters in the name. The spelling Aocado is the option name.</p>"}},
+        {"type": "faq", "settings": {"question": "What do the photos show?", "answer": "<p>A hooded towel with a pocket and a hanging loop. Prints include paws, an avocado character, and the word LUCKY on a gray pocket. A close photo shows a nubby strip side.</p>"}},
+        {"type": "faq", "settings": {"question": "What is in the pack?", "answer": "<p>One pet bath towel. The listing material is fiber. Absorption multiples printed on photos are not in the written specifications.</p>"}},
+        {"type": "policies", "settings": {"question": "How do shipping and returns work?", "answer": "For the full details, see our {shipping_policy} and {refund_policy}.", "shipping_label": "shipping policy", "refund_label": "refund policy"}}
+      ]
+    },
+    {"from_default": "related-products"}
+  ]
+}
